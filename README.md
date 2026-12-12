@@ -37,11 +37,11 @@ condition and the script that reproduces it.
   six-generation Monte Carlo, the hierarchy-reproducing FN-type
   mechanism crosses that threshold in 0 of 200,000 samples; only
   anarchy crosses it, and anarchy cannot reproduce the hierarchy.
-- **One untested candidate rescue:** an anomalous FN $U(1)$ whose
-  Green–Schwarz anomaly budget is generation-number independent,
-  potentially forcing duplicated low charges at $N_f=6$. A preregistered
-  enumeration test is specified in the report (§6); if it fails,
-  survival selection is recorded as unrescuable.
+- **Candidate rescue tested and rejected:** an anomalous FN $U(1)$ whose
+  Green–Schwarz anomaly budget might force duplicated low charges at
+  $N_f=6$ failed its preregistered enumeration test (threshold exceedance
+  fraction 0.052, fail threshold 50%; report §6). Survival selection is
+  recorded as unrescuable as an explanation of three generations.
 - **Lean formalization** of a mixing-ratio no-go core ($R \le 2$ under
   rotational symmetry, $R = \sqrt 2$ Gaussian), with the caveat that the
   Gram-determinant definition is our reconstruction and the physical

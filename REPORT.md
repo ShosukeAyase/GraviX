@@ -296,7 +296,7 @@ generation spectrum, whose six-generation extension produces $S_6 > 3.50$ in a m
 of samples without post-hoc tuning — §6 is our one candidate — or find an error in the
 threshold or the Monte Carlo.
 
-## 6. Candidate rescue: an anomaly-budget FN mechanism (untested)
+## 6. Candidate rescue tested and rejected: an anomaly-budget FN mechanism
 
 **Premise (cited).** If the FN symmetry is an anomalous $U(1)_X$ cancelled by the GS
 mechanism, the mixed anomaly coefficients must be proportional to Kac–Moody levels with
@@ -338,6 +338,27 @@ Note this does not conflict with §3: that enumeration imposed SU(5) relations; 
 candidate imposes GS conditions without SU(5) relations, and asks about forced
 duplication at $N_f = 6$, not uniqueness at $N_f = 3$.
 
+**Test executed (2026-12-12): fail.** The conditions were fixed from the literature
+(arXiv:hep-ph/9403338; arXiv:hep-ph/0501071, eqs. (5), (9)–(16)) as the four conditions
+actually imposed there: $C_2 = C_3$, $(3/5)C_1 = C_2$, $C_{XXY} = 0$, $\mathrm{Tr}(XY) =
+0$. The cubic and gravitational conditions do not constrain, because $C'_X$, $C'_g$ and
+$k_X$ are free parameters in the literature treatment — itself a partial hit on the
+preregistered kill criteria. Imposing the gravitational condition strictly
+(sensitivity) leaves zero assignments. Either interpretation kills the candidate. The
+root cause: the four conditions are relations among sector sums, and the universal
+quantity $C_2$ itself is free, so the absolute charge budget is never fixed and
+doubling $N_f$ creates no pressure to lower the mean charge. Numerically
+(`code/gs_budget_enumeration.py`, completeness cross-checked by two independent
+counts): at $N_f = 3$, 327 of 356,485 assignments reproduce the orders; at $N_f = 6$,
+the fraction with $S_6 > 3.50$ is $f = 0.052$ (154,954,582 / 2,970,680,629), far below
+the 50% fail threshold, with no sensitivity flip (charge cap 6: 0.032; top
+normalization 0.936: 0.038; $O(1)$-coefficient Monte Carlo: 0.093). Accounting: 17
+charges plus $\epsilon$, four conditions, effective freedom $\approx 13$ against 11
+observables. Per the preregistered fail handling, survival selection is recorded as
+unrescuable as an explanation of three generations. Reopening requires an independent
+derivation of block size 3, a model deriving a bimodal charge distribution, or a
+re-preregistered test including an $\epsilon$–$C_2$ relation.
+
 ## 7. Lean formalization of a mixing-ratio no-go core
 
 **Premise (reconstructed, caveated).** In local F-theory flavour models of a certain
@@ -377,8 +398,9 @@ completion — an assumption beyond the no-global-symmetries conjecture, since a
 symmetries generically break and extra matter or topological sectors are escape routes.
 Excluding 6 by Higgs-vacuum survival selection additionally requires (ii) a six-
 generation spectrum with a second top-like Yukawa, which §5 shows the hierarchy-
-reproducing mechanism class does not supply; §6 is the one untested candidate that
-might. Absent that, the remaining debt is exactly "selection of the minimal nonzero
+reproducing mechanism class does not supply, and the one candidate rescue mechanism
+failed its preregistered test (§6). The remaining debt is therefore exactly "selection
+of the minimal nonzero
 solution" — a minimality principle or monotone preference with an independent
 derivation, which we do not have. Statistical selection in the one fully enumerable
 ensemble we tested does not select three (§4), and we did not search other ensembles for
@@ -394,8 +416,7 @@ typicality verdict is distribution-dependent (inconclusive, §5). Stochastic hie
 and anarchy, in the formulations tested, are rejected. The neutrino sector (MH-4, MH-5)
 was not tested in our Monte Carlo work.
 
-**What would change these gradings.** A passed §6 enumeration (premise (ii) becomes a
-consequence of an anomaly budget); a derived vacuum measure that selects small $N'$
+**What would change these gradings.** A derived vacuum measure that selects small $N'$
 without assuming it; a structure forcing charge assignments with input count below
 observables; or a demonstration that any computation above is wrong. Until then, the
 honest summary is the title of this report: the specific, checkable claims are negative
