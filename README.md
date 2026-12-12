@@ -1,110 +1,94 @@
 # GraviX
 
-**Preregistered negative results and conditional explanations for the number
-of fermion generations and the fermion mass hierarchy.**
+## 0 of 137: Full Anomaly Cancellation Cannot Reproduce $m_b/m_t$, and Other Preregistered Audits of the Three-Generation Problem
 
-GraviX is an exploratory research project aimed, in the long run, at
-understanding why the Standard Model has three fermion generations and why
-fermion masses and mixings are hierarchical. It has **not** achieved that
-goal: there is no theory of everything here, and both target problems remain
-unresolved.
+AI-assisted exploratory research on why there are three fermion
+generations and what generates the mass hierarchy. **Neither problem is
+solved here, and no theory of everything is claimed.** The physics
+background is established literature and is cited as premises, not
+restated as our results. What this repository claims is only the
+computations, enumerations, and connections we actually carried out,
+under criteria fixed before each computation. Expert criticism is
+explicitly invited via GitHub Issues.
 
-What this repository contains is a sequence of mostly negative results and
-carefully graded conditional explanations, produced under a preregistered
-methodology: decision criteria fixed before computing, explicit controls,
-sensitivity analyses (with an "inconclusive" verdict recorded whenever a
-sensitivity analysis flips the result), no post-hoc changes of ensemble or
-denominator, and parameter accounting that distinguishes "permits" from
-"forces."
+**[Read REPORT.md](REPORT.md)** — the full report, written to be
+criticized claim by claim. Each claim carries its falsification
+condition and the script that reproduces it.
 
-## Start here
+## Headline results (ours only)
 
-- **[REPORT.md](REPORT.md)** — the full English report, written for expert
-  criticism. It states each claim with its assumptions, its refutation
-  conditions, and its known limitations (Section 12), and lists all rejected
-  routes with reasons.
+- **Braun–Watari eq. (10) appears to be missing a $(25/2)n$ term.**
+  Its constant term disagrees with the companion paper's $\chi/24$ by
+  $-25n/2$; integrality of $L_*$ on the support selects the $\chi/24$
+  side. Erratum existence unverified. In that family $|N_{\rm gen}|=3$
+  is unreachable, and the Gaussian envelope errs by 33–173 in log-weight.
+- **SU(5) relations + full anomaly cancellation: 0 of 137** charge
+  assignments reproduce the observed mass/mixing orders, with an
+  analytic obstruction $e_b \le 0$ on the $m_b/m_t$ exponent (observed
+  2.46). The Green–Schwarz-ratio-only variant gives 34 assignments
+  (14 distinct patterns) — degenerate, not a prediction.
+- **$P(N'=3) = 0.00095$** for equal-weight counting in the heterotic
+  spectral-cover ensemble (Gabella–He–Lukas tables; arithmetic on their
+  classification, Hirzebruch bases and blow-ups only, del Pezzo
+  excluded). Equal-weight counting is not a vacuum measure.
+- **Survival selection vs hierarchy:** Higgs-vacuum survival selection
+  would exclude six generations *if* the six-generation spectrum had a
+  second top-like Yukawa ($S_6 = \sum N_c y^4 > 3.50$). In a
+  six-generation Monte Carlo, the hierarchy-reproducing FN-type
+  mechanism crosses that threshold in 0 of 200,000 samples; only
+  anarchy crosses it, and anarchy cannot reproduce the hierarchy.
+- **One untested candidate rescue:** an anomalous FN $U(1)$ whose
+  Green–Schwarz anomaly budget is generation-number independent,
+  potentially forcing duplicated low charges at $N_f=6$. A preregistered
+  enumeration test is specified in the report (§6); if it fails,
+  survival selection is recorded as unrescuable.
+- **Lean formalization** of a mixing-ratio no-go core ($R \le 2$ under
+  rotational symmetry, $R = \sqrt 2$ Gaussian), with the caveat that the
+  Gram-determinant definition is our reconstruction and the physical
+  assumptions are outside the formalization.
 
-Headline results (details and caveats in the report):
-
-- A machine-verified (Lean 4 + Mathlib) inequality behind a mixing-ratio
-  no-go for rotationally symmetric local flavor models: R ≤ 2, Gaussian
-  R = √2, vs measured V_us/V_cb ≈ 5.5 — with the physics assumptions and the
-  reconstructed definition explicitly outside the formalization.
-- Statistical selection does not select three generations in either
-  computable form tested: Braun–Watari flux counting (3 unreachable;
-  distribution degenerates onto the minimal reachable |N_gen|; an apparent
-  missing (25/2)n term in eq. (10)) and complete enumeration of heterotic
-  spectral-cover bundles over Hirzebruch bases (P(N′=3) = 0.00095, below the
-  uniform-on-support control).
-- Divisibility from discrete anomalies plus Planck-scale perturbativity
-  narrow the candidates to {3, 6}; six cannot be excluded by theory-only
-  conditions alone.
-- Higgs vacuum survival selection is the only monotone preference whose sign
-  is fixed by physics, and it decisively eliminates 6 *if* the
-  six-generation spectrum is heavy — but a premise audit and a
-  mechanism-by-mechanism Monte Carlo show that condition is unsupported
-  (exceedance fraction 0 under FN-type hierarchy generation; only anarchy,
-  which fails to reproduce the observed hierarchy, exceeds the threshold).
-- Mass-hierarchy generation mechanisms under identical preregistered
-  typicality tests: stochastic hierarchy and anarchy rejected; FN/clockwork
-  type inconclusive (verdict flips with the O(1)-coefficient distribution).
-- Charge assignments are not forced by SU(5) relations + anomaly
-  cancellation: complete enumeration gives 0 order-reproducing assignments
-  under full cancellation and 34 (degenerate) under the Green–Schwarz ratio
-  condition.
+Remaining debts are stated precisely in REPORT.md §8: generation number
+unresolved (conditional explanation with strong conditions at best),
+mass hierarchy unresolved (no candidate predicts values).
 
 ## Repository contents
 
-- `REPORT.md` — English synthesis report (this is the document to criticize).
-- Source reports (Japanese) in `reports/` for each section, e.g. `STAGE_A_REPORT.md`,
-  `STAGE_B_REPORT.md`, `DIRECTION_A_structural_forcing.md`,
-  `DIRECTION_B_measure.md`, `VERIFY1_exclude_six.md`,
-  `VERIFY2_moduli_volume.md`, `VERIFY3_331_survival.md`,
-  `MONOTONE_PREFERENCE.md`, `HIGGS_LIFETIME_RATIO.md`, `ED03_PREMISES.md`,
-  `SIX_GEN_YUKAWA_MC.md`, `MASS_HIERARCHY_ASSESSMENT.md`,
-  `MASS_HIERARCHY_MC.md`, `CHARGE_ORIGIN.md`, `CHARGE_ENUMERATION.md`,
-  `STATUS_LEDGER_2026-12-12.md`, `TWO_TOP_MECHANISM.md`.
-- Preregistrations in `reports/`: `PREREG_vacuum_distribution_v1.md`,
-  `PREREG_stageB_v2.md`, plus preregistration drafts embedded in individual
-  reports.
-- Computation scripts (Python) and results (JSON) in `code/`: `stage_a_braun_watari.py`,
-  `stage_b_enumerate.py`, `direction_b_sensitivity.py`, `verify1_calc.py`,
-  `verify2_moduli_volume.py`, `higgs_lifetime_ratio.py`,
-  `ed03_premises_calc.py`, `six_gen_yukawa_mc.py`, `mass_hierarchy_mc.py`,
-  `charge_enumeration.py`.
-- `lean/NoGoCore.lean` — Lean 4.36.0 + Mathlib formalization of the no-go
-  inequality (no `sorry`, standard axioms only); project skeleton in
-  `lean/`.
+- `REPORT.md` — English report (the document to criticize).
+- `reports/` — source reports (Japanese) for each section, including
+  preregistrations (`PREREG_*.md`), the status ledger
+  (`STATUS_LEDGER_2026-12-12.md`), and rejected routes with reasons.
+- `code/` — computation scripts (Python) and result JSONs:
+  `stage_a_braun_watari.py`, `charge_enumeration.py`,
+  `stage_b_enumerate.py`, `higgs_lifetime_ratio.py`,
+  `ed03_premises_calc.py`, `six_gen_yukawa_mc.py`,
+  `mass_hierarchy_mc.py`, and supporting sensitivity scripts.
+- `lean/` — `NoGoCore.lean` (Lean 4.36.0 + Mathlib, no `sorry`,
+  standard axioms only) and project skeleton.
 
 ## Reproducing the computations
 
-Each Python script is self-contained and writes/reads the corresponding
-`*_results.json`; Monte Carlo seeds are recorded in the source reports (main
-seed 20261212). The Lean file compiles with `lake env lean lean/NoGoCore.lean`
-against Lean 4.36.0 + Mathlib v4.36.0. If your reproduction disagrees with a
-number in the report, that is exactly the kind of error we want reported.
+Each Python script in `code/` is self-contained and writes the
+corresponding `*_results.json`; Monte Carlo seed is 20261212. The Lean
+file compiles against Lean 4.36.0 + Mathlib v4.36.0. If your
+reproduction disagrees with a number in the report, that is exactly the
+kind of error we want reported.
 
 ## Criticism welcome
 
-Please open a **GitHub Issue** identifying the claim (report section), the
-assumption or computation challenged, and ideally a counterexample, corrected
-computation, or literature reference. Challenges to preregistration integrity
-(thresholds, denominators, sensitivity-flip rules) are as welcome as physics
-challenges. Known limitations — del Pezzo bases out of scope, equal-weight
-counting is not a measure, one-loop RG, O(1)-distribution dependence,
-neutrino sector untested — are listed in REPORT.md §12.4; pointing out
-further ones is also useful.
+Please open a **GitHub Issue** identifying the claim (report section),
+the assumption or computation challenged, and ideally a counterexample,
+corrected computation, or literature reference — including literature
+showing that a claim above was already known, which we would record and
+correct. Challenges to preregistration integrity (thresholds,
+denominators, sensitivity-flip rules) are as welcome as physics
+challenges.
 
-## AI assistance
+## Disclosure and license
 
-This work was carried out with substantial AI assistance (literature search,
-computation, drafting, internal review) under human direction. Numerical
-claims are tied to scripts and results files for independent checking;
-literature existence was checked (arXiv IDs given), but AI-assisted
-literature reading is a known error source and the report flags the readings
-whose failure would change conclusions.
-
-## License
-
-License not yet decided. Until a license is added, all rights are reserved;
-please open an Issue if you want to reuse material.
+This work was carried out with substantial AI assistance (literature
+search, computation, drafting) under human direction; claims were
+checked against the source reports and scripts in this repository, but
+errors — including missed prior literature — are likely and are the
+reason for publishing. No license has been chosen yet; until one is,
+all rights are reserved by default, but reading, reproducing the
+computations, and criticizing the results are explicitly encouraged.
