@@ -402,7 +402,14 @@ reproducing mechanism class does not supply, and the one candidate rescue mechan
 failed its preregistered test (§6). The remaining debt is therefore exactly "selection
 of the minimal nonzero
 solution" — a minimality principle or monotone preference with an independent
-derivation, which we do not have. Statistical selection in the one fully enumerable
+derivation, which we do not have. A dedicated search (`reports/MINIMAL_SOLUTION.md`)
+found no such principle: the $\epsilon$–$C_2$ relation merely trades the $C_2$ freedom
+for dilaton freedom (preliminary exceedance $f \simeq 0.051$), block size 3 from
+$Z_3$ orbifolds relocates vacuum selection, bimodality has no deriving model, new
+measure angles fail, and universal minimality has counterexamples
+($\theta_{\rm QCD}$, the cosmological constant, gauge-group rank). One preregistered
+enumeration including $\epsilon(C_2)$ remains; if it fails, ED-03 is recorded as
+having no known resolution route. Statistical selection in the one fully enumerable
 ensemble we tested does not select three (§4), and we did not search other ensembles for
 a favourable $P_3$.
 
@@ -414,7 +421,15 @@ predicts values; orders, correlations, and typicality are the ceiling so far. FN
 mechanisms give orders but their charge assignments are not forced (§3), and their
 typicality verdict is distribution-dependent (inconclusive, §5). Stochastic hierarchy
 and anarchy, in the formulations tested, are rejected. The neutrino sector (MH-4, MH-5)
-was not tested in our Monte Carlo work.
+was tested separately (`reports/NEUTRINO_SECTOR.md`, type-I seesaw, same three
+mechanisms and criteria): FN-type fails (mixing too small, hierarchy too strong; the
+seesaw squares the hierarchy), stochastic hierarchy fails on the mass-squared ratio
+(median $\approx 1/300$ of observed) despite producing the quark/lepton mixing contrast
+in 20.7% of samples, and anarchy passes for the neutrino sector alone — a reconfirmation
+of known results that does not explain the contrast (0.05%). Without the seesaw, FN-type
+and stochastic hierarchy pass, but the smallness of the absolute mass scale then returns
+as an unexplained input. No tested mechanism reproduces the contrast and the mild
+hierarchy simultaneously.
 
 **What would change these gradings.** A derived vacuum measure that selects small $N'$
 without assuming it; a structure forcing charge assignments with input count below

@@ -1,0 +1,595 @@
+{
+  "seed": 20261212,
+  "main_dist": "logU_1/3-3",
+  "main_N": 200000,
+  "sensitivity_N": 100000,
+  "main_variant": "seesaw_I",
+  "obs_sin_PMNS": [
+    0.5540758070878027,
+    0.7389181280764466,
+    0.14832396974191325
+  ],
+  "obs_ratio": 0.030734693877551022,
+  "main": {
+    "M1_FN": {
+      "p_typicality": 0.306055,
+      "p_mc_error": 0.0010304982701950548,
+      "log_evidence_gauss_approx": -2.5658304814816324,
+      "median": {
+        "log10(sin12_PMNS)": -0.5025299878469136,
+        "log10(sin23_PMNS)": -0.5649988529824888,
+        "log10(sin13_PMNS)": -1.1050444967875424,
+        "log10(dm21sq/dm31sq)": -2.750081516737568
+      },
+      "obs": {
+        "log10(sin12_PMNS)": -0.2564308122614068,
+        "log10(sin23_PMNS)": -0.1314036786476314,
+        "log10(sin13_PMNS)": -0.8287886595888969,
+        "log10(dm21sq/dm31sq)": -1.5123711081638318
+      },
+      "contrast_fraction": 0.006545,
+      "median_sin_PMNS": [
+        0.3143909327238297,
+        0.2722708499071482,
+        0.07851551853841832
+      ],
+      "median_ratio": 0.0017779456597268382,
+      "median_m1_over_m3": 0.0011500508455229625,
+      "median_Sigma_eV": 0.05170715206925157,
+      "frac_Sigma_lt_0.12eV": 1.0,
+      "evidence_ratio_vs_M3": 0.27076783107006697,
+      "verdict": "不合格"
+    },
+    "M2_stochastic": {
+      "p_typicality": 0.15244,
+      "p_mc_error": 0.0008037476171037772,
+      "log_evidence_gauss_approx": -3.0186087396597157,
+      "median": {
+        "log10(sin12_PMNS)": -0.15022363969076302,
+        "log10(sin23_PMNS)": -0.14923797918133053,
+        "log10(sin13_PMNS)": -0.26689631856469165,
+        "log10(dm21sq/dm31sq)": -4.00663954200156
+      },
+      "obs": {
+        "log10(sin12_PMNS)": -0.2564308122614068,
+        "log10(sin23_PMNS)": -0.1314036786476314,
+        "log10(sin13_PMNS)": -0.8287886595888969,
+        "log10(dm21sq/dm31sq)": -1.5123711081638318
+      },
+      "contrast_fraction": 0.20668,
+      "median_sin_PMNS": [
+        0.7075813219649174,
+        0.7091890490512383,
+        0.5408834355204206
+      ],
+      "median_ratio": 9.848281613236279e-05,
+      "median_m1_over_m3": 2.1980997231868717e-06,
+      "median_Sigma_eV": 0.04999378371276523,
+      "frac_Sigma_lt_0.12eV": 1.0,
+      "evidence_ratio_vs_M3": 0.1721701933138376,
+      "verdict": "不合格"
+    },
+    "M3_anarchy": {
+      "p_typicality": 0.20123,
+      "p_mc_error": 0.0008964833715691552,
+      "log_evidence_gauss_approx": -1.2593369442732376,
+      "median": {
+        "log10(sin12_PMNS)": -0.15112083787548436,
+        "log10(sin23_PMNS)": -0.15028564126566185,
+        "log10(sin13_PMNS)": -0.2692297637085622,
+        "log10(dm21sq/dm31sq)": -0.9133109481233148
+      },
+      "obs": {
+        "log10(sin12_PMNS)": -0.2564308122614068,
+        "log10(sin23_PMNS)": -0.1314036786476314,
+        "log10(sin13_PMNS)": -0.8287886595888969,
+        "log10(dm21sq/dm31sq)": -1.5123711081638318
+      },
+      "contrast_fraction": 0.00049,
+      "median_sin_PMNS": [
+        0.7061210561663482,
+        0.7074803121021718,
+        0.5379850859423037
+      ],
+      "median_ratio": 0.12209251836228752,
+      "median_m1_over_m3": 0.05394565391425427,
+      "median_Sigma_eV": 0.07124430341375429,
+      "frac_Sigma_lt_0.12eV": 0.999215,
+      "evidence_ratio_vs_M3": 1.0,
+      "verdict": "合格"
+    }
+  },
+  "sensitivity_dist": {
+    "logU_1/2-2": {
+      "M1_FN": {
+        "p_typicality": 0.22329,
+        "p_mc_error": 0.001316934227286997,
+        "log_evidence_gauss_approx": -2.5949931196331484,
+        "median": {
+          "log10(sin12_PMNS)": -0.5227790690657945,
+          "log10(sin23_PMNS)": -0.5699638300317506,
+          "log10(sin13_PMNS)": -1.1154755608277356,
+          "log10(dm21sq/dm31sq)": -2.634791910730652
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.00273,
+        "median_sin_PMNS": [
+          0.300068861816411,
+          0.26917589762611394,
+          0.07665216736331876
+        ],
+        "median_ratio": 0.0023185052820652967,
+        "median_m1_over_m3": 0.001490236159561298,
+        "median_Sigma_eV": 0.05201849668030928,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 0.39527419864115465,
+        "verdict": "不合格"
+      },
+      "M2_stochastic": {
+        "p_typicality": 0.16854,
+        "p_mc_error": 0.0011837832081931217,
+        "log_evidence_gauss_approx": -2.7004052142658095,
+        "median": {
+          "log10(sin12_PMNS)": -0.15055377029233868,
+          "log10(sin23_PMNS)": -0.1501634161996092,
+          "log10(sin13_PMNS)": -0.2666824057618167,
+          "log10(dm21sq/dm31sq)": -3.4539429092375045
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.16448,
+        "median_sin_PMNS": [
+          0.7070436557132621,
+          0.7076794488646174,
+          0.5411499145903329
+        ],
+        "median_ratio": 0.00035160665855848104,
+        "median_m1_over_m3": 9.161786706735932e-06,
+        "median_Sigma_eV": 0.05043839731919674,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 0.3557284301960937,
+        "verdict": "不合格"
+      },
+      "M3_anarchy": {
+        "p_typicality": 0.15262,
+        "p_mc_error": 0.001137220891471837,
+        "log_evidence_gauss_approx": -1.6668175385000374,
+        "median": {
+          "log10(sin12_PMNS)": -0.1510970976343401,
+          "log10(sin23_PMNS)": -0.1488989671297004,
+          "log10(sin13_PMNS)": -0.2667583230293627,
+          "log10(dm21sq/dm31sq)": -0.7760992790337973
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.00055,
+        "median_sin_PMNS": [
+          0.7061596565757611,
+          0.7097428610571581,
+          0.541055326642474
+        ],
+        "median_ratio": 0.16745600305711048,
+        "median_m1_over_m3": 0.08217014083060789,
+        "median_Sigma_eV": 0.07590820342733531,
+        "frac_Sigma_lt_0.12eV": 0.99866,
+        "evidence_ratio_vs_M3": 1.0,
+        "verdict": "合格"
+      }
+    },
+    "logU_1/5-5": {
+      "M1_FN": {
+        "p_typicality": 0.47089,
+        "p_mc_error": 0.0015784568663729775,
+        "log_evidence_gauss_approx": -2.647769294486518,
+        "median": {
+          "log10(sin12_PMNS)": -0.4616592054441292,
+          "log10(sin23_PMNS)": -0.5510555993123061,
+          "log10(sin13_PMNS)": -1.0736244386302691,
+          "log10(dm21sq/dm31sq)": -2.843058245050579
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.01213,
+        "median_sin_PMNS": [
+          0.3454146828570062,
+          0.2811540868231851,
+          0.08440643571042841
+        ],
+        "median_ratio": 0.0014352969268336833,
+        "median_m1_over_m3": 0.0007815891669852675,
+        "median_Sigma_eV": 0.05149288111725107,
+        "frac_Sigma_lt_0.12eV": 0.99999,
+        "evidence_ratio_vs_M3": 0.17807116419590505,
+        "verdict": "不合格"
+      },
+      "M2_stochastic": {
+        "p_typicality": 0.15353,
+        "p_mc_error": 0.0011399935925258528,
+        "log_evidence_gauss_approx": -3.309077846965369,
+        "median": {
+          "log10(sin12_PMNS)": -0.1471232461986815,
+          "log10(sin23_PMNS)": -0.14767161428517697,
+          "log10(sin13_PMNS)": -0.2730938679665109,
+          "log10(dm21sq/dm31sq)": -4.936089379794258
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.26809,
+        "median_sin_PMNS": [
+          0.7126507619309554,
+          0.711751491217656,
+          0.5332196334974042
+        ],
+        "median_ratio": 1.1585389005975505e-05,
+        "median_m1_over_m3": 1.2494554291035315e-07,
+        "median_Sigma_eV": 0.049666851274752656,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 0.09191596325894642,
+        "verdict": "不合格"
+      },
+      "M3_anarchy": {
+        "p_typicality": 0.32471,
+        "p_mc_error": 0.0014807883572610907,
+        "log_evidence_gauss_approx": -0.9221972847515985,
+        "median": {
+          "log10(sin12_PMNS)": -0.14807778551602116,
+          "log10(sin23_PMNS)": -0.14576410356300445,
+          "log10(sin13_PMNS)": -0.27785237474216207,
+          "log10(dm21sq/dm31sq)": -1.0785353798436073
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.00066,
+        "median_sin_PMNS": [
+          0.7110861411965982,
+          0.7148845256219467,
+          0.5274091077287337
+        ],
+        "median_ratio": 0.08345735570210094,
+        "median_m1_over_m3": 0.026666076104269534,
+        "median_Sigma_eV": 0.06676653383375744,
+        "frac_Sigma_lt_0.12eV": 0.9993,
+        "evidence_ratio_vs_M3": 1.0,
+        "verdict": "合格"
+      }
+    },
+    "gauss": {
+      "M1_FN": {
+        "p_typicality": 0.26061,
+        "p_mc_error": 0.001388136981353065,
+        "log_evidence_gauss_approx": -2.582511472089429,
+        "median": {
+          "log10(sin12_PMNS)": -0.5152203396414561,
+          "log10(sin23_PMNS)": -0.5687042755602811,
+          "log10(sin13_PMNS)": -1.1155663630151844,
+          "log10(dm21sq/dm31sq)": -2.6958693203972626
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.00547,
+        "median_sin_PMNS": [
+          0.30533715897339986,
+          0.2699577031576633,
+          0.07663614263713567
+        ],
+        "median_ratio": 0.0020143302764767863,
+        "median_m1_over_m3": 0.0013068842161178418,
+        "median_Sigma_eV": 0.051851924291915624,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 0.31496182332032374,
+        "verdict": "不合格"
+      },
+      "M2_stochastic": {
+        "p_typicality": 0.15987,
+        "p_mc_error": 0.0011589287428483254,
+        "log_evidence_gauss_approx": -2.8690233063425294,
+        "median": {
+          "log10(sin12_PMNS)": -0.15074044139220472,
+          "log10(sin23_PMNS)": -0.14955786452883865,
+          "log10(sin13_PMNS)": -0.26727235000886623,
+          "log10(dm21sq/dm31sq)": -3.701425461004596
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.18461,
+        "median_sin_PMNS": [
+          0.7067398152050859,
+          0.7086668788020118,
+          0.5404153173130917
+        ],
+        "median_ratio": 0.00019887241133250154,
+        "median_m1_over_m3": 5.140405390845524e-06,
+        "median_Sigma_eV": 0.05020551284957209,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 0.2364979645684921,
+        "verdict": "不合格"
+      },
+      "M3_anarchy": {
+        "p_typicality": 0.1756,
+        "p_mc_error": 0.0012031817817769682,
+        "log_evidence_gauss_approx": -1.4272076287796236,
+        "median": {
+          "log10(sin12_PMNS)": -0.15069449178049488,
+          "log10(sin23_PMNS)": -0.15019250110593743,
+          "log10(sin13_PMNS)": -0.2663662632222631,
+          "log10(dm21sq/dm31sq)": -0.8557524700937922
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.00048,
+        "median_sin_PMNS": [
+          0.7068145942764369,
+          0.707632056825623,
+          0.5415439854384306
+        ],
+        "median_ratio": 0.13939510711958036,
+        "median_m1_over_m3": 0.06862138780641906,
+        "median_Sigma_eV": 0.07332165781494566,
+        "frac_Sigma_lt_0.12eV": 0.99909,
+        "evidence_ratio_vs_M3": 1.0,
+        "verdict": "合格"
+      }
+    }
+  },
+  "sensitivity_variant": {
+    "dirac": {
+      "M1_FN": {
+        "p_typicality": 0.34409,
+        "p_mc_error": 0.0015023051351173637,
+        "log_evidence_gauss_approx": -1.7116442257162103,
+        "median": {
+          "log10(sin12_PMNS)": -0.5357754715214297,
+          "log10(sin23_PMNS)": -0.6193280531974936,
+          "log10(sin13_PMNS)": -1.1847101814551673,
+          "log10(dm21sq/dm31sq)": -1.5353168765479235
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.0037,
+        "median_sin_PMNS": [
+          0.29122223361348654,
+          0.24025473013704157,
+          0.06535665532087585
+        ],
+        "median_ratio": 0.029152991329143254,
+        "median_m1_over_m3": 0.023258655452160507,
+        "median_Sigma_eV": 0.05935170049852992,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 35.174873002329214,
+        "verdict": "合格"
+      },
+      "M2_stochastic": {
+        "p_typicality": 0.20902,
+        "p_mc_error": 0.0012858096266555171,
+        "log_evidence_gauss_approx": -1.6934288785096592,
+        "median": {
+          "log10(sin12_PMNS)": -0.15114116997041208,
+          "log10(sin23_PMNS)": -0.1502938428430893,
+          "log10(sin13_PMNS)": -0.2669826764399942,
+          "log10(dm21sq/dm31sq)": -2.184969524847852
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.2081,
+        "median_sin_PMNS": [
+          0.7060879989382522,
+          0.7074669516100303,
+          0.5407758935104887
+        ],
+        "median_ratio": 0.0065317638559965864,
+        "median_m1_over_m3": 0.0009439422552393005,
+        "median_Sigma_eV": 0.053640812763929464,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 35.82146661241383,
+        "verdict": "合格"
+      },
+      "M3_anarchy": {
+        "p_typicality": 0.03518,
+        "p_mc_error": 0.0005826007861306059,
+        "log_evidence_gauss_approx": -5.271976218257529,
+        "median": {
+          "log10(sin12_PMNS)": -0.14963279570894034,
+          "log10(sin23_PMNS)": -0.1502032942483243,
+          "log10(sin13_PMNS)": -0.26804677186902065,
+          "log10(dm21sq/dm31sq)": -0.5724978951491211
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.00051,
+        "median_sin_PMNS": [
+          0.7085446192136178,
+          0.7076144709049287,
+          0.5394525223954204
+        ],
+        "median_ratio": 0.2676098563244445,
+        "median_m1_over_m3": 0.1783122391509542,
+        "median_Sigma_eV": 0.08596168965150561,
+        "frac_Sigma_lt_0.12eV": 0.99854,
+        "evidence_ratio_vs_M3": 1.0,
+        "verdict": "合格"
+      }
+    },
+    "seesaw_randomMR": {
+      "M1_FN": {
+        "p_typicality": 0.30946,
+        "p_mc_error": 0.0014618293621349928,
+        "log_evidence_gauss_approx": -2.6462839797468622,
+        "median": {
+          "log10(sin12_PMNS)": -0.49527454820053807,
+          "log10(sin23_PMNS)": -0.5418580921494076,
+          "log10(sin13_PMNS)": -1.0753535096650433,
+          "log10(dm21sq/dm31sq)": -2.951227557483902
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.00713,
+        "median_sin_PMNS": [
+          0.3196873501670434,
+          0.2871718776924112,
+          0.08407105364280401
+        ],
+        "median_ratio": 0.0011188514913360482,
+        "median_m1_over_m3": 0.0007494038974361859,
+        "median_Sigma_eV": 0.05125698194595653,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 0.22500503811805184,
+        "verdict": "不合格"
+      },
+      "M2_stochastic": {
+        "p_typicality": 0.14554,
+        "p_mc_error": 0.001115159667491611,
+        "log_evidence_gauss_approx": -3.173230600758329,
+        "median": {
+          "log10(sin12_PMNS)": -0.14948409173675542,
+          "log10(sin23_PMNS)": -0.15052937930111127,
+          "log10(sin13_PMNS)": -0.26659657873687354,
+          "log10(dm21sq/dm31sq)": -4.266789698194836
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.20534,
+        "median_sin_PMNS": [
+          0.7087872689453727,
+          0.7070833661155991,
+          0.5412568694132208
+        ],
+        "median_ratio": 5.410162400497634e-05,
+        "median_m1_over_m3": 1.3854370207477134e-06,
+        "median_Sigma_eV": 0.04986585289112068,
+        "frac_Sigma_lt_0.12eV": 1.0,
+        "evidence_ratio_vs_M3": 0.1328440883559844,
+        "verdict": "不合格"
+      },
+      "M3_anarchy": {
+        "p_typicality": 0.24763,
+        "p_mc_error": 0.0013649519519016043,
+        "log_evidence_gauss_approx": -1.1546514943542423,
+        "median": {
+          "log10(sin12_PMNS)": -0.14925958575194073,
+          "log10(sin23_PMNS)": -0.1501585702539902,
+          "log10(sin13_PMNS)": -0.26921682778659695,
+          "log10(dm21sq/dm31sq)": -1.2737271112611541
+        },
+        "obs": {
+          "log10(sin12_PMNS)": -0.2564308122614068,
+          "log10(sin23_PMNS)": -0.1314036786476314,
+          "log10(sin13_PMNS)": -0.8287886595888969,
+          "log10(dm21sq/dm31sq)": -1.5123711081638318
+        },
+        "contrast_fraction": 0.00042,
+        "median_sin_PMNS": [
+          0.7091537670876973,
+          0.7076873453479355,
+          0.538001110648808
+        ],
+        "median_ratio": 0.05324427143233436,
+        "median_m1_over_m3": 0.03064652946602705,
+        "median_Sigma_eV": 0.06370326691674125,
+        "frac_Sigma_lt_0.12eV": 0.99973,
+        "evidence_ratio_vs_M3": 1.0,
+        "verdict": "合格"
+      }
+    }
+  },
+  "verdict_flips": {
+    "M1_FN": {
+      "main": "不合格",
+      "sensitivity_dist": {
+        "logU_1/2-2": "不合格",
+        "logU_1/5-5": "不合格",
+        "gauss": "不合格"
+      },
+      "sensitivity_variant": {
+        "dirac": "合格",
+        "seesaw_randomMR": "不合格"
+      },
+      "dist_flipped": false,
+      "variant_flipped": true
+    },
+    "M2_stochastic": {
+      "main": "不合格",
+      "sensitivity_dist": {
+        "logU_1/2-2": "不合格",
+        "logU_1/5-5": "不合格",
+        "gauss": "不合格"
+      },
+      "sensitivity_variant": {
+        "dirac": "合格",
+        "seesaw_randomMR": "不合格"
+      },
+      "dist_flipped": false,
+      "variant_flipped": true
+    },
+    "M3_anarchy": {
+      "main": "合格",
+      "sensitivity_dist": {
+        "logU_1/2-2": "合格",
+        "logU_1/5-5": "合格",
+        "gauss": "合格"
+      },
+      "sensitivity_variant": {
+        "dirac": "合格",
+        "seesaw_randomMR": "合格"
+      },
+      "dist_flipped": false,
+      "variant_flipped": false
+    }
+  }
+}
