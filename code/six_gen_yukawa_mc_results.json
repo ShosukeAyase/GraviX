@@ -1,0 +1,356 @@
+{
+  "seed": 20261212,
+  "S_SM": 2.3026328107602896,
+  "S_crit": 3.5026328107602893,
+  "charges6": {
+    "u": [
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        0
+      ],
+      [
+        14,
+        11,
+        8,
+        5,
+        2,
+        0
+      ]
+    ],
+    "d": [
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        0
+      ],
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        2
+      ]
+    ],
+    "e": [
+      [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      [
+        10,
+        8,
+        6,
+        4,
+        2,
+        1
+      ]
+    ]
+  },
+  "main_dist": "logU_1/3-3",
+  "main_N": 200000,
+  "sensitivity_N": 100000,
+  "main": {
+    "M1_FN": {
+      "f_exceed_normalized": 0.0,
+      "f_mc_error": 0.0,
+      "f_exceed_raw": 0.072665,
+      "S_norm_median": 2.302790590681826,
+      "S_norm_p90": 2.3105700474737434,
+      "second_largest_y_median": 0.0875193329898308,
+      "frac_n_heavy_y_gt_0.39": {
+        "0": 0.0,
+        "1": 0.995655,
+        "2": 0.00434,
+        "3": 5e-06,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      },
+      "conditioned_accept_rate": 0.508165,
+      "conditioned_n": 101633,
+      "conditioned_f_exceed": 0.0,
+      "category": "棄却"
+    },
+    "M2_stochastic": {
+      "f_exceed_normalized": 0.073055,
+      "f_mc_error": 0.00058188472644932,
+      "f_exceed_raw": 1.0,
+      "S_norm_median": 2.3529549544087303,
+      "S_norm_p90": 3.110699337489147,
+      "second_largest_y_median": 0.39267099405538547,
+      "frac_n_heavy_y_gt_0.39": {
+        "0": 0.0,
+        "1": 0.49549,
+        "2": 0.35204,
+        "3": 0.11424,
+        "4": 0.030485,
+        "5": 0.00724,
+        "6": 0.000475
+      },
+      "conditioned_accept_rate": 0.0,
+      "conditioned_n": 0,
+      "conditioned_f_exceed": null,
+      "category": "棄却"
+    },
+    "M3_anarchy": {
+      "f_exceed_normalized": 0.999845,
+      "f_mc_error": 2.783666422185103e-05,
+      "f_exceed_raw": 1.0,
+      "S_norm_median": 8.270851843284095,
+      "S_norm_p90": 13.228993311007423,
+      "second_largest_y_median": 0.936,
+      "frac_n_heavy_y_gt_0.39": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 2e-05,
+        "6": 0.00072
+      },
+      "conditioned_accept_rate": 0.0,
+      "conditioned_n": 0,
+      "conditioned_f_exceed": null,
+      "category": "支持"
+    }
+  },
+  "sensitivity": {
+    "logU_1/2-2": {
+      "M1_FN": {
+        "f_exceed_normalized": 0.0,
+        "f_mc_error": 0.0,
+        "f_exceed_raw": 0.0,
+        "S_norm_median": 2.302722310242329,
+        "S_norm_p90": 2.303724208899534,
+        "second_largest_y_median": 0.07413352736442665,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "conditioned_accept_rate": 0.78615,
+        "conditioned_n": 78615,
+        "conditioned_f_exceed": 0.0,
+        "category": "棄却"
+      },
+      "M2_stochastic": {
+        "f_exceed_normalized": 0.04484,
+        "f_mc_error": 0.0006544415512480851,
+        "f_exceed_raw": 1.0,
+        "S_norm_median": 2.3515521401315658,
+        "S_norm_p90": 2.8613039280728683,
+        "second_largest_y_median": 0.38621573829836875,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 0.50725,
+          "2": 0.34149,
+          "3": 0.12473,
+          "4": 0.02213,
+          "5": 0.00423,
+          "6": 0.00016
+        },
+        "conditioned_accept_rate": 0.0,
+        "conditioned_n": 0,
+        "conditioned_f_exceed": null,
+        "category": "棄却"
+      },
+      "M3_anarchy": {
+        "f_exceed_normalized": 1.0,
+        "f_mc_error": 0.0,
+        "f_exceed_raw": 1.0,
+        "S_norm_median": 8.524954221210516,
+        "S_norm_p90": 12.249823079836048,
+        "second_largest_y_median": 0.936,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 4e-05
+        },
+        "conditioned_accept_rate": 0.0,
+        "conditioned_n": 0,
+        "conditioned_f_exceed": null,
+        "category": "支持"
+      }
+    },
+    "logU_1/5-5": {
+      "M1_FN": {
+        "f_exceed_normalized": 0.01146,
+        "f_mc_error": 0.00033658087289684184,
+        "f_exceed_raw": 0.1064,
+        "S_norm_median": 2.303031877103306,
+        "S_norm_p90": 2.4025541151948935,
+        "second_largest_y_median": 0.11244342579560118,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 0.86868,
+          "2": 0.11148,
+          "3": 0.01984,
+          "4": 0.0,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "conditioned_accept_rate": 0.2565,
+        "conditioned_n": 25650,
+        "conditioned_f_exceed": 0.0,
+        "category": "棄却"
+      },
+      "M2_stochastic": {
+        "f_exceed_normalized": 0.1244,
+        "f_mc_error": 0.0010436696795442513,
+        "f_exceed_raw": 1.0,
+        "S_norm_median": 2.3595213419559276,
+        "S_norm_p90": 4.071073153893285,
+        "second_largest_y_median": 0.4081068996481557,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 0.47457,
+          "2": 0.34903,
+          "3": 0.11946,
+          "4": 0.04398,
+          "5": 0.01141,
+          "6": 0.00142
+        },
+        "conditioned_accept_rate": 0.0,
+        "conditioned_n": 0,
+        "conditioned_f_exceed": null,
+        "category": "中間"
+      },
+      "M3_anarchy": {
+        "f_exceed_normalized": 0.99835,
+        "f_mc_error": 0.00012834630886784552,
+        "f_exceed_raw": 1.0,
+        "S_norm_median": 8.033722407445016,
+        "S_norm_p90": 14.897869620391129,
+        "second_largest_y_median": 0.936,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 0.00069,
+          "6": 0.00681
+        },
+        "conditioned_accept_rate": 0.0,
+        "conditioned_n": 0,
+        "conditioned_f_exceed": null,
+        "category": "支持"
+      }
+    },
+    "gauss": {
+      "M1_FN": {
+        "f_exceed_normalized": 0.00382,
+        "f_mc_error": 0.0001950745395996105,
+        "f_exceed_raw": 0.03943,
+        "S_norm_median": 2.302735188014166,
+        "S_norm_p90": 2.307707925290898,
+        "second_largest_y_median": 0.07774859261122674,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 0.97383,
+          "2": 0.01828,
+          "3": 0.00726,
+          "4": 0.00063,
+          "5": 0.0,
+          "6": 0.0
+        },
+        "conditioned_accept_rate": 0.62552,
+        "conditioned_n": 62552,
+        "conditioned_f_exceed": 0.0,
+        "category": "棄却"
+      },
+      "M2_stochastic": {
+        "f_exceed_normalized": 0.06032,
+        "f_mc_error": 0.0007528711549793896,
+        "f_exceed_raw": 1.0,
+        "S_norm_median": 2.3514087026343713,
+        "S_norm_p90": 2.9891516683724504,
+        "second_largest_y_median": 0.38779769413100085,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 0.50393,
+          "2": 0.34666,
+          "3": 0.11726,
+          "4": 0.02601,
+          "5": 0.00592,
+          "6": 0.00021
+        },
+        "conditioned_accept_rate": 0.0,
+        "conditioned_n": 0,
+        "conditioned_f_exceed": null,
+        "category": "棄却"
+      },
+      "M3_anarchy": {
+        "f_exceed_normalized": 0.99992,
+        "f_mc_error": 2.8283139853978198e-05,
+        "f_exceed_raw": 1.0,
+        "S_norm_median": 8.37018560478463,
+        "S_norm_p90": 12.942918584588108,
+        "second_largest_y_median": 0.936,
+        "frac_n_heavy_y_gt_0.39": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0,
+          "4": 0.0,
+          "5": 1e-05,
+          "6": 0.00026
+        },
+        "conditioned_accept_rate": 0.0,
+        "conditioned_n": 0,
+        "conditioned_f_exceed": null,
+        "category": "支持"
+      }
+    }
+  },
+  "category_flips": {
+    "M1_FN": {
+      "main": "棄却",
+      "sensitivity": {
+        "logU_1/2-2": "棄却",
+        "logU_1/5-5": "棄却",
+        "gauss": "棄却"
+      },
+      "flipped": false
+    },
+    "M2_stochastic": {
+      "main": "棄却",
+      "sensitivity": {
+        "logU_1/2-2": "棄却",
+        "logU_1/5-5": "中間",
+        "gauss": "棄却"
+      },
+      "flipped": true
+    },
+    "M3_anarchy": {
+      "main": "支持",
+      "sensitivity": {
+        "logU_1/2-2": "支持",
+        "logU_1/5-5": "支持",
+        "gauss": "支持"
+      },
+      "flipped": false
+    }
+  },
+  "overall_verdict": "機構次第"
+}

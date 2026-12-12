@@ -1,0 +1,237 @@
+{
+  "Nf3_SM": {
+    "mu_cross_GeV": null,
+    "lambda_min": 0.0036001244888952642,
+    "mu_lambda_min_GeV": 387368377662078.0,
+    "breakdown": null,
+    "y_at_threshold": null,
+    "lambda_at_end": 0.0073799026215403225,
+    "mu_end_GeV": 1.2229677289773328e+19,
+    "bounce_action_S": null,
+    "log10_expected_decays_in_hubble_volume": null
+  },
+  "A_degenerate_M500GeV": {
+    "mu_cross_GeV": 518.2186391307587,
+    "lambda_min": -1.2891887470139949,
+    "mu_lambda_min_GeV": 539.3675429946107,
+    "breakdown": [
+      "lambda_large",
+      539.3675429946107,
+      -1.2891887470139949
+    ],
+    "y_at_threshold": 2.871849489020175,
+    "lambda_at_end": -1.2891887470139949,
+    "mu_end_GeV": 539.3675429946107,
+    "bounce_action_S": 20.415121626318317,
+    "log10_expected_decays_in_hubble_volume": 169.34185852401734,
+    "log10_tau_over_t_universe_rough": -42.335464631004335
+  },
+  "A_degenerate_M1000GeV": {
+    "mu_cross_GeV": 1022.9002322069697,
+    "lambda_min": -8.313356893024375,
+    "mu_lambda_min_GeV": 1022.9002322069697,
+    "breakdown": [
+      "yukawa_nonperturbative",
+      1022.9002322069697,
+      6.370461684797757
+    ],
+    "y_at_threshold": 5.74369897804035,
+    "lambda_at_end": -8.313356893024375,
+    "mu_end_GeV": 1022.9002322069697,
+    "bounce_action_S": 3.1658625280066457,
+    "log10_expected_decays_in_hubble_volume": 177.94491044100587,
+    "log10_tau_over_t_universe_rough": -44.48622761025147
+  },
+  "A_degenerate_M2000GeV": {
+    "mu_cross_GeV": 2059.868112078963,
+    "lambda_min": -656.5624416164987,
+    "mu_lambda_min_GeV": 2059.868112078963,
+    "breakdown": [
+      "yukawa_nonperturbative",
+      2059.868112078963,
+      21.795715245354884
+    ],
+    "y_at_threshold": 11.4873979560807,
+    "lambda_at_end": -656.5624416164987,
+    "mu_end_GeV": 2059.868112078963,
+    "bounce_action_S": 0.0400859741607709,
+    "log10_expected_decays_in_hubble_volume": 180.51844249933282,
+    "log10_tau_over_t_universe_rough": -45.129610624833205
+  },
+  "B_top_hierarchy_replica": {
+    "mu_cross_GeV": 5827.813910014015,
+    "lambda_min": -0.2137976226504954,
+    "mu_lambda_min_GeV": 3343878629.39025,
+    "breakdown": null,
+    "y_at_threshold": 0.936,
+    "lambda_at_end": -0.04578368128115003,
+    "mu_end_GeV": 1.2229677289773328e+19,
+    "bounce_action_S": 123.10214090919236,
+    "log10_expected_decays_in_hubble_volume": 151.9149154742397,
+    "log10_tau_over_t_universe_rough": -37.97872886855993
+  },
+  "C_light_y0.01": {
+    "mu_cross_GeV": null,
+    "lambda_min": 0.05361111141097562,
+    "mu_lambda_min_GeV": 9160370.985873496,
+    "breakdown": null,
+    "y_at_threshold": 0.01,
+    "lambda_at_end": 0.15362930749741333,
+    "mu_end_GeV": 1.2229677289773328e+19,
+    "bounce_action_S": null,
+    "log10_expected_decays_in_hubble_volume": null
+  },
+  "sensitivity": {
+    "mt+1GeV": {
+      "Nf3": {
+        "mu_cross_GeV": 227495714198.34634,
+        "lambda_min": -0.00384152931169994,
+        "mu_lambda_min_GeV": 749477367690339.1,
+        "breakdown": null,
+        "y_at_threshold": null,
+        "lambda_at_end": -0.0003914168721491553,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": 6851.163412814116,
+        "log10_expected_decays_in_hubble_volume": -2748.64293675285,
+        "log10_tau_over_t_universe_rough": 687.1607341882125
+      },
+      "B": {
+        "mu_cross_GeV": 5379.750284033353,
+        "lambda_min": -0.22151448913464292,
+        "mu_lambda_min_GeV": 3277665396.2271347,
+        "breakdown": null,
+        "y_at_threshold": 0.936,
+        "lambda_at_end": -0.04971076818720411,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": 118.81365039545655,
+        "log10_expected_decays_in_hubble_volume": 153.74263968149734,
+        "log10_tau_over_t_universe_rough": -38.435659920374334
+      }
+    },
+    "mt-1GeV": {
+      "Nf3": {
+        "mu_cross_GeV": null,
+        "lambda_min": 0.010877765373831038,
+        "mu_lambda_min_GeV": 174055831866670.47,
+        "breakdown": null,
+        "y_at_threshold": null,
+        "lambda_at_end": 0.015129523989456616,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": null,
+        "log10_expected_decays_in_hubble_volume": null
+      },
+      "B": {
+        "mu_cross_GeV": 6188.1857961182895,
+        "lambda_min": -0.20624396909088707,
+        "mu_lambda_min_GeV": 3411429458.5907645,
+        "breakdown": null,
+        "y_at_threshold": 0.936,
+        "lambda_at_end": -0.04190093219276339,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": 127.61073783434342,
+        "log10_expected_decays_in_hubble_volume": 149.9916002670729,
+        "log10_tau_over_t_universe_rough": -37.497900066768224
+      }
+    },
+    "mH+0.17": {
+      "Nf3": {
+        "mu_cross_GeV": null,
+        "lambda_min": 0.0041799919236189444,
+        "mu_lambda_min_GeV": 395193737974842.4,
+        "breakdown": null,
+        "y_at_threshold": null,
+        "lambda_at_end": 0.007940593792319792,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": null,
+        "log10_expected_decays_in_hubble_volume": null
+      },
+      "B": {
+        "mu_cross_GeV": 5827.813910014015,
+        "lambda_min": -0.21329833642235674,
+        "mu_lambda_min_GeV": 3411429458.5907645,
+        "breakdown": null,
+        "y_at_threshold": 0.936,
+        "lambda_at_end": -0.045629460650700435,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": 123.39029694754345,
+        "log10_expected_decays_in_hubble_volume": 151.824514455409,
+        "log10_tau_over_t_universe_rough": -37.95612861385225
+      }
+    },
+    "mH-0.17": {
+      "Nf3": {
+        "mu_cross_GeV": null,
+        "lambda_min": 0.0030236425683606524,
+        "mu_lambda_min_GeV": 387368377662078.0,
+        "breakdown": null,
+        "y_at_threshold": null,
+        "lambda_at_end": 0.006823503375106658,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": null,
+        "log10_expected_decays_in_hubble_volume": null
+      },
+      "B": {
+        "mu_cross_GeV": 5712.415462874392,
+        "lambda_min": -0.21429515469551777,
+        "mu_lambda_min_GeV": 3277665396.2271347,
+        "breakdown": null,
+        "y_at_threshold": 0.936,
+        "lambda_at_end": -0.04593696789388591,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": 122.81633295427054,
+        "log10_expected_decays_in_hubble_volume": 152.00429673339406,
+        "log10_tau_over_t_universe_rough": -38.001074183348514
+      }
+    },
+    "alphas+0.001": {
+      "Nf3": {
+        "mu_cross_GeV": null,
+        "lambda_min": 0.005790874822557163,
+        "mu_lambda_min_GeV": 259660788747195.25,
+        "breakdown": null,
+        "y_at_threshold": null,
+        "lambda_at_end": 0.009840772962790493,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": null,
+        "log10_expected_decays_in_hubble_volume": null
+      },
+      "B": {
+        "mu_cross_GeV": 5827.813910014015,
+        "lambda_min": -0.2083770165252358,
+        "mu_lambda_min_GeV": 3086789023.12308,
+        "breakdown": null,
+        "y_at_threshold": 0.936,
+        "lambda_at_end": -0.04202987404180053,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": 126.30445290200336,
+        "log10_expected_decays_in_hubble_volume": 150.38519481222025,
+        "log10_tau_over_t_universe_rough": -37.59629870305506
+      }
+    },
+    "alphas-0.001": {
+      "Nf3": {
+        "mu_cross_GeV": null,
+        "lambda_min": 0.0013541632627506045,
+        "mu_lambda_min_GeV": 589559778664042.2,
+        "breakdown": null,
+        "y_at_threshold": null,
+        "lambda_at_end": 0.004877070807067745,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": null,
+        "log10_expected_decays_in_hubble_volume": null
+      },
+      "B": {
+        "mu_cross_GeV": 5712.415462874392,
+        "lambda_min": -0.2193582758571669,
+        "mu_lambda_min_GeV": 3695557414.77676,
+        "breakdown": null,
+        "y_at_threshold": 0.936,
+        "lambda_at_end": -0.049649222848081646,
+        "mu_end_GeV": 1.2229677289773328e+19,
+        "bounce_action_S": 119.98154601975882,
+        "log10_expected_decays_in_hubble_volume": 153.44389040773748,
+        "log10_tau_over_t_universe_rough": -38.36097260193437
+      }
+    }
+  }
+}
