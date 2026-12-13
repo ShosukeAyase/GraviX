@@ -11,9 +11,14 @@ computations, enumerations, and connections we actually carried out,
 under criteria fixed before each computation. Expert criticism is
 explicitly invited via GitHub Issues.
 
-**[Read REPORT.md](REPORT.md)** — the full report, written to be
-criticized claim by claim. Each claim carries its falsification
-condition and the script that reproduces it.
+**[Read REPORT.md](REPORT.md)** — the full report (~2,950 lines), written
+to be criticized claim by claim. Part I (§§2–7) gives the preregistered
+audits with definitions, derivations, computation procedures, sensitivity
+analyses, and falsification conditions in the text. Part II (§§8–12) gives
+three positive-construction routes (6D SM with Green–Schwarz cancellation,
+Dark Dimension, asymptotic safety) and the three resolutions of their
+interface conflict, with prediction/input accounting. §13 states the
+remaining debts precisely.
 
 ## Headline results (ours only)
 
@@ -47,7 +52,7 @@ condition and the script that reproduces it.
   Gram-determinant definition is our reconstruction and the physical
   assumptions are outside the formalization.
 
-Remaining debts are stated precisely in REPORT.md §8: generation number
+Remaining debts are stated precisely in REPORT.md §13: generation number
 unresolved (conditional explanation with strong conditions at best),
 mass hierarchy unresolved (no candidate predicts values).
 
