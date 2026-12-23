@@ -11,7 +11,7 @@ computations, enumerations, and connections we actually carried out,
 under criteria fixed before each computation. Expert criticism is
 explicitly invited via GitHub Issues.
 
-**[Read REPORT.md](REPORT.md)** — the full report (~4,040 lines), written
+**[Read REPORT.md](REPORT.md)** — the full report (~4,290 lines), written
 to be criticized claim by claim. Part I (§§2–7) gives the preregistered
 audits with definitions, derivations, computation procedures, sensitivity
 analyses, and falsification conditions in the text. Part II (§§8–12) gives
@@ -82,20 +82,38 @@ a conditional layer on top of the main accounting (§12.3, §12.5).
 - **Radion:** against preregistered criteria C1–C3 every existing
   mechanism fails, and coupling suppression is closed within the
   present model (§9.3).
-- **Accounting:** form 2 counts 12 predictions (3 conditional),
-  11 inputs, 4 unresolved — under explicitly stated absorption
-  assumptions; with no absorption the input count is 14, so the
-  precision of "11 inputs" is 11–14. The structural-input ledger has
-  seven items plus the μ–τ conditional layer (§12.5).
+- **Accounting:** form 2 counts 12 predictions (up to 7 conditional:
+  three neutrino masses, $m_H$, $y_t$, $y_b$, $g_Y$; strictly 4
+  unconditional plus the topologically conditioned absence of
+  $0\nu\beta\beta$ and one definitional quantity), 11 inputs,
+  4 unresolved — under explicitly stated absorption assumptions; with
+  no absorption the input count is 13–14. The bookkeeping total 27
+  separates into 26 observables plus input-only quantities such as
+  $M_f$. Forms 1/3 count 9/14/4 with the same unconditional count as
+  form 2; form 2's advantage is conditional predictions and
+  falsifiability. The structural-input ledger has seven items plus the
+  μ–τ conditional layer, repriced at strong 1 + medium 1
+  ($\theta_{23}=45^\circ$ strong, $\delta=\pm90^\circ$ medium)
+  (§12.5, §14.1).
 - **Falsifiability is concentrated in two conditions:** absence of
   $0\nu\beta\beta$ (discovery kills form 2) and the μ–τ reflection
   layer ($\theta_{23} = 45^\circ$, $\delta = \pm 90^\circ$) (§12.5).
 
-Remaining debts are stated precisely in REPORT.md §13: generation number
-unresolved (conditional explanation with strong conditions at best),
-mass hierarchy unresolved (no candidate predicts values). Part II debts
-(§13.3): $\Delta$ origin, $\Phi$ dynamics, B2 formulation, radion
-cancellation/coupling/sign, and the $\times 3178$ suppression shortfall.
+Construction attempts C1–C14 against the core debts (REPORT.md §14)
+produced partial objects, lemmas and class eliminations but **no
+completed construction**: the B2 defect coupling
+$\frac34\int b^L\wedge(f_Y+6f_X)$ is now derived (correcting a
+factor-of-two error that had imposed a spurious $4\mid m$ condition;
+minimal lattice $m$ is 2/4/4/8 by cycle class), the $\Delta$ debt
+narrowed to a kinetic-matrix specification, the EH-plus-minimal-matter
+$d=6$ fixed-point class was eliminated, and generation selectors
+number zero — three generations remain an input. Remaining debts are
+stated precisely in REPORT.md §§13–14: generation number and mass
+hierarchy unresolved, UV completion, radion cancellation/coupling/sign,
+and the $\times 3178$ suppression shortfall. Distance to a theory of
+everything: accounting precision and mathematical consistency advanced
+slightly; quantum-gravity formulation and confirmed new predictions
+were not approached.
 
 ## Repository contents
 

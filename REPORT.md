@@ -3243,13 +3243,15 @@ which the surviving predictions can be judged.
 | $y_\nu$ | $O(1)$ boundary value (input) | $\sim10^{-13}$, conditional prediction | boundary deviation, decay factor 0.997 to $M_f$ |
 | $0\nu\beta\beta$ | may be observed | **non-observation predicted** | may be observed; non-discovery does not kill |
 | $M_f$ window | $[10^{14},6\times10^{14}]$ GeV | lower bound only | only under $M_N=cM_f$ |
-| accounting ($\nu$ incl., of 27) | 9 pred., 14 in., 4 unres. | 12 pred. (3 cond.), 11 in., 4 unres. | 9 pred., 14 in., 4 unres. |
+| accounting ($\nu$ incl., bookkeeping total 27) | 9 pred., 14 in., 4 unres. | 12 pred. (3 cond.), 11 in., 4 unres. | 9 pred., 14 in., 4 unres. |
 | main debt | neutrino predictions paid away; desert lost; $m_H$ conditional | $\Phi$ dynamics, global anomaly; suppression short by $\times3178$ in $\ln$ | $M_N$ value and flavor structure; $m_H$ conditional |
 
 Accounting conventions for the comparison, stated once for all three forms.
-The common denominator is 27 quantities: SM19, the axion sector ($f_a$
-replacing $\theta_{\rm QCD}$), and 7 neutrino quantities (3 masses, 4
-PMNS). Form 2 totals $12+11+4=27$; forms 1 and 3 total $9+14+4=27$,
+The bookkeeping total 27 separates into 26 observables — SM19, the axion
+sector ($f_a$ replacing $\theta_{\rm QCD}$), and 7 neutrino quantities
+(3 masses, 4 PMNS) — plus input-only quantities such as $M_f$ with no
+corresponding observable (D48; see §14.1). Trade judgements must use the
+separated form. Form 2 totals $12+11+4=27$; forms 1 and 3 total $9+14+4=27$,
 with the two neutrino mass ratios booked as inputs via the flavour
 structure (minimal booking; the full $M_N$ structure carries more) —
 earlier versions left those two quantities in no column and quoted
@@ -3575,7 +3577,10 @@ produce no hierarchy, so MH-1 to MH-7 are untouched, and fixed-point-localized t
 would be debt transfer, not explanation. Residual uncertainties in the axion couplings
 are $O(1)$ (coupling evaluation scale, $\pi^0$–$\eta$ mixing coefficients), which does
 not affect the branch verdict but limits the precision of $f_a \sim 10^8$–$10^9$ GeV
-and $m_a$ of a few meV.
+and $m_a$ of a few meV; the corrected signature domain is
+$M_f\in[2,3]\times10^{14}$ GeV, $f_a\simeq1.0$–$5.4\times10^9$ GeV,
+$m_a\simeq1.05$–$5.70$ meV under the equal-$\xi$ absorption assumption
+(D57, §14.1).
 
 **Route B (Dark Dimension).** The input list is $\Lambda$ and $M_{\rm Pl}$ as observed
 inputs, the swampland conjectures (distance, de Sitter, weak gravity) as unproven
@@ -3673,7 +3678,9 @@ generation, fixed-point perturbative inflow vanishes at all four fixed
 points with global phase trivial (per-fixed-point $-1$ in the $SU(2)$
 mod-2 sector, product $+1$), and the defect sector passes in every
 decidable part (no domain walls, $\mathbb{Z}_4$ forbiddance unbroken
-through strings, no $\Phi$ Yukawa, inflow coefficient $3/4$), leaving
+through strings, no $\Phi$ Yukawa; defect coupling
+$\frac34\int b^L\wedge(f_Y+6f_X)$ as derived in C13/D63, correcting the
+$(f_Y+3f_X)$ form and removing the $4\mid m$ condition, §14.2), leaving
 $\Phi$ dynamics and the B2-formulation-dependent local phase
 cancellation undecided, the $y_\nu$ suppression quantitatively insufficient
 ($\ln$ suppression $0.0091$ against $28.9$, with all ten input-free
@@ -3687,9 +3694,10 @@ tensioning the desert prediction; accounting 12/11/4 under the absorption assump
 structural-input ledger and the $\mu$–$\tau$ conditional layer there,
 with the three neutrino masses conditional on a $\sim10^5$ e-fold scaling regime, and the claim
 limited to the orbifold background (§12.5). A's
-matter content $(8,24,12)$ passes existing fixed-point matter bounds in the
-benchmark scheme, so multiplicity is not currently an obstruction to any
-form. Form 3 ($M_N$ counted as an input) is debt
+matter content $(8,24,12)$ — form 2's $(10,24,13)$ with its added fields,
+$d=6$ bulk counting $(6,24,13)$ plus two tensors (§14.1) — passes existing
+fixed-point matter bounds in the benchmark scheme, so multiplicity is not
+currently an obstruction to any form. Form 3 ($M_N$ counted as an input) is debt
 transfer, but honest transfer: $\mu_N = M_N/k$ has stability eigenvalue
 $\lambda_\mu \approx -1$, three orders more relevant than the Yukawa directions, so
 counting it as an input is a scaling consequence unified with the Higgs mass and
@@ -3719,7 +3727,7 @@ Against the four conditions this project adopted for a completed theory of every
 count far below observable count, (3) experimental confirmation of a new prediction,
 (4) mathematical consistency and uniqueness — the present position is: condition (1)
 has a candidate in route C, unproven; condition (2) is partial — for the
-adopted joined model, 12 predictions (3 conditional) against 11–14
+adopted joined model, 12 predictions (up to 7 conditional, §14.1) against 11–14
 continuous inputs depending on absorption assumptions, plus a seven-item
 structural-input ledger and the $\mu$–$\tau$ conditional layer (§12.5),
 with gauge group and generation number not derived (route C alone is
@@ -3744,6 +3752,229 @@ honest accounting, and a method — preregistered audit with sensitivity-flip an
 no-post-hoc-repair rules — whose application to this problem is itself part of the
 record. The honest summary remains the title of this report: the specific, checkable
 claims are negative or conditional, and the problems that motivated the project are
+still open.
+
+
+## 14. Final integration (2026-12-24): decisive calculations D47–D63 and construction attempts C1–C14
+
+This section integrates the work done after §13 was frozen: decisive
+calculations and audits D47–D63 and fourteen preregistered construction
+attempts C1–C14 aimed at the named core debts ($\Delta$ origin, B2
+formulation, UV completion, radion stabilisation, forcing three
+generations). Source reports are in `reports/` (`AUDIT_FEEDBACK_D*.md`,
+`CONSTRUCT_*.md`, and the D47–D57 reports named below); check scripts are
+in `code/`. Nothing in this section overturns the headline verdicts of
+§§2–13. Where a later result corrects an earlier statement in this
+report, the correction is stated here and, where the earlier text is a
+single sentence, also fixed in place.
+
+### 14.1 Accounting, restated with the denominator separated
+
+The bookkeeping total 27 used in §12.5 is not a count of observables. It
+separates into **26 observables** (SM19, the axion sector with $f_a$
+replacing $\theta_{\rm QCD}$, and 7 neutrino quantities) **plus
+input-only quantities** such as $M_f$, which have no corresponding
+observable. Trade judgements ("spend one input, gain $k$ predictions")
+must be made in the separated form, since a trade that adds an
+input-only quantity also inflates the denominator and can preserve a
+ratio while buying nothing.
+
+With that convention, and after D47–D58:
+
+- **Form 2 (main form): 12 predictions, 11 inputs, 4 unresolved.**
+  The 11 inputs hold only under the absorption assumptions of §12.5;
+  releasing them (the $\Delta_L/\Delta_c$ ratio, $g_X$, $v_\Phi$) gives
+  **13–14 inputs**. Of the 12 predictions, up to **7 are conditional**:
+  the three neutrino masses (conditioned on a $\sim10^5$ e-fold scaling
+  regime; D47 showed that spending one extra input does *not* make them
+  unconditional, so the trade recorded as possible in the falsification
+  table's P3 is rejected), $m_H$ (downgraded to conditional in form 2
+  as well by the KK-threshold estimate D51, as it already was in forms
+  1/3), and $y_t$, $y_b$, $g_Y$ (conditional on the strong-coupling
+  boundary $\Lambda_s\simeq9.5/R$ of D53; D55 found no candidate that
+  restores any of them to unconditional). Strictly, the unconditional
+  remainder is **4 predictions, plus 1 strong topologically conditioned
+  prediction (absence of $0\nu\beta\beta$) and 1 definitional
+  quantity** (D58). Form 2 and forms 1/3 have the *same* unconditional
+  count, 8 against 8 in the pre-D51 counting (D54); form 2's advantage
+  is its conditional predictions and its falsifiability, and it is
+  retained as main form on that repriced basis.
+- **Forms 1 and 3: 9 predictions, 14 inputs, 4 unresolved**, $m_H$
+  conditional.
+- **The $\mu$–$\tau$ reflection layer** costs one discrete structural
+  input and buys conditional predictions graded **strong 1 + medium 1**,
+  not 2: $\theta_{23}=45^\circ$ is strong, while $\delta=\pm90^\circ$ is
+  a disjunction over sign and mass ordering and is graded medium. This
+  repricing applies to falsification condition P10; the layer is
+  retained because the strong condition alone is worth the price.
+- The structural-input ledger remains seven bundled items plus the
+  $\mu$–$\tau$ layer (§12.5). Matter content with form 2's added fields
+  is $(N_S,N_D,N_V)=(10,24,13)$ in four dimensions; route A alone is
+  $(8,24,12)$, and the $d=6$ bulk counting is $(6,24,13)$ plus two
+  tensors, pseudoscalar double counting resolved (C11, D61).
+- The signature domain, correcting earlier $f_a$ ranges in §§0, 8.4 and
+  13.3, is $M_f\in[2,3]\times10^{14}$ GeV,
+  $f_a\simeq1.0$–$5.4\times10^9$ GeV, $m_a\simeq1.05$–$5.70$ meV (D57),
+  under the equal-$\xi$ absorption assumption; $\xi_L\in[1.7,5.5]$ and
+  $\xi_c\in[6.9,295]$ are to be quoted separately, not as the old
+  "$(1$–$30)/R$" shorthand. The effective upper bound is
+  $\xi_c\sim10$–$17$ and the perturbative ceiling is
+  $\Lambda_s\simeq9.5/R$ (D53).
+
+D49 (non-supersymmetric FN assignments reproduce the orders as a
+magnitude assignment only; not a prediction, accounting unchanged) and
+the audit feedbacks D48, D52, D54, D56, D58–D62 changed no headline
+verdict; their role was to attach the conditions above to numbers that
+had been quoted without them.
+
+### 14.2 The B2 defect coefficient, and a corrected factor of two
+
+The most consequential construction result is in the B2 (two-form)
+sector, and it includes a correction to §12.3/§13.3 and to D18.
+
+C1 showed $\Delta$ is a normalisation, not a mass term, narrowing the
+debt to the definition of the twisted equivariant gerbe; C6 then
+refuted C1's lemma 2 by counterexample ($\theta=1/2$ is not forced) and
+withdrew that frame; C7 computed the inflow allocation
+$\kappa_{\rm GS}=1/4$, matching the fermion side, closing the local
+cancellation question (an audit noted this match is close to vacuous as
+evidence, since both sides are fixed by the same factorisation). C12
+eliminated defining $\sigma$ as an independent periodic scalar — it is
+not globally definable in the unbroken phase — and reduced the $U(1)$
+cocycle problem to large-gauge/fractional-flux period arithmetic, with
+$X_4$ treated as a differential character of the whole $\Gamma_n$
+bundle and $\Phi$ as a trivialisation of $L_X^{\otimes4}$.
+
+C13 derived the defect coupling coefficient from the bulk action. Two
+versions of C13 were produced in parallel lanes and disagreed; audit
+D63 adjudicated by independent derivation. The correct statement is:
+writing the $U(1)_X$ field strength on the string background as
+$f_X=f_0+\eta/4$, where $\eta$ is the localised flux with
+$\int_{D_2}\eta=1$, the quadratic terms of
+$Y_4\supset3f_Yf_X+9f_X^2$ ($N_{\rm gen}=3$) expand with **two** cross
+terms between background and bulk field, giving the defect coupling
+$\frac34\int b^L\wedge(f_Y+6f_X)$. The form
+$\frac34\int b^L\wedge(f_Y+3f_X)$ quoted in D18 (item 11e), C1 §4 and
+§13.3 above drops the symmetrisation factor 2 and is **corrected**.
+Consequently the condition $4\mid m$ on the $B$-lattice is **not**
+imposed by the defect sector; the earlier statement that the defect
+sector passes with "inflow coefficient $3/4$" survives only with the
+corrected polynomial. The $\theta$ Wess–Zumino term
+$\frac34\hat\theta(f_Y+3f_X)X_4$ (C12) is nevertheless correct and needs
+no correction: descent (gauge variation) and background-flux
+substitution (field derivative) differ by exactly this factor on
+quadratic terms, so the two polynomials differing is not a
+contradiction. The error in the rejected C13 version was treating the
+$\theta$-term derivation as an independent confirmation of the defect
+coupling. Three caveats from D63 attach to the adopted version: its
+reservation about the $\theta$ term is withdrawn; the logic of its
+well-definedness table must be read as bulk-period-dominated (the
+defect part alone is half-integral at $m=2$ for $\Gamma_2,\Gamma_6$,
+but the bulk period condition governs, so no extra condition arises);
+and all-channel cancellation, including possible string zero-mode
+anomaly contributions (D18 item 11g), remains open — if those do not
+vanish, a defect counterterm would be a new input.
+
+C14 settled the correlated period arithmetic left by C12. The
+correlation is an exact identity via the adjoint bundle $E$ of the $L$
+doublet: $t_2=\frac12f_Y^2-2c_2(E)$ and $X_4=-2c_2(E)$, common to
+$\Gamma_2$ and $\Gamma_6$, reducing the $Y_4$ gauge-part denominator
+from the uncorrelated 8 to 2 and excluding uncorrelated tuples
+explicitly. The minimal lattice parameter from period conditions alone
+(all $\Gamma_n$) is: **(A)** $m=2$ for cycles in a smooth spin
+background (the gravity term integralises by van der Blij,
+$\int p_1(TX)|_\Sigma\equiv0\pmod4$, stronger than C12's denominator 2;
+sharpness by the $S^4$ instanton value $-3/2$); **(B)** $m=4$ for
+abstract orientable non-spin cycles ($\mathbb{CP}^2$ trivial bundle,
+$-3/4$); **(C)** $m=4$ as an upper bound for stacky spin cycles
+($[S^4/\mathbb{Z}_2]$, $-3/4$; whether $m=2$ is attainable depends on
+a pairing-reachability question that remains open); **(D)** $m=8$ only
+for stacky non-spin cycles, outside the claimed domain
+($[\mathbb{CP}^2/\mathbb{Z}_2]$, $-3/8$). C14's intermediate conclusion
+that a defect condition unifies the minimum at $m=4$ is withdrawn with
+the $4\mid m$ correction above. "Correlations only lower denominators"
+is true within a fixed cycle class (set inclusion) and false across
+classes, where enlarging the class raises the denominator, as (B)–(D)
+show. Accounting price: none; the structural input "(global form,
+$B$-lattice) pair $+1$" loses its $4\mid m$ narrowing and stands as in
+D12. Uniqueness is not obtained: several admissible pairs remain, and
+the flat-gerbe/discrete choice in the differential-character lift is
+unpriced (D62).
+
+### 14.3 The other core debts: narrowing and class elimination, no construction
+
+- **$\Delta$ origin (C2, C10).** Input count unchanged; candidate
+  classes eliminated; the debt narrowed to the kinetic-term matrix $K$
+  at the $\Lambda_s$ boundary, $\Delta_i=\Lambda_s/\sqrt{K_i}$. The
+  requirement $K_L/K_c>1$ dissolved as projection-dependent. Two audit
+  conditions apply: $K$ identities are meaningless without fixing the
+  $\Lambda_s$ convention ($K_i=(9.5/\xi_i)^2$ rescales quadratically),
+  so identity searches must use convention-invariant quantities; and
+  the specification a UV construction must meet is asymmetric —
+  $K_c=O(1$–$10)$ but $K_L$ is only loosely bounded above (126–282
+  over the signature domain). The normalisations of $\Delta$ in C10,
+  C11 and C12 were never connected; only the ratio of kinetic to
+  Green–Schwarz coefficients is physical, and fixing that ratio's
+  definition is a precondition for further FRG or $K$ work (D62).
+- **UV completion (C3, C11).** No partial construction. C3 eliminated
+  the type-0$'$ reduction and concretised the debt. C11 formulated a
+  $d=6$ FRG ansatz for the bulk content $(6,24,13)$ plus two tensors
+  and computed the Einstein–Hilbert plus minimal-matter case
+  ($\eta=0$): no matter-inclusive fixed point exists in the scanned
+  domain, the formal perturbative fixed point
+  $(\tilde G_*,\tilde\Lambda_*)\approx(111,-14.7)$ lying far outside
+  the self-consistent region, matter nearly cancelling gravity and
+  pushing the fixed point to strong coupling. This eliminates the
+  class "construct a $d=6$ fixed point with EH plus minimal matter"
+  only: the tensor-as-scalars variant $(18,24,13)$ does not extend the
+  elimination, since two-form heat-kernel coefficients differ from
+  scalars, and the scan range excludes the tensor variant's formal
+  fixed point. In $d=6$ gauge, Yukawa and quartic couplings are all
+  relevant by power counting, so the critical-surface price could
+  differ by orders from $d=4$ — but that price must be quoted net of
+  directions forbidden by the orbifold projection or fixed by
+  anomaly/GS relations (D62). The debt is now one concrete computation:
+  all-components dynamical truncation, critical-surface dimension, and
+  boundary-value precision.
+- **Radion stabilisation (C5).** No partial construction; a
+  general power-sum lemma eliminates a class of potentials. Criteria
+  C1–C3 of §9.3 still all fail.
+- **Forcing three generations (C4, C8, C9).** C4 produced a conditional
+  selector; C8 rejected its window 1 as a selector, retracting that
+  partial progress; C9 did not achieve exclusion and narrowed the debt
+  to an all-components simultaneous dynamical truncation. Net: the
+  number of generation selectors is **zero** and $N_{\rm gen}=3$
+  remains an input, selected by observation; only $3\mid N_{\rm gen}$
+  is an output.
+
+### 14.4 Distance to a theory of everything, updated
+
+Against the four conditions of §13.4: (1) a consistent quantum-gravity
+formulation — **not approached**; C11 eliminated one truncation class
+and specified the computation that would be needed, which is debt
+narrowing, not a formulation. (2) Derivation of the SM with far fewer
+inputs than observables — accounting precision improved (denominator
+separation, conditional grading, repriced $\mu$–$\tau$ layer), but the
+input count did not fall and no core quantity was derived.
+(3) Confirmation of a new prediction — **not approached**; the
+discriminating tests ($0\nu\beta\beta$ absence, $\theta_{23}=45^\circ$,
+the meV axion signature domain above) are stated more sharply and
+remain in the future. (4) Mathematical consistency and uniqueness —
+advanced slightly: the B2 defect coefficient is derived rather than
+fitted, a factor-of-two error was found and corrected, period
+arithmetic is settled per cycle class, and several debts were narrowed
+to single named computations; uniqueness is still not obtained and
+vacuum selection is untouched.
+
+The honest summary is unchanged from §13.4 and is stated plainly so
+that the volume of D47–D63/C1–C14 is not mistaken for progress toward
+completion: **there is still no completed construction of any core
+debt.** What the cycle produced is partial objects, lemmas, class
+eliminations and narrower debts, under preregistered success/rejection
+criteria, with audit feedback applied between cycles. The specific,
+checkable claims remain negative or conditional, and the problems that
+motivated the project — why three generations, what generates the
+hierarchy, and whether the joined model has a UV completion — are
 still open.
 
 
