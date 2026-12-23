@@ -1,4 +1,4 @@
-# 0 of 137: Full Anomaly Cancellation Cannot Reproduce $m_b/m_t$, and Other Preregistered Audits of the Three-Generation Problem
+# 0 of 137 with Higgsinos, 2 of 1,507 without: Full Anomaly Cancellation and $m_b/m_t$, and Other Preregistered Audits of the Three-Generation Problem
 
 
 ## 0. What this report is, and what it is not
@@ -21,7 +21,9 @@ an anomalous FN $U(1)$ whose Green–Schwarz (GS) budget might force heavy extra
 generations, and a mixing-ratio no-go for local F-theory flavour models — and subjects
 each candidate to a computation whose pass/fail criteria were fixed in writing before the
 computation was run (§1). The outcomes are mostly negative: the candidates fail their
-preregistered tests, and the failures are quantitative (a count of 0 out of 137, a
+preregistered tests, and the failures are quantitative (a count of 0 out of 137 in the supersymmetric
+variant of §3 — and 2 out of 1,507 in its non-supersymmetric counterpart,
+see the correction in §0.2 — a
 probability of $0.00095$, exceedance fractions of $0.052$ and $0.0522$ against a
 threshold of $0.5$). A negative audit result is not a proof that the underlying problem
 is unsolvable; it is a record that a specific candidate, in a specific formulation, does
@@ -74,15 +76,20 @@ carried out under the method of §1. Concretely, Part I claims:
 
   1. A constant-term inconsistency in eq. (10) of Braun–Watari (arXiv:1408.6156),
   identified by an integrality check: the printed constant term differs from the value
-  implied by their own table by $\chi/24 - 25n/2$, i.e. a term $(25/2)n$ is missing;
+  implied by their own table by $-25n/2$, i.e. a term $(25/2)n$ is missing;
   only the $\chi/24$ form makes the tadpole bound $L_*$ integral at every point of the
   support (§2).
-  2. A complete enumeration showing that SU(5) relations plus full anomaly cancellation
-  admit **0 of 137** charge assignments reproducing the observed orders of magnitude,
-  with an analytic obstruction $e_b \le 0$ for the $m_b/m_t$ exponent; the GS-ratio-only
-  variant admits 34 assignments (14 distinct exponent patterns) and is degenerate (§3).
-  Full cancellation is too strong to have solutions; the GS condition is too weak to
-  force an assignment.
+  2. A complete enumeration of SU(5) relations plus full anomaly cancellation, in two
+  variants that differ by a premise the original text left unstated. In the
+  **supersymmetric** variant (Higgsinos contribute to the chiral anomalies) it admits
+  **0 of 137** charge assignments reproducing the observed orders of magnitude, with an
+  analytic obstruction $e_b \le 0$ for the $m_b/m_t$ exponent. In the
+  **non-supersymmetric** variant (Higgs doublets are scalars and do not contribute) the
+  same enumeration space admits **2 of 1,507**, best RMS $0.432$ dex, and the obstruction
+  does not apply. The GS-ratio-only variant (supersymmetric) admits 34 assignments
+  (14 distinct exponent patterns) and fails the preregistered weak-pass criterion for
+  lack of a common prediction for unused observables (§3). The headline therefore
+  depends on the supersymmetry premise, which is now stated wherever the result is used.
   3. The number $P(N'=3) = 0.00095$ ($4/4228$ in the SU(5) sub-ensemble; modes at
   $N'=155$ and $245$, median $230$) for equal-weight counting in the heterotic
   spectral-cover ensemble of Gabella–He–Lukas (arXiv:0808.2142). This is arithmetic on
@@ -96,7 +103,9 @@ carried out under the method of §1. Concretely, Part I claims:
   rarely ($f = 0.0731$, with a sensitivity flip, hence inconclusive, and $f \le 0.124$
   under all preregistered distributions), and the only class that crosses it reliably
   (anarchy, $f = 0.99985$) cannot reproduce the observed hierarchy (§5).
-  5. Two preregistered tests of the one candidate mechanism that could rescue that
+  5. Two preregistered tests, in the supersymmetric FN frame of the cited literature
+  (Higgsino contributions included in the anomaly conditions; §6), of the one candidate
+  mechanism that could rescue that
   connection — an anomalous FN $U(1)$ whose GS anomaly budget is independent of the
   generation number. Both fail: $f = 0.052$ with $\epsilon$ fixed, and $f = 0.0522$
   with the $\epsilon(C_2)$ relation included, against a pass threshold of $f \ge 0.5$
@@ -116,7 +125,7 @@ constant are assumed to sit at the Casimir scale), the stability-matrix eigenval
 count for route C (of the 12 diagonal Yukawa directions, 5 relevant and 7 irrelevant;
 the hierarchy is "half prediction, half input"), the axion coupling derivation for
 route A (which kills the $\Delta_{L,c} \sim M_f$ branch by 6–8 orders of magnitude
-against the CAST bound and leaves $\Delta_{L,c} \sim (1\text{–}30)/R$,
+against the CAST bound and leaves $\Delta_L\sim(1.7$–$5.5)/R$, $\Delta_c\sim(6.9$–$295)/R$ at $M_f=10^{14}$ GeV,
 $f_a \sim 10^8$–$10^9$ GeV, $m_a$ of a few meV), and the three costed resolutions of
 the A$\times$C neutrino conflict, including the finite-interval trajectory integral
 showing that the fixed-point suppression of $y_\nu$ between the Planck scale and
@@ -141,27 +150,39 @@ ledger and two continuous parameters absorbed without explicit note;
 the ledger, absorption assumptions, and domain limitation are now stated
 in §12.5, with the main totals unchanged under those stated assumptions.
 Two further audits (D31, D32, 2026-12-24) close the remaining
-accounting questions without changing any total: no additional
+accounting questions: no additional
 structure presently reduces the six relevant inputs $y_e,y_\mu,y_\tau,
 y_u,y_c$ and the Cabibbo angle on a net basis (the Koide and GST
 relations, substituted explicitly, are transfers, §13.2); and a
 falsification grading of form 2's fourteen stated predictions finds
-its falsifiability concentrated in two strong conditions —
+its falsifiability concentrated in the strong conditions —
 $0\nu\beta\beta$ absence and, for the conditional layer,
-$\mu$–$\tau$ reflection — with the meV axion + ALP decidable at
+$\theta_{23}=45^\circ$ ($\delta=\pm90^\circ$ is disjunctive and graded
+medium, D38) — with the meV axion + ALP decidable at
 IAXO-class sensitivity but escapable by raising $M_f$, and the rest
 weak (already bounded more strongly, disjunctive, or reproducing
 known facts). The eight scope inconsistencies that audit recorded in
 this text are corrected where they occur (§§8.5, 10.2, 12.3, 12.5,
-13.4).
+13.4). A subsequent adversarial review of Part II (D38, 2026-12-24)
+found twelve further items — three accounting inconsistencies
+(including the three forms' totals not sharing a denominator: forms
+1/3 are now booked $9+14+4=27$ on the common denominator, the two
+neutrino mass ratios counted as flavour-structure inputs), four
+numerical/conditionality slips, five presentation overstatements —
+all corrected in place; no headline verdict changed.
 
 ### 0.2 Corrections and self-reported errors
 
-Two errors in earlier versions of this project's reports are corrected in the present
+Three errors in earlier versions of this project's reports are corrected in the present
 text and flagged where they occur. First, an earlier estimate of the route-A axion mass
 was wrong because the coupling matrix had not been derived exactly; the corrected
 derivation (Part II (§§8–12)) reverses the conclusion about which branch of the model survives.
-Second, the route-A bound $m_D \le v/\sqrt{2} \simeq 123$ GeV was an arithmetic error:
+A third error, found by adversarial review on 2026-12-24 (D40), is corrected
+throughout: §3 (and §6) counted the Higgs doublets as Weyl fermions in the chiral
+anomaly coefficients without stating that this is the supersymmetric case
+(Higgsinos). The non-supersymmetric enumeration reverses the §3 headline
+(2 of 1,507, §3.4), and the title, §0.1, §3, §6, and §13.2 now carry the premise
+explicitly. Second, the route-A bound $m_D \le v/\sqrt{2} \simeq 123$ GeV was an arithmetic error:
 $v/\sqrt{2} = 174$ GeV, and with $y_\nu \le 1$ the upper end of the fundamental-scale
 window widens from $3\times10^{14}$ GeV to about $6\times10^{14}$ GeV. We list these
 because a report that asks to be checked claim by claim should model the behaviour it
@@ -242,7 +263,9 @@ history makes post-hoc editing visible, but there was no external registry and n
 independent party held the documents. A reader who does not trust the timestamps should
 therefore treat the thresholds as stated criteria rather than as proven pre-commitments,
 and judge the results by the margins: the headline failures are not borderline
-($0$ of $137$; $0.00095$ against $0.05$; $0.052$ against $0.5$), so no plausible
+($0$ of $137$ in the supersymmetric variant of §3, reversing to $2$ of $1{,}507$
+without Higgsinos — a premise error, not a threshold effect, corrected in §3;
+$0.00095$ against $0.05$; $0.052$ against $0.5$), so no plausible
 threshold adjustment after the fact would have changed the verdicts. The one verdict
 that is threshold-sensitive is recorded as inconclusive (§1.2), which is the opposite
 of the adjustment a favourable framing would have made.
@@ -298,9 +321,11 @@ Three further checks were applied to every candidate, in Part I and Part II alik
 convention stated each time. In Part II this becomes the explicit tables: route C alone
 is 9 predictions and 10 inputs among the 19 SM parameters, and 12 predictions, 10
 inputs, 4 unresolved (the PMNS parameters) among 26 including the neutrino sector; the
-three A$\times$C resolutions move these counts to 9/12/4 (form 1), 12/11/4 with the
+three A$\times$C resolutions move these counts, on the common denominator 27 of
+§12.5, to 9/14/4 (form 1), 12/11/4 with the
 three neutrino masses conditional (form 2; 11 under the absorption
-assumptions of §12.5, strictly 13–14), and 9/12/4 plus the $M_N$ flavour structure
+assumptions of §12.5, strictly 13–14), and 9/14/4 with the $M_N$ flavour structure
+counted among the 14 inputs
 (form 3). In all three forms the axion removes $\theta_{\rm QCD}$ from the input list
 and $f_a$ enters in its place: the count is unchanged, but an unmeasurable small number
 is exchanged for a measurable scale, which is an improvement in falsifiability rather
@@ -334,13 +359,16 @@ output in a JSON file of the corresponding name: `stage_a_braun_watari.py` (§2)
 `charge_enumeration.py` (§3), `stage_b_enumerate.py` (§4),
 `higgs_lifetime_ratio.py`, `six_gen_yukawa_mc.py`, `mass_hierarchy_mc.py`, and
 `neutrino_sector_mc.py` (§5 and the hierarchy assessment),
-`gs_budget_enumeration.py` and `epsilon_c2_enumeration.py` (§6),
+`gs_budget_enumeration.py` and `epsilon_c2_enumeration.py` with its C helper
+`epsilon_c2_enumeration.c` (§6),
 `route_a_axion_couplings.py`, `route_b_radion_calc.py`,
 `route_c_stability_matrix.py`, and `ac_form1_trajectory.py` (Part II), together with
 premise-check scripts (`ed03_premises_calc.py`, `verify1_calc.py`,
 `verify2_moduli_volume.py`, `direction_b_sensitivity.py`). The Lean formalization of §7
 is in `lean/NoGoCore.lean` (Lean 4.36.0 with Mathlib; compiles without warnings, no
-`sorry`, standard axioms only). The Japanese source reports in `reports/` contain the
+`sorry`, standard axioms only). Recompiling from a bare checkout requires fetching
+the Mathlib cache first (`lake exe cache get`, network required); without it,
+`lake env lean NoGoCore.lean` fails with `unknown module prefix 'Mathlib'`. The Japanese source reports in `reports/` contain the
 full preregistration drafts, the rejected routes with reasons, and the intermediate
 assessments; this English report is self-contained for its claims and does not ask the
 reader to consult them, but they are the record against which the preregistration
@@ -513,7 +541,11 @@ explains three generations nor counts against them, and it cannot be
 used as a sample for statistical selection of $N_{\rm gen} = 3$.
 Second, the only support point inside the paper's stated range
 $|N_{\rm gen}| \lesssim 10$ is $|N_{\rm gen}| = 8$ at $n = 2$. Third,
-normalizing the index weight $W = \exp(f(L_*))$ on the support (the
+normalizing the index weight $W = \exp(f(L_*))$ on the support — the ratios in the
+table are $\log_{10} W$ differences computed from the tabulated $L_*$ values and
+$K$ via $f(L)=L\ln(\sqrt{2\pi}K/L)$; they are hand-derived from
+`code/stage_a_results.json` quantities rather than stored under a dedicated JSON
+key, and were recomputed by hand in review (D40) — (the
 $\pm$ signs contribute a common factor 2, which cancels), the
 distribution is degenerate at the minimum reachable $|N_{\rm gen}|$:
 the next point is suppressed by $10^{-109.7}$ or more. The "Gaussian
@@ -537,7 +569,9 @@ coefficient is $\approx 3.09\,c_L$, whereas eq. (11) uses $5c_L$:
 the Gaussian form overestimates the suppression by a factor
 $5/3.09 \approx 1.6$ in the coefficient. It also underestimates the
 prefactor: $f(L_0) - K/6$ ranges from $33$ to $85$ in log-weight. The
-total error, $f(L_*(N)) - (K/6 - 5c_L N^2)$, is:
+total error, $f(L_*(N)) - (K/6 - 5c_L N^2)$, computed from the same $K$ and
+$\chi/24$ values (likewise not stored under a dedicated JSON key; hand-recomputed
+in review, D40), is:
 
 | $n$ | $N = 0$ | $N = 10$ | $N = $ minimum reachable $|N_{\rm gen}|$ |
 |---|---|---|---|
@@ -578,8 +612,18 @@ which $L_*$ is integral on the support for odd $n$ and agrees with
 Table 6 for even $n \ne 0$; or show that the Table 6 values, not
 eq. (10), are the erroneous side.
 
-## 3. 0 of 137: SU(5) relations plus full anomaly cancellation cannot
-reproduce $m_b/m_t$
+## 3. 0 of 137 with Higgsinos, 2 of 1,507 without: SU(5) relations plus
+full anomaly cancellation and $m_b/m_t$
+
+**Premise made explicit (correction, D40).** The anomaly coefficients below count
+the Higgs doublets $H_u, H_d$ as Weyl fermions. That is the **supersymmetric**
+case: only Higgsinos contribute to chiral anomalies; scalar Higgs doublets do
+not. The original text did not state this premise, and the headline result
+depends on it entirely. This section therefore reports both variants:
+supersymmetric (Higgsino contributions included; the preregistered enumeration
+as run) and non-supersymmetric (Higgs contributions removed; same enumeration
+space, same RMS criterion, recomputed in review). The analytic obstruction of
+§3.5 holds only in the supersymmetric variant.
 
 **Premises (cited).** Froggatt–Nielsen (FN) charges with
 $\epsilon \approx 0.22$ reproduce mass and mixing orders of magnitude
@@ -591,11 +635,16 @@ anomalous $U(1)$ is classical string phenomenology
 here. Our question was narrower and was fixed in advance
 (preregistration: `reports/CHARGE_ORIGIN.md` §3): if SU(5) relations
 are imposed — reducing the charges to 8 integers, 9 inputs with
-$\epsilon$, against 11 observables — does anomaly cancellation then
-*force* the assignment? The answer is no, in both directions: full
-cancellation admits no assignment reproducing the orders, and the
-GS-ratio condition admits too many. The enumeration is complete, and
-the primary result has a one-line analytic proof.
+$\epsilon$, against 11 observables (8 distinct exponent predictions; §3.6
+on why this is not an accounting advantage) — does anomaly cancellation then
+*force* the assignment? In the supersymmetric variant, no, in both
+directions: full cancellation admits no assignment reproducing the orders,
+and the GS-ratio condition admits too many without a common prediction for
+unused observables. In the non-supersymmetric variant full cancellation
+admits exactly two order-reproducing assignments, so the forcing question
+has the opposite answer at the level of counts, subject to the accounting
+caveats of §3.6. The enumeration is complete in both variants, and the
+supersymmetric result has a one-line analytic proof.
 
 ### 3.1 Setup: charges, exponents, observables
 
@@ -658,7 +707,7 @@ $$\mathrm{RMS} = \sqrt{\frac{1}{11}\sum_{k=1}^{11}
 \big(e_k \log_{10}\epsilon - \log_{10} \text{obs}_k\big)^2}\;<\;0.5,$$
 the $0.5$ dex being the allowance for unknown $O(1)$ coefficients.
 Verdict criteria, also fixed in advance: strong pass, $\le 3$
-order-reproducing assignments (in the minimal-maximum-charge class);
+order-reproducing assignments up to symmetry (in the minimal-maximum-charge class);
 weak pass, $\le 20$ with a common prediction for unused observables;
 fail, $0$ assignments (SU(5) relations too strong) or $\ge 21$
 (degeneracy too large to be a prediction). Changing the charge range,
@@ -668,7 +717,10 @@ prohibited in advance.
 
 ### 3.2 Anomaly coefficients and their exact reduction
 
-All fermions are left-handed Weyl fields:
+All fermions are left-handed Weyl fields. The Higgs rows are Higgsinos and
+are present only in the supersymmetric variant; in the non-supersymmetric
+variant $H_u, H_d$ are scalars, carry the same $U(1)_F$ charges $h_u, h_d$
+for the Yukawa exponents, and contribute nothing to any coefficient below:
 
 | field | SU(3)$\times$SU(2) | $Y$ | $U(1)_F$ charge | components |
 |---|---|---|---|---|
@@ -677,8 +729,8 @@ All fermions are left-handed Weyl fields:
 | $e^c_i$ | $(\mathbf 1, \mathbf 1)$ | $+1$ | $x_i$ | 1 |
 | $d^c_i$ | $(\bar{\mathbf 3}, \mathbf 1)$ | $+1/3$ | $y_i$ | 3 |
 | $L_i$ | $(\mathbf 1, \mathbf 2)$ | $-1/2$ | $y_i$ | 2 |
-| $H_u$ | $(\mathbf 1, \mathbf 2)$ | $+1/2$ | $h_u$ | 2 |
-| $H_d$ | $(\mathbf 1, \mathbf 2)$ | $-1/2$ | $h_d$ | 2 |
+| $\tilde H_u$ (Higgsino; SUSY variant only) | $(\mathbf 1, \mathbf 2)$ | $+1/2$ | $h_u$ | 2 |
+| $\tilde H_d$ (Higgsino; SUSY variant only) | $(\mathbf 1, \mathbf 2)$ | $-1/2$ | $h_d$ | 2 |
 | $\nu^c$ (if present) | $(\mathbf 1, \mathbf 1)$ | $0$ | $z$ | 1 each |
 
 With the conventions
@@ -733,7 +785,17 @@ agree. The consequences are exact:
   linear constraint in this charge parametrization, and $S$ — the
   combination that will matter below — is left completely free.
 
-Four variants were enumerated: (a) full cancellation, the primary
+In the **non-supersymmetric variant** the Higgs terms drop out:
+$A_{SU(3)^2U(1)_F} = S/2$, $A_{SU(2)^2U(1)_F} = S/2$,
+$A_{U(1)_Y^2U(1)_F} = 5S/6$, and $A_{U(1)_YU(1)_F^2} = 0$ identically
+(matter cancels generation by generation). Full cancellation of the four
+mixed anomalies is then equivalent to $S = 0$ alone; $H = h_u + h_d$ is
+unconstrained, so with the top normalization $h_u = -2x_3$ while $h_d$
+remains a free integer in range. This single unconstrained charge is what
+reverses the headline: $e_b = x_3 + y_3 + h_d$ can be made positive.
+
+Four variants were enumerated in the supersymmetric case, plus the
+non-supersymmetric full-cancellation variant (a$'$) in review: (a) full cancellation, the primary
 analysis — mixed anomalies zero and $0$–$3$ right-handed neutrinos
 (with $|z| \le 5$) chosen to cancel $A_{U(1)_F^3}$ and $A_{\rm grav}$,
 an assignment counting once if any such $z$ exists, with the minimal
@@ -766,22 +828,49 @@ source: `reports/CHARGE_ENUMERATION.md`).
 
 | Variant | Assignments satisfying conditions | Reproducing orders (RMS $< 0.5$ dex) | Best RMS |
 |---|---|---|---|
-| (a) Full cancellation (primary) | 137 | **0** | 2.00 dex |
+| (a) Full cancellation, SUSY (primary as run) | 137 | **0** | 2.00 dex |
+| (a$'$) Full cancellation, non-SUSY (review recomputation) | 1,507 | **2** | 0.432 dex |
 | (b) GS-ratio only (sensitivity) | 31,460 | **34** | 0.34 dex |
 | (b2) GS-ratio + remaining cancellation (reference) | 569 | **0** | 1.57 dex |
 | No anomaly condition (control) | 346,060 | 411 | 0.34 dex |
 
-Both preregistered fail conditions trigger: the primary analysis has
-*none*, and the sensitivity analysis is *degenerate* ($34 \ge 21$).
+In the supersymmetric variant the primary analysis has *none*. For the
+GS sensitivity analysis the preregistered criteria must be applied as
+written — up to symmetry, with a common prediction for unused observables
+required for a weak pass. The 34 assignments collapse to 14 exponent
+patterns: above the strong-pass bound ($14 > 3$), below the weak-pass count
+bound ($14 \le 20$), so the weak-pass verdict turns on the common-prediction
+condition. It is not met: the exponents common to all 14 patterns
+($e_c = 4$, $e(\sin\theta_{23}) = 2$) are among the fitted observables,
+while the unused observables (lepton mixing angles and phase) are not
+determined by the exponent patterns under the SU(5) relations. The GS
+variant therefore fails the weak-pass criterion explicitly, not merely by
+raw count; the earlier phrasing "both fail conditions trigger ($34 \ge 21$)"
+applied the count bound to the wrong quantity and is withdrawn.
+
+In the non-supersymmetric variant (a$'$), full cancellation admits 1,507
+assignments, of which exactly **2** reproduce the orders: both have
+$x = (2, 0, -2)$, $y = (0, 0, 0)$, $h_u = 4$, no right-handed neutrinos
+needed, and $h_d = 5$ (RMS $0.432$ dex, exponents
+$8,4,4,2,4,2,3,3,2,2,4$) or $h_d = 4$ (RMS $0.474$ dex, $e_b = 2$ in place
+of $3$). The count 2 is within the preregistered strong-pass bound
+($\le 3$ up to symmetry) as a count; whether it is a pass in substance is
+the accounting question of §3.6, and the $\epsilon$ sensitivity is not
+stable (0, 2, 1 order-reproducing assignments at
+$\epsilon = 0.15/0.22/0.30$). The recomputation was performed independently
+of the original script's field table (matter-only coefficients, $S=0$
+reduction) and cross-checked by brute-force substitution; the two
+assignments and the total 1,507 agree.
 Sensitivity in $\epsilon$: the counts of order-reproducing assignments
-at $\epsilon = 0.15 / 0.22 / 0.30$ are $0/0/0$ for (a), $9/34/49$ for
-(b), and $0/0/0$ for (b2). The primary conclusion is
-$\epsilon$-independent (and §3.5 shows why it must be); the GS count
+at $\epsilon = 0.15 / 0.22 / 0.30$ are $0/0/0$ for (a), $0/2/1$ for
+(a$'$), $9/34/49$ for (b), and $0/0/0$ for (b2). The supersymmetric
+conclusion is $\epsilon$-independent (and §3.5 shows why it must be); the GS count
 moves by a factor of five across the sensitivity range and is not a
 stable prediction. The control shows the RMS criterion is not
 unattainable in this space — 411 assignments pass with no anomaly
 condition, best RMS $0.34$ dex, the same best value as variant (b) —
-so the zeros in (a) and (b2) are caused by the anomaly conditions, not
+so the zeros in (a) and (b2) are caused by the anomaly conditions — in
+(a), specifically by the Higgsino contribution forcing $H = 0$ — not
 by the scoring.
 
 The 34 assignments in (b) overstate the degeneracy in one way and
@@ -794,15 +883,17 @@ $e(m_b/m_t)$ changes by $(t - 3t + 2t) - (2t - 2t) = 0$), preserves
 $H$, and preserves $S$; distinct exponent patterns among the 34 number
 14. Even after this quotient the count is far above the $\le 3$ strong
 pass threshold, the minimal maximum charge among the 34 is $4$ (no
-unique minimal class), and the count's $\epsilon$-instability above
-remains. Variant (b2) is instructive: restoring cubic and
+unique minimal class), the count's $\epsilon$-instability above
+remains, and no common prediction for unused observables exists, so the
+weak-pass criterion fails as recorded above. Variant (b2) is instructive: restoring cubic and
 gravitational cancellability on top of $H = 0$ already removes all 34,
 leaving 569 assignments with best RMS $1.57$ dex. The GS condition is
-too weak by itself, and every strengthening we tested is too strong;
-there is no intermediate variant in this family that forces the
-assignment.
+too weak by itself, and every strengthening we tested in the
+supersymmetric frame is too strong; the non-supersymmetric full-cancellation
+variant (a$'$) is the intermediate case the original text missed, and it
+admits two assignments.
 
-### 3.5 The analytic obstruction: $e_b \le 0$
+### 3.5 The analytic obstruction (supersymmetric variant only): $e_b \le 0$
 
 The zero in variant (a) is not a numerical accident of the charge
 bound. Under full cancellation, $S = 0$, i.e.
@@ -835,7 +926,9 @@ $x = (1, -1, -1)$, $y = (2, 1, 0)$, $h_u = 2$, $h_d = -2$, has
 $e_b = -3$, illustrating the overshoot.
 
 The proof uses only $S = 0$, $H = 0$, the normalization, and
-monotonicity. It is therefore independent of the charge bound
+monotonicity. The hypothesis $H = 0$ is exactly the Higgsino contribution:
+without it $h_d$ is free, $e_b = x_3 + y_3 + h_d$ is unconstrained by the
+argument, and the two assignments of variant (a$'$) have $e_b = 3$ and $2$. It is therefore independent of the charge bound
 $|q| \le 5$, of integrality (it holds for real charges), of
 $\epsilon$, and of the right-handed-neutrino charges — allowing them
 without bound does not change the conclusion, since they enter only
@@ -849,27 +942,41 @@ the accounting point of the next subsection.
 
 ### 3.6 Accounting, limits, falsification
 
-The attraction of the setup was the accounting: 8 charges plus
-$\epsilon$ is 9 inputs against 11 observables (8 distinct exponent
-predictions), with anomaly conditions reducing the effective freedom
-further. The enumeration shows the accounting advantage cannot be
-cashed: full cancellation has no order-reproducing solution at all,
-and the GS condition leaves 14 exponent patterns whose membership is
-$\epsilon$-unstable. The escapes from the obstruction each cost inputs
-that were not in the count: up to 3 right-handed-neutrino charges
-under full cancellation; unification-breaking insertions (e.g. adjoint
+The accounting offers no advantage to cash. 8 charges plus $\epsilon$ is
+9 inputs against 8 *distinct* exponent predictions (the 11 observables
+include 3 SU(5)-identified pairs, counted twice if quoted against 11);
+the charges are discrete selections (11 values each), and monotonicity,
+the top normalization, and the charge bound are structural choices not in
+the count. Inputs therefore already exceed independent predictions before
+anomaly conditions are imposed. What the enumeration shows is narrower:
+in the supersymmetric variant full cancellation has no order-reproducing
+solution at all and the GS condition leaves 14 exponent patterns,
+$\epsilon$-unstable, with no common prediction for unused observables; in
+the non-supersymmetric variant full cancellation leaves exactly two
+assignments, both with $y = (0,0,0)$ and no right-handed neutrinos, whose
+existence is a count statement, not an accounting surplus. The escapes
+from the supersymmetric obstruction each cost inputs that were not in the
+count — right-handed-neutrino charges are *not* among them, since variant
+(a) already allowed 0–3 of them and still admitted none — namely:
+unification-breaking insertions (e.g. adjoint
 Higgs) to correct the systematic down/lepton exponent offsets —
 observed $e(m_e/m_\tau) = 5.39$ vs $e(m_d/m_b) = 4.48$,
 $e(m_\mu/m_\tau) = 1.86$ vs $e(m_s/m_b) = 2.51$,
 $e(m_\tau/m_t) = 3.02$ vs $e(m_b/m_t) = 2.46$, all forced equal in
 pairs by the SU(5) relation; or exotic fields to modify $S$. Even a
 pass would have explained orders, not values. We record, per the
-preregistered fail handling, that charge assignments are not forced by
-SU(5) relations plus anomaly cancellation in this form: full
-cancellation is too strong and does not exist as an order-reproducing
-solution, the GS condition alone is too weak and degenerate.
+preregistered fail handling as corrected: in the supersymmetric form,
+charge assignments are not forced by SU(5) relations plus anomaly
+cancellation — full cancellation admits no order-reproducing solution and
+the GS condition fails the weak-pass criterion. In the non-supersymmetric
+form the same conditions admit two assignments; calling that a forcing
+would require the accounting surplus that does not exist, and the
+$\epsilon$-instability (0/2/1) further weakens it. The original
+unconditional recording is withdrawn.
 
-**Limits.** The result is conditional on the preregistered frame:
+**Limits.** Both variants are conditional on the preregistered frame, and
+the supersymmetric/non-supersymmetric distinction is now part of that
+frame:
 integer charges with $|q| \le 5$ for the enumeration counts (the
 obstruction itself needs neither), monotonicity aligned between
 sectors, factorized-texture singular-value exponents with $O(1)$
@@ -879,12 +986,15 @@ Models outside this frame — non-monotonic sector labelling, textured
 $O(1)$ coefficients doing real work, additional flavons with different
 $\epsilon$ — are not addressed.
 
-**Falsification.** Produce one assignment within the stated ranges and
-conditions with RMS $< 0.5$ dex under full cancellation; or find an
-error in the anomaly reduction of §3.2, the counting of §3.3, or the
-obstruction proof of §3.5. For the GS variant, show that the 14
-exponent patterns collapse to $\le 3$ under a symmetry quotient fixed
-independently of the result.
+**Falsification.** For the supersymmetric variant: produce one assignment
+within the stated ranges and conditions with RMS $< 0.5$ dex under full
+cancellation, or find an error in the anomaly reduction of §3.2, the
+counting of §3.3, or the obstruction proof of §3.5. For the
+non-supersymmetric variant: exhibit a third order-reproducing assignment,
+or an error in the $S = 0$ reduction. For the GS variant, exhibit a common
+prediction for unused observables across the 14 exponent patterns, or show
+that they collapse to $\le 3$ under a symmetry quotient fixed independently
+of the result.
 
 ## 4. $P(N'=3) = 0.00095$ in the heterotic spectral-cover ensemble
 
@@ -989,7 +1099,7 @@ Primary result (SU(5) sub-ensemble, $F_r$):
 | Total bundles | 4,228 |
 | Bundles with $N' = 3$ | 4 |
 | $P(N'=3)$ | $4/4228 = 0.00095$ |
-| Modes | $N' = 155$ and $245$ (21 bundles each, $\approx 1.0\%$ each) |
+| Modes | $N' = 155$ and $245$ (42 bundles each counting both signs of $\lambda$, $\approx 1.0\%$ each; 21 each with signs identified) |
 | Median / mean | 230 / 242 |
 | $P(N' \le 3)$ | 0.19% |
 | $P(N'$ a multiple of 3$)$ | 24.0% |
@@ -1004,8 +1114,9 @@ $N' = 2,3,6,8,9$: 4 each; $5$: 8; $10$: 16; $11$: 8; $1,4,7,12$: 0. Allowing
 discrete quotients does not rescue the count: bundles with $N'$ a multiple of
 3, $k = N'/3 \mid \chi = -480$, and $k \le 10$ number 68 of 4,228 (1.6%) in
 our enumeration (the published table's corresponding column sums to 58; the
-difference is the $(5,5)$ cell noted above, and neither value approaches the
-fail threshold).
+difference is the $(5,5)$ cell noted above, whose cause is unidentified, so
+neither 68 nor 58 is established as correct — we quote ours as our
+enumeration's value, and neither approaches the fail threshold).
 
 **Sensitivity** (all preregistered; $P(N'=3)$ in the SU(5) sub-ensemble
 unless stated):
@@ -1020,7 +1131,17 @@ unless stated):
 | C8: $|\lambda|$ minimal only | 0.00096 (4/4,176) | — |
 | All $n$ combined ($F_r$) | 0.0014 (20/14,240) | 237 |
 | E6 ($n=3$) | 0.0012 (12/9,788) | 246 |
-| SO(10) ($n=4$), the highest | 0.018 (4/224) | 40 |
+| SO(10) ($n=4$), the highest | 0.018 (4/224; see caveat) | 40 |
+
+Caveat on the SO(10) row and the quotient count: two of the four
+validation-discrepant cells, $(3,4)$ and $(4,4)$, belong to the SO(10)
+sub-ensemble, whose denominator is only 224; the 18 discrepant bundles are
+8% of it, so if the published table is right there, both numerator and
+denominator of $0.018$ could move. The SU(5) primary result is unaffected
+(§4.2), and no plausible correction of 18 bundles brings SO(10) near the
+fail threshold, but the SO(10) value itself is not established to the
+precision quoted. Likewise the quotient-rescue count depends on the
+discrepant $(5,5)$ cell (68 ours, 58 published, cause unidentified).
 
 Every value is far below the preregistered fail threshold $0.05$; no
 sensitivity analysis flips the verdict, so the "inconclusive on sensitivity
@@ -1152,7 +1273,7 @@ C: light control, all extra Yukawas $y = 0.01$):
 | Scenario | $y$ at threshold | $\lambda$ zero crossing | $\lambda_{\min}$ | $S$ | $\log_{10} N_{\rm dec}$ |
 |---|---|---|---|---|---|
 | $N_f=3$ (SM) | — | none at 1 loop | $+0.0036$ | $\approx 2393$ (higher-loop) | $\approx -804$ (higher-loop) |
-| A: $M = 0.5$ TeV | 2.87 | 518 GeV | $-1.29$ (truncated) | $\approx 20$ | $+169$ |
+| A: $M = 0.5$ TeV | 2.87 | 518 GeV | excluded by stop condition ($|\lambda|>1$ at 539 GeV) | — | — |
 | A: $M = 1$ TeV | 5.74 | — | — | — | excluded (non-perturbative) |
 | A: $M = 2$ TeV | 11.5 | — | — | — | excluded (non-perturbative) |
 | B: hierarchy replica | 0.936 | $5.8\times10^3$ GeV | $-0.214$ | 123 | $+152$ |
@@ -1161,11 +1282,15 @@ C: light control, all extra Yukawas $y = 0.01$):
 Scenario B is fully perturbative and is the reliable case:
 $\log_{10} N_{\rm dec} = +152$ (150–154 under the input variations above),
 so $\tau_6 \ll t_U$ with survival probability effectively zero. Scenario A at
-0.5 TeV is marginal ($y^2/4\pi \simeq 0.66$) but the zero crossing at 518 GeV
-precedes the $|\lambda| > 1$ truncation at 539 GeV, and
+0.5 TeV is marginal ($y^2/4\pi \simeq 0.66$). The only evidence retained
+from it is the zero crossing at 518 GeV, which precedes the
+$|\lambda| > 1$ stop at 539 GeV; $\lambda_{\min}$, $S$, and
+$\log_{10}N_{\rm dec}$ values obtained by integrating past the stop
+condition are extrapolations into the non-perturbative regime, are excluded
+from the evidence by the preregistered rule, and are no longer quoted.
 $\Delta\beta_\lambda \simeq -18$ per e-fold at threshold makes the sign and
-immediacy of the destabilization robust even though the quantitative
-$\tau_6$ is not. The $M = 1, 2$ TeV cases breach the perturbativity stop
+immediacy of the destabilization robust; no quantitative $\tau_6$ is claimed
+for this scenario. The $M = 1, 2$ TeV cases breach the perturbativity stop
 condition ($y = 5.7, 11.5 > \sqrt{4\pi}$; a sequential fermion above
 $\approx 620$ GeV is non-perturbative by itself) and were excluded, not
 counted as support. Scenario C shows no effect — indeed
@@ -1231,6 +1356,18 @@ $6\times6$):
 **$O(1)$ coefficients.** Main analysis: log-uniform modulus in $[1/3, 3]$,
 uniform phase, rescaled so $E|z|^2 = 1/3$. Sensitivity: log-uniform
 $[1/2, 2]$, $[1/5, 5]$, and complex Gaussian (same $E|z|^2$ normalization).
+
+**Scale correspondence (stated in review, D40).** The threshold
+$S_{\rm crit} = 3.50$ was derived from RG running with Yukawa initial values
+at $\mu_0 = m_t$, while the Monte Carlo singular values are dimensionless
+numbers normalized to a largest value of 0.936, with no intrinsic scale and
+no decoupling thresholds for the extra generations. The comparison therefore
+identifies the normalized singular values with Yukawas at $\mu_0$. The
+identification is numerically reasonable — $y \sim 0.39$ corresponds to a
+fermion mass of about 68 GeV, below $\mu_0$, and $y \sim 0.9$ to about
+156 GeV, near $\mu_0$, so threshold placement does not obviously move the
+verdict — but it is an assumption of the test, not a derived correspondence,
+and is recorded as such.
 
 **Normalization.** Each sample is rescaled by a common factor so the largest
 up-sector singular value equals the observed top Yukawa 0.936. This
@@ -1356,6 +1493,13 @@ produce a second zero charge).
 Note this does not conflict with §3: that enumeration imposed SU(5)
 relations; this candidate imposes GS conditions without SU(5) relations and
 asks about forced duplication at $N_f = 6$, not uniqueness at $N_f = 3$.
+Both sections, however, are in the **supersymmetric** FN frame: the
+literature conditions below include Higgsino contributions ($h_u, h_d$
+terms), as in §3's supersymmetric variant. §5, by contrast, is
+non-supersymmetric (one Higgs doublet). The frame switch between §5 and
+§6 was previously unstated and is now explicit; the §6 verdict is a verdict
+about supersymmetric FN models, and no non-supersymmetric version of the
+test has been run.
 
 ### 6.2 Preregistered test
 
@@ -1363,7 +1507,9 @@ Fixed in `reports/TWO_TOP_MECHANISM.md` before any enumeration:
 
 - Fix the GS universality conditions from the literature, including the
   treatment of $U(1)_X^2 U(1)_Y$ and $U(1)_X^3$, *before* enumerating.
-- Field content: $N_f$ generations of $Q, U, D, L, E$, two Higgs doublets,
+- Field content: $N_f$ generations of $Q, U, D, L, E$, two Higgs doublets
+  with their Higgsinos (supersymmetric frame; the $h_u, h_d$ terms in §6.3
+  are Higgsino contributions),
   one flavon (charge $-1$), no exotic chiral fields, no right-handed
   neutrinos.
 - Non-negative integer charges $\le 5$ (sensitivity $\le 6$);
@@ -1428,8 +1574,15 @@ shows they do.
 ### 6.4 Enumeration: method, completeness, result
 
 **Counting.** Assignments are counted as sector multisets (generation
-permutations identified), which suffices because Yukawa singular-value
-exponents are determined by sorted charges paired in ascending order. The
+permutations identified), as the preregistration specified, which suffices
+because Yukawa singular-value exponents are determined by sorted charges
+paired in ascending order. The resulting $f$ is therefore a fraction of
+sector-multiset assignments, not of labelled assignments, and the sorted
+pairing is the pairing that maximizes $S_6$ for given multisets; both
+choices are part of the measure. The sorted-pairing choice acts in the
+direction of larger $f$, so the fail verdict is conservative with respect
+to it, but $f = 0.052$ is a product of this measure choice and should not
+be quoted without it. The
 number of sector multisets is $\binom{8}{3} = 56$ at $N_f = 3$ and
 $\binom{11}{6} = 462$ at $N_f = 6$ (charges $0..5$), matching the code.
 At $N_f = 3$ all assignments satisfying the four conditions are enumerated
@@ -1440,7 +1593,13 @@ total 2,970,680,629 agrees with an independent count under a different
 grouping order.
 
 **The $S_6$ criterion is exact.** In the main analysis singular values are
-$\epsilon^n$ with $O(1)$ coefficients set to 1 (absolute normalization), so
+$\epsilon^n$ with $O(1)$ coefficients set to 1 (absolute normalization).
+The preregistration did not specify the $S_6$ normalization — §5 uses
+top-Yukawa normalization (largest singular value 0.936), §6.4 main analysis
+absolute normalization, under which most assignments have top Yukawa below
+1 — so the main-analysis normalization is a post-hoc choice, recorded as
+such. The top-normalized sensitivity ($f = 0.038$, table below) shows the
+verdict does not depend on it. With absolute normalization,
 $S_6 = \sum N_c \epsilon^{4n}$ over the 18 charged-fermion singular values.
 Nonzero exponents contribute at most $3\epsilon^4$ per coloured and
 $\epsilon^4$ per lepton singular value; even at $\epsilon = 0.30$ their
@@ -1475,7 +1634,10 @@ hierarchy; they do not rescue the candidate, whose claim was forced
 duplication at $N_f = 6$.
 
 **Accounting.** 17 charges ($5 \times 3 + 2$) plus $\epsilon$, four
-conditions, effective freedom $\approx 13$, against 11 observables. Even had
+conditions, against 11 observables. Quoting this as "effective freedom
+$\approx 13$" treats discrete charge selections as continuous degrees of
+freedom and overstates the comparison, as in §3.6; no accounting advantage
+is claimed. Even had
 the test passed, it would not have explained the values (MH-7), and $O(1)$
 coefficient freedom would remain.
 
@@ -1584,7 +1746,9 @@ $(m_0, m_1, m_2) = (1, 1, 2)$.
 ### 7.2 Proof
 
 The proof is short enough to give in full; the Lean file
-(`lean/NoGoCore.lean`, Lean 4.36.0 + Mathlib) formalizes exactly these steps
+(`lean/NoGoCore.lean`, Lean 4.36.0 + Mathlib; from a bare checkout run
+`lake exe cache get` first to fetch the Mathlib cache, network required,
+then compile — without the cache the import fails) formalizes exactly these steps
 for discrete measures and compiles with no `sorry`, using only the standard
 axioms `propext`, `Classical.choice`, `Quot.sound`.
 
@@ -1731,9 +1895,11 @@ enumerations of anomaly-consistent assignments admit $N_{\rm gen}=2,4,5$.
 The outputs, conditional on those inputs, are: $3\mid N_{\rm gen}$; the
 existence of right-handed neutrinos; an axion solving strong CP, as a
 necessary consequence of the GS mechanism rather than an added field; an
-accompanying photon-only ALP; the seesaw scale of neutrino masses under
-the assumption $M_N\sim M_f$; and the relation $M_{\rm Pl}=RM_f^2$ between
-the fundamental scale $M_f$ and the radius. Not output: mass hierarchies,
+accompanying photon-only ALP. Not outputs, despite earlier listing: the
+seesaw scale of neutrino masses, which follows only under the added
+assumption $M_N\sim M_f$, and the relation $M_{\rm Pl}=RM_f^2$, which is
+the dimensional-reduction definition of $M_f$ given $R$, not a derived
+result. Not output: mass hierarchies,
 mixing angles and CP phases (bulk Yukawas give uniform zero-mode overlaps;
 fixed-point-localized kinetic terms could manufacture hierarchies only by
 adding per-generation inputs, a transfer of debt we do not count as
@@ -1830,8 +1996,11 @@ $4|\mathbf v_\gamma|\sim10^{-4}$–$10^{-2}$ GeV$^{-1}$ across the window,
 exceeding the CAST bound $g_{a\gamma}<0.66\times10^{-10}$ GeV$^{-1}$
 ($m_a\lesssim0.02$ eV) [CAST17] by six to eight orders of magnitude.
 $\Delta_{L,c}\sim M_f$ is dead, and with it an earlier order-of-magnitude
-estimate $m_a\sim10^{-8}$ eV, which we retract. The model survives with
-$\Delta_{L,c}\sim(1$–$30)/R\sim10^9$–$10^{11}$ GeV. Representative values
+estimate $m_a\sim10^{-8}$ eV, which we retract. The model survives only
+with $\Delta_{L,c}$ of order $1/R$, in regions that differ by sector:
+at $M_f=10^{14}$ GeV the scan below gives $\xi_L\equiv\Delta_LR\in[1.7,5.5]$
+and $\xi_c\equiv\Delta_cR\in[6.9,295]$ (the "$(1$–$30)/R$" shorthand in
+earlier versions described neither). Representative values
 at $\Delta_L=\Delta_c=\xi/R$:
 
 | $M_f$ [GeV] | $\xi$ | $f_a$ [GeV] | $m_a$ | $g_{a\gamma}^{\rm dir}$ | $g_{a\gamma}^{\rm mix}$ | $g_{a'\gamma}$ | $4|\mathbf v_\gamma|$ |
@@ -1843,12 +2012,17 @@ at $\Delta_L=\Delta_c=\xi/R$:
 | $3\times10^{14}$ | 3 | $1.9\times10^{9}$ | 3.1 meV | $2.0\times10^{-14}$ | $1.2\times10^{-12}$ | $2.3\times10^{-12}$ | $2.3\times10^{-12}$ |
 | $3\times10^{14}$ | 10 | $2.8\times10^{9}$ | 2.0 meV | $3.8\times10^{-12}$ | $7.9\times10^{-13}$ | $5.5\times10^{-13}$ | $3.8\times10^{-12}$ |
 
-(couplings in GeV$^{-1}$). Scanning for
+(couplings in GeV$^{-1}$; the first row, $m_a=27$ meV, lies outside the
+$m_a\lesssim0.02$ eV range of the quoted CAST bound, so stellar-cooling
+limits are the applicable comparison there). Scanning for
 $4|\mathbf v_\gamma|<0.66\times10^{-10}$ GeV$^{-1}$ and
 $f_a>10^9$ GeV (an SN 1987A-scale nucleon-coupling criterion) restricts
 $\Delta_L$ to within a few times $1/R$ — the balance between the $b^L$ and
 $c^L$ photon couplings — while $\Delta_c$ ranges wider. The surviving
-signature is a meV-scale axion ($f_a\sim10^8$–$10^9$ GeV,
+signature is a meV-scale axion ($f_a$ up to $\sim2.8\times10^9$ GeV in
+the table; the lower part of that range sits below the $f_a>10^9$ GeV SN
+criterion just used, so survival there rests on that criterion's
+accuracy, cf. §12.3),
 $g_{a\gamma}\sim10^{-12}$–$10^{-11}$ GeV$^{-1}$, in dielectric-haloscope
 target range) accompanied by a massless ALP with comparable or larger
 photon coupling, just below CAST and stellar limits and within reach of
@@ -2019,8 +2193,12 @@ $1$–$100$ keV [GMOV22], with astrophysical constraints favoring at most a
 few hundred keV and $R\sim1$–$30\,\mu$m [LS23]; neutrino mass scale
 $m_\nu\sim m_{\rm KK}\sim\Lambda^{1/4}$ with a keV sterile tower and a
 $B-L$ gauge boson at $m_{B-L}\sim100$ GeV, $g_{B-L}\sim10^{-10}$ [MVV25];
-and axion decay constant $f_a\sim M_5\sim10^9$–$10^{10}$ GeV, hence
-$m_a\sim0.6$–$6$ meV [GV24]. Two debts are transferred, not paid: the DM
+and axion decay constant $f_a\sim M_5$; over the $M_5$ window just
+stated that gives $f_a\sim3\times10^8$–$10^9$ GeV and
+$m_a\sim6$–$19$ meV, whereas the cited range $f_a\sim10^9$–$10^{10}$ GeV,
+$m_a\sim0.6$–$6$ meV [GV24] implicitly carries an unstated $O(10)$
+coefficient in $f_a\sim M_5$. The A/B overlap statements below are
+therefore coefficient-dependent, not fixed by the scaling alone. Two debts are transferred, not paid: the DM
 abundance matches only under the initial-condition and lifetime
 assumptions, and neutrino mixing angles and the detailed hierarchy remain
 Yukawa inputs — the model gives the scale, not the flavor structure.
@@ -2053,7 +2231,9 @@ inflation. Because the SM brane's internal structure is outside the model,
 it is in principle compatible with brane flavor mechanisms and with routes
 A and C; it is an orthogonal module. Its meV axion overlaps in mass with
 route A's, and the decay constants partially overlap
-(A: $f_a\sim10^8$–$10^9$ GeV; B: $10^9$–$10^{10}$ GeV), so identifying the
+(A: $f_a$ up to $\sim2.8\times10^9$ GeV; B: $3\times10^8$–$10^9$ GeV from
+$f_a\sim M_5$ over its window, or $10^9$–$10^{10}$ GeV in the cited
+normalization), so identifying the
 two axions is a question worth posing but not one we resolve.
 
 ### 9.3 Radion stabilization and the fine-tuning measure
@@ -2190,7 +2370,9 @@ recorded as re-investigation, not progress.
 ### 10.1 Framework
 
 Asymptotic safety plus the Standard Model is, in our survey, the only route
-with a parameter-free held-out prediction that subsequently matched:
+with a held-out prediction carrying no free parameter beyond measured SM
+inputs ($m_t$ and the gauge couplings), conditional on $A_\lambda>0$ and
+the desert, that subsequently matched:
 Shaposhnikov–Wetterich predicted in 2009 that, if no new scale intervenes
 below the Planck scale and the gravity-induced anomalous dimension obeys
 $A_\lambda>0$, then $m_H=126$ GeV within a few GeV [SW09]; the measured
@@ -2233,8 +2415,15 @@ to zero at the fixed point and Dirac neutrino masses are dynamically small
 without a seesaw scale [EH22]. Eichhorn–Gyftopoulos–Held further argue that
 the near-diagonality of CKM versus the large PMNS mixing follows from the
 same structure: CKM relations $|V_{ud}|^2+|V_{us}|^2\approx1$ and
-$|V_{cd}|^2+|V_{cs}|^2\approx1$ are properties of an IR-attractive fixed
-line, satisfied by data at $10^{-5}$ and $10^{-3}$ precision respectively,
+$|V_{cd}|^2+|V_{cs}|^2\approx1$ are claimed as properties of an
+IR-attractive fixed line, satisfied by data at $10^{-5}$ and $10^{-3}$
+precision respectively. As stated these two relations are unitarity
+identities — the deviations are $-|V_{ub}|^2\approx-1.4\times10^{-5}$ and
+$-|V_{cb}|^2\approx-1.7\times10^{-3}$ for any unitary CKM matrix, with no
+asymptotic-safety input — so whatever non-trivial content the cited claim
+has (presumably a relation among the small elements themselves) is not
+distinguished from unitarity in this formulation, and we do not count
+these two relations as evidence;
 while the smallness of $y_\nu$ switches off the attraction in the lepton
 sector, tying large PMNS mixing to $\sum m_\nu\lesssim O(1)$ eV [EGH25].
 Our integration reads these as stages of one cascade — UV fixed point
@@ -2270,10 +2459,15 @@ $\sim1.2\times10^5$ e-folds, or an already-small boundary value.) (2) No new par
 discovery of superpartners, extra dimensions, or a TeV $Z'$ breaks the
 premise of the $m_H$ prediction and demotes its success to coincidence. The
 asymmetry — null results accumulate credit, one discovery collapses it —
-is intrinsic. (3) The CKM relations above, with measured deviations of
-about $-1.0\times10^{-5}$ and $-1.75\times10^{-3}$; in the cited claim
-their precision measures the length of the asymptotic-safety scaling regime,
-so future precision measurements test the mechanism. (4) Near-criticality
+is intrinsic. (3) The CKM relations above are, as formulated, unitarity identities
+(deviations $-|V_{ub}|^2$ and $-|V_{cb}|^2$); the cited claim that their
+precision measures the length of the asymptotic-safety scaling regime is
+therefore not a test of the mechanism in this form, and is downgraded to
+a cited claim pending a formulation with non-trivial content beyond
+unitarity. This also qualifies §11's counting of "3 CKM combinations"
+among the predictions: if two of the combinations are these, they are
+not predictions, and the prediction count would fall accordingly; the
+count is retained below only as the cited accounting, flagged here. (4) Near-criticality
 of the Higgs vacuum, $\lambda(M_{\rm Pl})\approx0$, testable through
 precision $m_t$ measurements fixing the sign-change scale of $\lambda$.
 
@@ -2411,10 +2605,15 @@ but the theory does not — this is the calculation's largest condition. For
 $f_g<0$ the $g_Y$ fixed point is not real and the framework collapses;
 $f_g>0$ remains a premise. Sector-dependent $f_y$ shifts $r$ per sector;
 sign flips require $O(1)$ inter-sector differences, so small non-universality
-does not change conclusions. Eigenvalues are $O(0.1$–$1)$ dimensionless,
-i.e. $\sim G/(16\pi^2)\approx1.4\times10^{-3}$ per e-fold physically, so
-relevant growth is at most $e^{0.004}$ per e-fold and two-loop corrections
-cannot flip signs; marginal zero modes are exact by flavor symmetry.
+does not change conclusions. Most eigenvalues are $O(0.1$–$1)$
+dimensionless, but the gauge entries are not: $-41/6\approx-6.83$
+(relevant, $g_3,g_2$) and $+41/3\approx13.67$ ($g_Y$). With
+$G/(16\pi^2)\approx1.42\times10^{-3}$ per e-fold physically, the fastest
+relevant growth is $6.83\times1.42\times10^{-3}\approx9.7\times10^{-3}$
+per e-fold, i.e. at most $e^{0.0097}$ per e-fold (an earlier version
+stated $e^{0.004}$, inconsistent with the table above), and two-loop
+corrections cannot flip signs; marginal zero modes are exact by flavor
+symmetry.
 
 Conclusion: the hierarchy is half prediction, half input. Route C alone does
 not complete the flavor structure; it does, however, specify exactly what
@@ -2457,7 +2656,14 @@ $\tilde G_*=2.50$, $\theta_{1,2}\approx3.96,1.63$. The margin is
 scheme-dependent, however: with a type Ia cutoff the boundary constant
 $31/2\to7/2$ gives $N_D<23.5$, and $(8,24,12)$ lies 0.5 outside. A dynamical
 truncation (arXiv:1510.07018) finds no matter bound within its validity
-range $N_S\lesssim20$. So at current approximation level matter
+range $N_S\lesssim20$. Form 2's own added fields must be counted
+separately: gauging $U(1)_X$ adds one vector and the complex scalar
+$\Phi$ two real scalars, giving $(N_S,N_D,N_V)=(10,24,13)$ before any
+$\Phi$-potential sector. The conclusion survives and in fact strengthens:
+the benchmark boundary becomes $N_D<15.5+26-5=36.5$ (margin 12.5) and
+the type-Ia boundary $N_D<3.5+26-5=24.5$, so form 2 lies 0.5 *inside*
+where route A alone lies 0.5 outside. The $(8,24,12)$ line is exact for
+forms 1 and 3; form 2 is $(10,24,13)$. So at current approximation level matter
 multiplicity is not an obstruction to the join, but fixed-point existence
 remains truncation evidence, not proof; the check is 4-dimensional and says
 nothing about the KK tower or 6D gravity above $M_f$, and the values of
@@ -2523,8 +2729,13 @@ boundary value becomes an input ($+1$); the scale $M_N\sim M_f$ is an input
 ($+1$), the window being a combination of bounds, not a derived value;
 $\theta_{\rm QCD}$ out, $f_a$ in (net zero, but the input changes from an
 unmeasurable angle to a quantity axion searches measure — a genuine gain in
-testability); PMNS 4 unresolved. Total: **9 predictions, 12 inputs,
-4 unresolved**. Remaining predictions: $0\nu\beta\beta$ may be observed
+testability); PMNS 4 unresolved; and the two neutrino mass ratios,
+which neither the $y_\nu$ boundary value nor the $M_N\sim M_f$ scale
+fixes (they fix only the heaviest mass), booked here as inputs via the
+$M_N$/$y_\nu$ flavour structure ($+2$, a minimal booking: the full
+structure carries more). Total, on the common denominator of 27
+quantities (SM19 + axion sector + 7 neutrino quantities, §12.5):
+**9 predictions, 14 inputs, 4 unresolved**. Remaining predictions: $0\nu\beta\beta$ may be observed
 (C's non-observation prediction is retracted; exclusion of the inverted
 hierarchy region by next-generation experiments would pressure form 1); the
 $M_f$ window and $y_\nu\sim O(1)$; the meV axion plus massless ALP; and C's
@@ -2735,7 +2946,12 @@ resolved at period level in §8.5: admissible
 $(\Gamma_n,\Lambda^{(m)})$ pairs exist, at the price of one discrete
 structural input and no unit-charge strings. The three components left
 undecided at that stage have since been decomposed and evaluated in every
-part decidable by substitution (2026-12-24). (8) Mixed torsion: for
+part decidable by substitution (2026-12-24). Component (9), the B2
+tensor-quantization item (charge lattice and differential-cohomology
+definition of the non-chiral 2-form GS term), is not separately
+decidable: it is the unformulated remainder into which the undecided
+parts of (10) and (11) below both fall, and is recorded as depending on
+external mathematical formulation, not as a pass. (8) Mixed torsion: for
 $\Gamma_1,\Gamma_2$, $\Omega_7^{\rm Spin}(BG)=0$ and the component
 passes outright. For $\Gamma_3,\Gamma_6$, the 3-primary part was
 evaluated explicitly: $\int_W I_8$ has vanishing fractional part by index
@@ -2888,12 +3104,21 @@ $M_f\in[2,3]\times10^{14}$ GeV, $\xi=\Delta R\in[3,10]$,
 $f_a\simeq0.83$–$2.8\times10^9$ GeV, $m_a\simeq2$–$7$ meV, the
 quadrature-summed photon coupling satisfies stellar-cooling and CAST
 bounds at one-third of the limit or below, the SN1987A guideline
-$f_a\gtrsim10^9$ GeV (nucleon coupling uncomputed in this model, so the
-lower edge moves with that guideline's accuracy) is met, misalignment
-abundance is $10^{-3}$ of dark matter at most (no overclosure; the axion
-is not the dark matter and form 2 does not claim it), thermal production
-gives $\Delta N_{\rm eff}\approx0.027$, and isocurvature is suppressed
-by the small dark-matter fraction. The tension visible only in the
+$f_a\gtrsim10^9$ GeV guideline (nucleon coupling uncomputed in this
+model) is met only above $f_a=10^9$ GeV; the stated range's lower edge,
+$0.83\times10^9$ GeV, does not meet it, so survival at the lower edge
+rests on that guideline's accuracy. On the post-inflationary-breaking
+branch, misalignment abundance is $10^{-3}$ of dark matter at most (no
+overclosure; the axion is not the dark matter and form 2 does not claim
+it), thermal production gives $\Delta N_{\rm eff}\approx0.027$, and
+isocurvature is suppressed by the small dark-matter fraction. These
+axion numbers do not carry over to the pre-inflationary-breaking branch
+(i) below: there the axion is a light spectator during inflation,
+isocurvature depends on $H_{\rm inf}/f_a$ and the initial angle
+$\theta_i$, and the misalignment abundance is $\theta_i$-dependent
+rather than the post-inflationary average — $H_{\rm inf}$ and
+$\theta_i$ would be further inputs on that branch, and the package as
+stated holds on one branch at a time, not simultaneously. The tension visible only in the
 simultaneous substitution is the string sector: the same $M_f$ range,
 under $v_\Phi\sim M_f$, gives $G\mu\simeq8\times10^{-10}$–$2\times10^{-9}$,
 within CMB bounds but $8$–$19$ times the pulsar-timing-array bound
@@ -2936,7 +3161,8 @@ form 2's assumption, equally underived at present.
 The model: C's fixed point as skeleton, A's 4D effective theory (SM, three
 right-handed neutrinos, four pseudoscalars) as matter content, A's discrete
 outputs ($3\mid N_{\rm gen}$, $\nu_R$, GS axion, ALP) with the surviving
-region $\Delta_{L,c}\sim(1$–$30)/R$, $f_a\sim10^8$–$10^9$ GeV, meV axion.
+regions $\xi_L\in[1.7,5.5]$, $\xi_c\in[6.9,295]$ at $M_f=10^{14}$ GeV
+(§8.4), $f_a$ up to $\sim2.8\times10^9$ GeV, meV axion.
 $y_\nu$ remains irrelevant at the fixed point; exactly on the critical
 surface $y_\nu\equiv0$, and a deviation decays by only a factor $0.997$
 from Planck to $M_f$ (§12.3), so $y_\nu(M_f)$ is effectively the boundary
@@ -2954,8 +3180,11 @@ Accounting: SM19 goes from 9 predictions, 10 inputs to **9 predictions,
 11 inputs** ($\theta_{\rm QCD}$ out, $f_a$ in, $M_N$ in; counting
 $\Delta_L,\Delta_c$ separately would add one more input, and our $+1$ for
 $f_a$ rests on the survival region pinning $\Delta_L$ near $1/R$, an
-optimistic count we flag). With neutrinos: **9 predictions, 12 inputs,
-4 unresolved (PMNS) plus the flavor structure of $M_N$**. The last clause
+optimistic count we flag). With neutrinos, booking the two neutrino mass
+ratios as inputs via the flavour structure of $M_N$ ($+2$, minimal, as in
+form 1): **9 predictions, 14 inputs, 4 unresolved (PMNS)**, on the
+common denominator of 27 (§12.5). The full flavour structure of $M_N$
+carries more than these two minimal inputs. The last clause
 matters: $M_N$ is generically a complex symmetric $3\times3$ matrix, and
 "+1 input" holds only under a single-scale ansatz such as
 $M_N\propto\mathbb{1}$, itself an assumption requiring justification. In
@@ -2999,10 +3228,19 @@ which the surviving predictions can be judged.
 | $y_\nu$ | $O(1)$ boundary value (input) | $\sim10^{-13}$, conditional prediction | boundary deviation, decay factor 0.997 to $M_f$ |
 | $0\nu\beta\beta$ | may be observed | **non-observation predicted** | may be observed; non-discovery does not kill |
 | $M_f$ window | $[10^{14},6\times10^{14}]$ GeV | lower bound only | only under $M_N=cM_f$ |
-| accounting ($\nu$ incl.) | 9 pred., 12 in., 4 unres. | 12 pred. (3 cond.), 11 in., 4 unres. | 9 pred., 12 in., 4 unres. + $M_N$ structure |
+| accounting ($\nu$ incl., of 27) | 9 pred., 14 in., 4 unres. | 12 pred. (3 cond.), 11 in., 4 unres. | 9 pred., 14 in., 4 unres. |
 | main debt | neutrino predictions paid away; desert lost; $m_H$ conditional | $\Phi$ dynamics, global anomaly; suppression short by $\times3178$ in $\ln$ | $M_N$ value and flavor structure; $m_H$ conditional |
 
-Accounting conventions for the comparison, stated once for all three forms:
+Accounting conventions for the comparison, stated once for all three forms.
+The common denominator is 27 quantities: SM19, the axion sector ($f_a$
+replacing $\theta_{\rm QCD}$), and 7 neutrino quantities (3 masses, 4
+PMNS). Form 2 totals $12+11+4=27$; forms 1 and 3 total $9+14+4=27$,
+with the two neutrino mass ratios booked as inputs via the flavour
+structure (minimal booking; the full $M_N$ structure carries more) —
+earlier versions left those two quantities in no column and quoted
+$9+12+4=25$ for forms 1/3 against form 2's 27. On this common
+denominator forms 1 and 3 do converge to the same accounting, as claimed
+below.
 $M_f$ is counted as an input in form 2 (where only a lower bound survives)
 and treated as fixed by the window or by $M_N=cM_f$ in forms 1 and 3, which
 is why the input counts differ by construction rather than by physics;
@@ -3075,8 +3313,12 @@ $f_a$, A's mixing contribution alone is $\sim1.9$ times B's
 ($|C_{a\gamma}|\sim1$) photon coupling, with direct terms of either sign,
 so the coupling ratio is $O(1)$-compatible, and both obey the QCD relation
 $m_a\simeq5.7\,{\rm meV}\,(10^9\,{\rm GeV}/f_a)$, so the overlap window
-$f_a\sim10^9$–$2.8\times10^9$ GeV, $m_a\sim2$–$6$ meV is a genuine common
-experimental window (MADMAX/IAXO class). But identification requires
+$f_a\sim10^9$–$2.8\times10^9$ GeV, $m_a\sim2$–$6$ meV is a common
+experimental window (MADMAX/IAXO class) — coefficient-dependent on the
+B side, since $f_a\sim M_5$ over B's own window gives
+$3\times10^8$–$10^9$ GeV and the cited B range carries an unstated
+$O(10)$ coefficient (§9.2); with the scaling value the overlap widens
+downward rather than vanishing. But identification requires
 unifying A's 6D compactification ($1/R_A\sim10^9$–$3\times10^{10}$ GeV)
 with B's 5D radius ($R_B\sim5\,\mu$m), which is unconstructed, and A's
 massless companion ALP has no B counterpart — its presence or absence is
@@ -3123,9 +3365,10 @@ common have been carried out (2026-12-24): the critical-surface trajectory
 gives $y_\nu\equiv0$ exactly and a deviation decay of $0.997$ to $M_f$
 ($\ln$ suppression $0.0091$ to the electroweak scale against $28.9$
 required, short by $\times3178$, with the large-$f_g$ rescue
-self-inconsistent); A's matter content $(8,24,12)$ passes the existing
-fixed-point matter bounds in the benchmark scheme (margin scheme-dependent,
-$0.5$ outside in type Ia); and the $m_H$ threshold correction downgrades
+self-inconsistent); A's matter content $(8,24,12)$ — form 2's $(10,24,13)$ with its added
+$U(1)_X$ and $\Phi$ — passes the existing fixed-point matter bounds in
+the benchmark scheme (margin scheme-dependent; $0.5$ outside in type Ia
+for $(8,24,12)$, $0.5$ inside for form 2's $(10,24,13)$); and the $m_H$ threshold correction downgrades
 $m_H$ to conditional in forms 1 and 3. None of the three flipped a form's
 accounting total; together they convert three open quantitative debts into
 stated conditions. The integrated model remains C's skeleton with A's
@@ -3139,10 +3382,16 @@ whether a single observation kills the form, forces a layer/branch/
 input change, or is already bounded more strongly, disjunctive, or a
 reproduction of known facts. Strong: $0\nu\beta\beta$ absence
 (all-orders; discovery kills form 2, non-discovery does not confirm
-it) and, against the conditional layer only, $\mu$–$\tau$ reflection
-($\theta_{23}=45^\circ$, $\delta=\pm90^\circ$, with essentially no
-radiative-correction escape hatch, already under ordering-dependent
-pressure, §12.3). Medium: the meV axion + massless ALP package,
+it). Against the conditional layer only, $\mu$–$\tau$ reflection
+$\theta_{23}=45^\circ$ is strong (essentially no radiative-correction
+escape hatch), but $\delta=\pm90^\circ$ is a disjunction — the sign
+branch is not fixed by the layer, and its test sharpens only once the
+mass ordering, itself not predicted by form 2, is settled — so by the
+same standard that grades the cosmic-string disjunction weak below,
+the $\delta$ prediction carries a disjunctive discount and is graded
+medium, not strong; neither the sign branch nor the ordering is in the
+structural ledger. The layer is already under ordering-dependent
+pressure (§12.3). Medium: the meV axion + massless ALP package,
 decidable at IAXO-class sensitivity (target a few
 $\times10^{-12}$ GeV$^{-1}$ [IAXO12], against the CAST bound
 $g_{a\gamma}<0.66\times10^{-10}$ GeV$^{-1}$, extended run
@@ -3160,7 +3409,7 @@ $\Delta N_{\rm eff}\approx0.027$ with axion dark-matter fraction
 $\sim10^{-3}$. Route B's correlated predictions are not part of this
 package: B's accounting is in no form and its radion debts are
 unresolved (§9.3). "Most falsifiable of the three forms" is thus
-accurate exactly insofar as it rests on the two strong conditions.
+accurate exactly insofar as it rests on the strong conditions above ($0\nu\beta\beta$ absence, and $\theta_{23}=45^\circ$ against the conditional layer).
 
 
 ## 13. Remaining debts, stated precisely
@@ -3242,13 +3491,18 @@ The mechanism comparison (12-dimensional observable vector, $2\times10^5$ sample
 model) gives: FN/clockwork-type, main analysis $p = 0.0030$ but a sensitivity flip,
 hence **inconclusive** by the rule of §1.2 (median $V_{us}/V_{cb} = 5.04$ against the
 observed $5.5$); stochastic hierarchy rejected ($p = 5\times10^{-5}$); anarchy
-rejected ($p \approx 0$). The charge assignments that FN-type mechanisms need are not
-forced: SU(5) relations plus full anomaly cancellation admit 0 of 137 assignments with
-the observed orders (best RMS $2.00$ dex; the analytic obstruction is that $S = 0$,
-$H = 0$ suppresses the $m_b/m_t$ exponent, $e_b \le 0$), and the GS-ratio condition
-alone admits 34 assignments in 14 exponent patterns, unstable under $\epsilon$
-variation. Full cancellation is too strong to exist; the GS condition is too weak to
-force. Exotic fields or sector-dependent $\epsilon$ would change the enumeration, but
+rejected ($p \approx 0$). The charge assignments that FN-type mechanisms need are not forced in any
+accounting sense (§3.6: 9 inputs against 8 distinct exponent predictions).
+In the supersymmetric frame, SU(5) relations plus full anomaly cancellation
+admit 0 of 137 assignments with the observed orders (best RMS $2.00$ dex;
+the analytic obstruction is that $S = 0$, $H = 0$ suppresses the $m_b/m_t$
+exponent, $e_b \le 0$), and the GS-ratio condition alone admits 34
+assignments in 14 exponent patterns, $\epsilon$-unstable and failing the
+weak-pass criterion for lack of a common prediction for unused observables.
+In the non-supersymmetric frame full cancellation admits 2 of 1,507
+(best RMS $0.432$ dex, $\epsilon$-unstable), so the earlier unconditional
+"full cancellation is too strong to exist" is withdrawn; what survives is
+that neither frame yields an accounting surplus. Exotic fields or sector-dependent $\epsilon$ would change the enumeration, but
 adding them after the failure is exactly the post-hoc repair §1.2 forbids; they would
 require a new preregistration and a reason independent of the failure.
 
@@ -3388,7 +3642,7 @@ two or more of the six for at most one discrete selection.
 $y_\nu(M_{\rm Pl}) \in [0.42, 0.78]$ survives to $M_f$ essentially unsuppressed — but
 $y_\nu$ is then an input, not a prediction, since $\beta_{Y_\nu}$ is multiplicative
 with $Y_\nu^* = 0$ and an exact fixed-point start gives $y_\nu \equiv 0$; accounting
-9/12/4 with $m_H$ downgraded to conditional (threshold estimate
+9/14/4 on the common denominator 27, with $m_H$ downgraded to conditional (threshold estimate
 $|\delta m_H|\gtrsim10$ GeV when $y_\nu\sim O(1)$ is active above $M_N$),
 desert prediction lost to the new scale $M_f$. Form 2 (C priority, Dirac
 retained) has the highest falsifiability ($0\nu\beta\beta$ absent to all
@@ -3424,8 +3678,9 @@ form. Form 3 ($M_N$ counted as an input) is debt
 transfer, but honest transfer: $\mu_N = M_N/k$ has stability eigenvalue
 $\lambda_\mu \approx -1$, three orders more relevant than the Yukawa directions, so
 counting it as an input is a scaling consequence unified with the Higgs mass and
-cosmological constant accounting; accounting 9/12/4 plus the $M_N$ flavour structure
-(the "+1" holds only under a single-scale ansatz, since $M_N$ is generically a
+cosmological constant accounting; accounting 9/14/4 on the common denominator 27, the $M_N$ flavour structure
+counted among the inputs (the minimal count holds only under a single-scale
+ansatz, since $M_N$ is generically a
 $3\times3$ symmetric matrix), and it is the weakest of the three as a prediction
 because non-observation of $0\nu\beta\beta$ does not kill it. Forms 1 and 3 converge
 to the same accounting; form 1's numerical compatibility is the quantitative backing
@@ -3448,14 +3703,19 @@ Against the four conditions this project adopted for a completed theory of every
 (1) a consistent formulation of quantum gravity, (2) derivation of the SM with input
 count far below observable count, (3) experimental confirmation of a new prediction,
 (4) mathematical consistency and uniqueness — the present position is: condition (1)
-has a candidate in route C, unproven; condition (2) is partial (9 predictions, 10
-inputs, gauge group and generation number not derived); condition (3) has predictions
-stated and one retained prediction matched ($m_H$), with the discriminating tests all in the future and premise-dependent:
+has a candidate in route C, unproven; condition (2) is partial — for the
+adopted joined model, 12 predictions (3 conditional) against 11–14
+continuous inputs depending on absorption assumptions, plus a seven-item
+structural-input ledger and the $\mu$–$\tau$ conditional layer (§12.5),
+with gauge group and generation number not derived (route C alone is
+9 predictions, 10 inputs among SM19, §11, but that is not the adopted
+model's accounting); condition (3) has predictions
+stated and one retained prediction matched ($m_H$, conditional on $A_\lambda>0$, the desert, and measured SM inputs, §10.1), with the discriminating tests all in the future and premise-dependent:
 $0\nu\beta\beta$ absence is a prediction of the adopted main form 2 only
 (forms 1 and 3, retained as alternatives, allow observation), the desert prediction of route C alone is abandoned in the A×C
 join in favour of the weakened desert stated in §12.3, and the meV
-axion is common to routes A and B only as an overlap window
-($f_a\sim10^9$–$2.8\times10^9$ GeV), not as an identified field: the
+axion is common to routes A and B only as a coefficient-dependent overlap window
+($f_a\sim10^9$–$2.8\times10^9$ GeV in the cited B normalization, §9.2), not as an identified field: the
 massless companion ALP is route A's alone, its presence or absence
 being the A/B discriminator (§12.5), and short-distance gravity at
 $\lambda=R$ is route B's prediction, whose accounting is included in
@@ -3759,9 +4019,24 @@ Groot Nibbelink, arXiv:1502.03604. Source reports and scripts:
 - [IAXO12] IAXO, arXiv:1201.3849 (target sensitivity a few $\times10^{-12}$ GeV$^{-1}$).
 - [NuFIT6] NuFIT-6.0, arXiv:2410.05380 (September 2024 global fit).
 - The DESI+CMB $\sum m_\nu$ limit in §10.2 is as reported in search
-  summaries (2026-12-24); the original was not read and no arXiv
-  identifier is claimed for it. [KZ24], [CAST24], [IAXO12], [NuFIT6]
-  are cited from the D32 falsification audit's search-backed values.
-- Further arXiv identifiers cited in §§9.3 and 12.3 (screening mechanisms, modular flavour, stellar/CAST/misalignment bounds) are given in the text at the point of use; of these, [EGH25], [Zhou14], and [KH24] were checked against the originals in the D27 verification, the rest are as reported in the source reports and not independently re-verified here.
+  summaries (2026-12-24); the original was not read, no arXiv
+  identifier is claimed for it, and the value remains unverified.
+  [KZ24], [CAST24], [IAXO12], [NuFIT6] are cited from the D32
+  falsification audit's search-backed values; their existence, authors,
+  and titles were confirmed against the arXiv API in the D36 check
+  (2026-12-24), but agreement of the numerical values quoted in the
+  text with those papers was confirmed only at abstract level, without
+  a close reading of the papers.
+- The arXiv identifiers behind §§9.3 and 12.3 (screening mechanisms,
+  modular flavour, stellar/CAST/misalignment bounds) appear in the
+  D-series source reports rather than in the text above. In the D36
+  check (2026-12-24), all 53 distinct arXiv identifiers appearing in
+  the D-series source reports and this reference list (25 listed here,
+  28 in the source reports only) were checked against the arXiv API;
+  every identifier resolved to a paper whose authors and title match,
+  with no unresolved identifiers. This check covers existence, authors,
+  and titles only, not agreement of claims or numerical values with the
+  papers' contents, except for [EGH25], [Zhou14], and [KH24], which
+  were checked against the originals in the D27 verification.
 - [MPW15] Meibohm–Pawlowski–Reichert, arXiv:1510.07018.
 - [2406.00185], [2005.12356], [1811.11706], [1408.0276] are cited by arXiv identifier in the text.

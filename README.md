@@ -1,6 +1,6 @@
 # GraviX
 
-## 0 of 137: Full Anomaly Cancellation Cannot Reproduce $m_b/m_t$, and Other Preregistered Audits of the Three-Generation Problem
+## 0 of 137 with Higgsinos, 2 of 1,507 without: Full Anomaly Cancellation and $m_b/m_t$, and Other Preregistered Audits of the Three-Generation Problem
 
 AI-assisted exploratory research on why there are three fermion
 generations and what generates the mass hierarchy. **Neither problem is
@@ -11,14 +11,17 @@ computations, enumerations, and connections we actually carried out,
 under criteria fixed before each computation. Expert criticism is
 explicitly invited via GitHub Issues.
 
-**[Read REPORT.md](REPORT.md)** — the full report (~2,950 lines), written
+**[Read REPORT.md](REPORT.md)** — the full report (~4,040 lines), written
 to be criticized claim by claim. Part I (§§2–7) gives the preregistered
 audits with definitions, derivations, computation procedures, sensitivity
 analyses, and falsification conditions in the text. Part II (§§8–12) gives
 three positive-construction routes (6D SM with Green–Schwarz cancellation,
 Dark Dimension, asymptotic safety) and the three resolutions of their
 interface conflict, with prediction/input accounting. §13 states the
-remaining debts precisely.
+remaining debts precisely. As of 2026-12-24, form 2 (C priority, Dirac
+neutrinos) is adopted as the main form under decision authority delegated
+by the project owner and reversible by them; μ–τ reflection is adopted as
+a conditional layer on top of the main accounting (§12.3, §12.5).
 
 ## Headline results (ours only)
 
@@ -27,11 +30,18 @@ remaining debts precisely.
   $-25n/2$; integrality of $L_*$ on the support selects the $\chi/24$
   side. Erratum existence unverified. In that family $|N_{\rm gen}|=3$
   is unreachable, and the Gaussian envelope errs by 33–173 in log-weight.
-- **SU(5) relations + full anomaly cancellation: 0 of 137** charge
-  assignments reproduce the observed mass/mixing orders, with an
-  analytic obstruction $e_b \le 0$ on the $m_b/m_t$ exponent (observed
-  2.46). The Green–Schwarz-ratio-only variant gives 34 assignments
-  (14 distinct patterns) — degenerate, not a prediction.
+- **SU(5) relations + full anomaly cancellation: 0 of 137 with
+  Higgsinos, 2 of 1,507 without.** In the supersymmetric variant
+  (Higgsinos contribute to the chiral anomalies) no charge assignment
+  reproduces the observed mass/mixing orders, with an analytic
+  obstruction $e_b \le 0$ on the $m_b/m_t$ exponent (observed 2.46).
+  In the non-supersymmetric variant exactly two assignments do
+  (best RMS 0.432 dex). The supersymmetry premise, unstated in the
+  original text, is load-bearing and is now explicit (report §3).
+  The Green–Schwarz-ratio-only variant (supersymmetric) gives 34
+  assignments (14 distinct patterns), failing the preregistered
+  weak-pass criterion for lack of a common prediction for unused
+  observables.
 - **$P(N'=3) = 0.00095$** for equal-weight counting in the heterotic
   spectral-cover ensemble (Gabella–He–Lukas tables; arithmetic on their
   classification, Hirzebruch bases and blow-ups only, del Pezzo
@@ -44,7 +54,8 @@ remaining debts precisely.
   anarchy crosses it, and anarchy cannot reproduce the hierarchy.
 - **Candidate rescue tested and rejected:** an anomalous FN $U(1)$ whose
   Green–Schwarz anomaly budget might force duplicated low charges at
-  $N_f=6$ failed its preregistered enumeration test (threshold exceedance
+  $N_f=6$ failed its preregistered enumeration test in the
+  supersymmetric FN frame of the cited literature (threshold exceedance
   fraction 0.052, fail threshold 50%; report §6). Survival selection is
   recorded as unrescuable as an explanation of three generations.
 - **Lean formalization** of a mixing-ratio no-go core ($R \le 2$ under
@@ -52,29 +63,60 @@ remaining debts precisely.
   Gram-determinant definition is our reconstruction and the physical
   assumptions are outside the formalization.
 
+### Part II / decisive calculations (2026-12-24)
+
+- **Finite-interval suppression shortfall:** on the critical surface the
+  logarithmic suppression of $y_\nu$ over the Planck-to-electroweak
+  interval is $0.0091$ against the required $28.9$ — short by a factor
+  of about $3178$ in the logarithm; ten preregistered rescue candidates
+  all failed. Form 2's three neutrino masses are therefore conditional
+  predictions, conditioned on a scaling interval of about $10^5$
+  e-folds (§12.3).
+- **$\mathbb{Z}_4^{3(B-L)}$ viability:** with a $U(1)_{3(B-L)}$ parent the
+  6D anomaly polynomial factorizes exactly, every Dai–Freed component
+  that can be decided with specified inputs passes, and the remainder is
+  blocked on unspecified model inputs and external mathematical
+  formalization, not on a found obstruction (§12.3).
+- **$\Delta_{L,c} \sim 1/R$ has no origin:** nine candidate mechanisms
+  were all rejected; it stands as an underived mandatory input (§8.4).
+- **Radion:** against preregistered criteria C1–C3 every existing
+  mechanism fails, and coupling suppression is closed within the
+  present model (§9.3).
+- **Accounting:** form 2 counts 12 predictions (3 conditional),
+  11 inputs, 4 unresolved — under explicitly stated absorption
+  assumptions; with no absorption the input count is 14, so the
+  precision of "11 inputs" is 11–14. The structural-input ledger has
+  seven items plus the μ–τ conditional layer (§12.5).
+- **Falsifiability is concentrated in two conditions:** absence of
+  $0\nu\beta\beta$ (discovery kills form 2) and the μ–τ reflection
+  layer ($\theta_{23} = 45^\circ$, $\delta = \pm 90^\circ$) (§12.5).
+
 Remaining debts are stated precisely in REPORT.md §13: generation number
 unresolved (conditional explanation with strong conditions at best),
-mass hierarchy unresolved (no candidate predicts values).
+mass hierarchy unresolved (no candidate predicts values). Part II debts
+(§13.3): $\Delta$ origin, $\Phi$ dynamics, B2 formulation, radion
+cancellation/coupling/sign, and the $\times 3178$ suppression shortfall.
 
 ## Repository contents
 
 - `REPORT.md` — English report (the document to criticize).
 - `reports/` — source reports (Japanese) for each section, including
   preregistrations (`PREREG_*.md`), the status ledger
-  (`STATUS_LEDGER_2026-12-12.md`), and rejected routes with reasons.
-- `code/` — computation scripts (Python) and result JSONs:
-  `stage_a_braun_watari.py`, `charge_enumeration.py`,
-  `stage_b_enumerate.py`, `higgs_lifetime_ratio.py`,
-  `ed03_premises_calc.py`, `six_gen_yukawa_mc.py`,
-  `mass_hierarchy_mc.py`, and supporting sensitivity scripts.
+  (`STATUS_LEDGER_2026-12-12.md`), the D-series decisive-calculation
+  reports, and rejected routes with reasons.
+- `code/` — computation scripts (Python) and result JSONs for each
+  numbered test (Part I audits and D-series decisive calculations).
 - `lean/` — `NoGoCore.lean` (Lean 4.36.0 + Mathlib, no `sorry`,
   standard axioms only) and project skeleton.
 
 ## Reproducing the computations
 
 Each Python script in `code/` is self-contained and writes the
-corresponding `*_results.json`; Monte Carlo seed is 20261212. The Lean
-file compiles against Lean 4.36.0 + Mathlib v4.36.0. If your
+corresponding `*_results.json` (`epsilon_c2_enumeration.py` uses the C
+helper `epsilon_c2_enumeration.c` in the same directory); Monte Carlo
+seed is 20261212. The Lean file compiles against Lean 4.36.0 + Mathlib
+v4.36.0 after fetching the Mathlib cache (`lake exe cache get`,
+network required); without it the import fails. If your
 reproduction disagrees with a number in the report, that is exactly the
 kind of error we want reported.
 
