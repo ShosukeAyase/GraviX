@@ -140,6 +140,20 @@ they apply). A subsequent inventory audit of silent choices (D29,
 ledger and two continuous parameters absorbed without explicit note;
 the ledger, absorption assumptions, and domain limitation are now stated
 in §12.5, with the main totals unchanged under those stated assumptions.
+Two further audits (D31, D32, 2026-12-24) close the remaining
+accounting questions without changing any total: no additional
+structure presently reduces the six relevant inputs $y_e,y_\mu,y_\tau,
+y_u,y_c$ and the Cabibbo angle on a net basis (the Koide and GST
+relations, substituted explicitly, are transfers, §13.2); and a
+falsification grading of form 2's fourteen stated predictions finds
+its falsifiability concentrated in two strong conditions —
+$0\nu\beta\beta$ absence and, for the conditional layer,
+$\mu$–$\tau$ reflection — with the meV axion + ALP decidable at
+IAXO-class sensitivity but escapable by raising $M_f$, and the rest
+weak (already bounded more strongly, disjunctive, or reproducing
+known facts). The eight scope inconsistencies that audit recorded in
+this text are corrected where they occur (§§8.5, 10.2, 12.3, 12.5,
+13.4).
 
 ### 0.2 Corrections and self-reported errors
 
@@ -1912,10 +1926,14 @@ incompatibility with every known vacuum. Second, $\Delta_{L,c}\sim1/R$ is
 now a required input whose origin — why the GS tensor mass parameters are
 set by the compactification scale — is unconstructed. Third, radius
 stabilization and the Higgs fine-tuning are unaddressed. The minimal
-branch dies if (i) a neutrino model requiring $y_\nu\ll1$ is established,
-(ii) axion/ALP couplings are measured incompatibly with the surviving
-region above, or (iii) extra dimensions are found at
-$1/R\ll10^8$ GeV. Route A is not a skeleton for a theory of everything; its
+branch of route A alone — i.e. with the seesaw retained, as in forms 1
+and 3 — dies if (i) a neutrino model requiring $y_\nu\ll1$ is
+established, (ii) axion/ALP couplings are measured incompatibly with
+the surviving region above, or (iii) extra dimensions are found at
+$1/R\ll10^8$ GeV. Condition (i) does not apply to form 2, where
+$y_\nu\sim10^{-13}$ is the prediction itself and the same observation
+is consistency, not falsification; "minimal branch" in this section
+means route A's branch, not form 2's. Route A is not a skeleton for a theory of everything; its
 value is that three discrete problems — generation divisibility, strong CP,
 right-handed neutrinos — are tied together in one model with a quantitative
 window, at the price of the inputs listed.
@@ -2229,12 +2247,22 @@ accounting survives for all generations is a calculation, done in §11.
 
 ### 10.2 Predictions and limits of route C alone
 
-Four falsifiable predictions: (1) neutrinos are Dirac with
-$\sum m_\nu\lesssim O(1)$ eV, hence neutrinoless double beta decay
-($0\nu\beta\beta$) is not observed; discovery by LEGEND-1000, nEXO or
-successors rejects this sector. ($\sum m_\nu=1$ eV corresponds to
-$y_\nu\sim5.7\times10^{-12}$; the claim is generation of smallness, not a
-precision value. That generation claim is quantitatively conditional, as
+Four falsifiable predictions: (1) neutrinos are Dirac, hence
+neutrinoless double beta decay ($0\nu\beta\beta$) is not observed;
+discovery by LEGEND-1000, nEXO or successors rejects this sector
+(current strongest limit KamLAND-Zen $T_{1/2}>3.8\times10^{26}$ yr
+[KZ24]; non-observation is consistent but, asymmetrically, not
+confirmation). The accompanying bound $\sum m_\nu\lesssim O(1)$ eV
+stated in earlier versions no longer functions as a falsification
+condition: cosmological limits already reach
+$\sum m_\nu<0.064$–$0.12$ eV (95%, $\Lambda$CDM, DESI+CMB, as
+reported in search summaries, original not read here), an order of
+magnitude stronger, and form 2 predicts no mass ordering, so the
+inverted-ordering floor $\approx0.10$ eV does not engage it. The
+$\sum m_\nu$ claim is therefore absorbed into the conditionality of
+the suppression generation (§12.3) and not counted separately.
+($\sum m_\nu=1$ eV corresponds to $y_\nu\sim5.7\times10^{-12}$; the
+claim is generation of smallness, not a precision value. That generation claim is quantitatively conditional, as
 §12.3 now states precisely: over the finite Planck-to-electroweak interval
 the suppression is a factor $0.991$, against the required
 $\ln(1/y_\nu)\simeq28.9$; generation needs a scaling regime of
@@ -2582,8 +2610,11 @@ $y_\nu\simeq2.9\times10^{-13}$ for $m_\nu\simeq0.05$ eV,
 $\ln(1/y_\nu)\simeq28.9$ of exponential suppression required. The axion
 sector becomes easier (larger $M_f$ raises $1/R$ and $f_a$ in the surviving
 region $\Delta_{L,c}\sim(1$–$30)/R$), but the meV signature then requires
-$M_f$ near the lower edge, $10^{14}$–$10^{15}$ GeV, as a choice rather than
-a derivation; $M_f$ itself becomes a continuous input ($+1$), effectively
+$M_f$ within a factor of a few of the lower edge — the simultaneous
+cosmology substitution below puts the signature region at
+$M_f\in[2,3]\times10^{14}$ GeV, i.e. two to three times the bound,
+not at the bound itself ($M_f=10^{14}$ GeV gives $m_a\simeq18$–$27$
+meV, off the meV centre) — as a choice rather than a derivation; $M_f$ itself becomes a continuous input ($+1$), effectively
 bounded by $10^{14}\,{\rm GeV}<M_f\ll M_{\rm Pl}$ since $M_f\to M_{\rm Pl}$
 erases the extra dimension and A's structure with it.
 
@@ -2659,14 +2690,25 @@ rests on the absorption assumptions stated in §12.5; counted strictly
 it is 13, or 14 if $v_\Phi$ is also decoupled from $M_f$. Surviving A structure: $3\mid N_{\rm gen}$,
 right-handed neutrinos, strong-CP solution, companion ALP. Lost: seesaw
 explanation of the mass scale, the narrow window, $y_\nu\sim O(1)$.
-Predictions: $0\nu\beta\beta$ not observed (discovery kills form 2); meV
-axion plus massless ALP conditional on $M_f$ near its lower edge,
-$g_{a\gamma},g_{a'\gamma}\sim10^{-12}$–$10^{-11}$ GeV$^{-1}$;
-$\sum m_\nu\lesssim O(1)$ eV; C's package with the desert weakened as above.
-Falsification also by a Dai–Freed global-anomaly obstruction in the
-remaining B2-dependent local phase cancellation, or by extra
-dimensions found below the $M_f$ bound. Form 2 is the most falsifiable of
-the three and preserves C's value maximally. Its local-anomaly existence
+Predictions: $0\nu\beta\beta$ not observed (discovery kills form 2);
+meV axion plus massless ALP conditional on $M_f$ in the signature
+region $[2,3]\times10^{14}$ GeV above,
+$g_{a\gamma},g_{a'\gamma}\sim10^{-12}$–$10^{-11}$ GeV$^{-1}$ (the
+$f_a,m_a$ ranges differ by section only through the $M_f$ placement:
+§8.4 at $M_f\sim10^{14}$ GeV, the overlap window of §12.5, and the
+D26 signature region below); C's package with the desert weakened to
+the following explicit statement, which replaces route C alone's
+desert-to-Planck (§10.2): below $1/R\gtrsim8\times10^8$ GeV there are
+no new particles or scales other than the axion, the companion ALP,
+and the $\Phi$-breaking strings. Discovery of TeV-scale particles
+(superpartners, a $Z'$, extra dimensions) therefore kills form 2 as
+formulated, not merely the $m_H$ premise, since the fixed-point
+analysis is read as a property of the effective theory below $1/R$
+with SM matter content. Falsification also by a Dai–Freed
+global-anomaly obstruction in the remaining B2-dependent local phase
+cancellation. Form 2 is the most falsifiable of the three — a claim
+the grading at the end of §12.5 makes precise — and preserves C's
+value maximally. Its local-anomaly existence
 condition is now satisfied and an origin candidate exists (bulk
 $U(1)_{3(B-L)}$ Higgsed to $\mathbb{Z}_4$).
 
@@ -2805,7 +2847,19 @@ form 2, SM radiative corrections to the reflection are
 $\sim y_\tau^2/(16\pi^2)\times\ln$, small, so unlike the MSSM setting
 of [Zhou14] there is essentially no deviation escape hatch — the
 prediction is $45^\circ$ itself, and a significant measured deviation
-would force a correction input and erode the net reduction. Modular
+would force a correction input and erode the net reduction. The layer
+is already under ordering-dependent pressure from current data, which
+must be stated with the adoption: in the NuFIT-6.0 global fit
+(September 2024 data) [NuFIT6], $\theta_{23}$'s octant is unresolved
+(local minima $\sin^2\theta_{23}\approx0.47$ and $0.56$, both
+compatible with $45^\circ$ at present precision), while $\delta$ is
+consistent with CP conservation at $1\sigma$ in normal ordering —
+in tension with $\pm90^\circ$ — and supports $\delta\approx270^\circ$
+at more than $3.6\sigma$ in inverted ordering, i.e. the $-90^\circ$
+branch. Since form 2 predicts no ordering, the layer's test sharpens
+only once the ordering is settled; a significant deviation in either
+angle, once measured, kills the layer (form 2 survives by dropping
+it). Modular
 flavour symmetry, the one candidate with a possible internal connection
 (the $T^2$ modulus $\tau$), does not connect at present (D24): the
 model's equal radii fix $\tau=i$, now counted explicitly in the
@@ -2850,7 +2904,11 @@ $\mu\sim\pi v_\Phi^2$ carries $O(1)$ uncertainty from the scalar/gauge
 coupling ratio, moving the exceedance factor by a few but not removing
 it under $v_\Phi\sim M_f$.) Resolution requires one of: (i)
 $U(1)_X$ breaking before inflation, diluting the network (a
-cosmological-history choice, no new continuous input); (ii)
+cosmological-history choice, no new continuous input — but a discrete
+choice of the same kind route B counts among its inputs, §9.2; it is
+recorded here as a branch choice outside the structural-input ledger
+of §12.5, and adopting dilution as an assumption rather than a
+branch would add one discrete choice to that ledger); (ii)
 $v_\Phi\lesssim7\times10^{13}$ GeV decoupled from $M_f$, which counts
 $v_\Phi$ as an independent input and takes form 2 to 12 inputs; or
 (iii) a loop distribution with small long-lived fraction, which is a
@@ -3026,8 +3084,13 @@ the discriminator. Identification would save one $f_a$ input but add a
 geometry-unification debt, so by the criterion fixed before the check it
 is recorded as a coincidence window, not an accounting change; attaching B
 as an orthogonal module still does not fix the axion-sector input count.
-And $m_H$ is a conditional prediction in forms 1 and 3 (§12.2), retained
-unconditionally only in form 2 and route C alone.
+And $m_H$ is a conditional prediction in forms 1 and 3 (§12.2),
+retained in form 2 and route C alone — "retained" meaning below the
+$\gtrsim10$ GeV demotion criterion fixed in §12.2, not correction-free:
+the logarithmic-interval shortening alone gives
+$|\delta m_H|\sim1$–$3$ GeV in form 2 as well, and the KK-tower
+modification of the beta functions above $M_f$ is unestimated, the
+largest stated limit of that estimate.
 
 The single number organizing the choice is the suppression factor $0.997$
 over the finite interval: weak enough that form 1 is numerically
@@ -3069,6 +3132,35 @@ stated conditions. The integrated model remains C's skeleton with A's
 discrete structure attached at a stated price, B attached as an orthogonal
 module, and the generation number, mass hierarchy, and cosmological
 constant still owed.
+
+**Falsification grading of the adopted form (D32).** Fourteen stated
+predictions of form 2 (with the $\mu$–$\tau$ layer) were graded by
+whether a single observation kills the form, forces a layer/branch/
+input change, or is already bounded more strongly, disjunctive, or a
+reproduction of known facts. Strong: $0\nu\beta\beta$ absence
+(all-orders; discovery kills form 2, non-discovery does not confirm
+it) and, against the conditional layer only, $\mu$–$\tau$ reflection
+($\theta_{23}=45^\circ$, $\delta=\pm90^\circ$, with essentially no
+radiative-correction escape hatch, already under ordering-dependent
+pressure, §12.3). Medium: the meV axion + massless ALP package,
+decidable at IAXO-class sensitivity (target a few
+$\times10^{-12}$ GeV$^{-1}$ [IAXO12], against the CAST bound
+$g_{a\gamma}<0.66\times10^{-10}$ GeV$^{-1}$, extended run
+$5.8\times10^{-11}$ [CAST24]) but escapable by raising $M_f$ out of
+the signature region; the weakened desert stated in §12.3; route C's
+value package; the theoretical falsification by a B2-dependent
+global-anomaly obstruction, on external mathematical formulation;
+and the strong-CP solution, subordinate to the axion package. Weak:
+the three neutrino masses (conditional, no values), $3\mid N_{\rm
+gen}$ (known fact, 6 not excluded), right-handed-neutrino existence
+(no experimental reach at $y_\nu\sim10^{-13}$), the $M_f$ lower bound
+(five orders above collider reach), the cosmic-string branch
+(disjunctive: diluted, or a $G\mu\sim10^{-9}$ PTA signal), and
+$\Delta N_{\rm eff}\approx0.027$ with axion dark-matter fraction
+$\sim10^{-3}$. Route B's correlated predictions are not part of this
+package: B's accounting is in no form and its radion debts are
+unresolved (§9.3). "Most falsifiable of the three forms" is thus
+accurate exactly insofar as it rests on the two strong conditions.
 
 
 ## 13. Remaining debts, stated precisely
@@ -3262,7 +3354,34 @@ $10^{-122}$ unexplained. What route C does supply is the skeleton: the retained 
 mass prediction, a falsifiable package (Dirac neutrinos and no $0\nu\beta\beta$ in the
 unconnected route, desert to the Planck scale, CKM relations), and a precise
 specification of what additional structure must decide — the whole of $Y_e$, the light
-block of $Y_u$, and the Cabibbo angle.
+block of $Y_u$, and the Cabibbo angle. Whether any existing additional
+structure decides them was audited under the accounting rule that only
+a net reduction after subtracting added inputs changes the count,
+typicality not counting as prediction (D31, 2026-12-24): thirteen
+previously judged candidates (FN, SU(5) with anomaly conditions,
+clockwork, localization, stochastic hierarchy, $SU(3)_F$, modular,
+route A's flavour-blind discrete structure, the fixed point alone,
+and others) remain transfers, rejections, or non-engagements, and
+re-running them without new input would be circular. The two
+previously unjudged relations were substituted explicitly. The Koide
+relation $Q=(m_e+m_\mu+m_\tau)/(\sqrt{m_e}+\sqrt{m_\mu}+
+\sqrt{m_\tau})^2=2/3$ holds to $Q=0.6666605$, relative deviation
+$-9.2\times10^{-6}$ (PDG round numbers; radiative corrections
+unevaluated), but one relation adopted without a symmetry origin is
+one discrete selection deciding one quantity — a transfer, unlike
+$\mu$–$\tau$ reflection's one-for-two, and not even a conditional
+layer. The GST relation $\sin\theta_{12}\simeq\sqrt{m_d/m_s}=0.2236$
+is a double transfer: the texture zero is a discrete selection, and
+$m_d/m_s$ is finite-interval boundary data ($y_d,y_s$ suppression is
+predicted, their ratio is not), so the Cabibbo angle is exchanged for
+a boundary ratio plus a selection; no analogue holds on the $Y_u$
+side ($\sqrt{m_u/m_c}=0.041$). No structure presently reduces the six
+relevant inputs $y_e,y_\mu,y_\tau,y_u,y_c$ and the Cabibbo angle on a
+net basis; the main accounting is unchanged. Reopening conditions: a
+symmetry origin for the Koide relation (converting it to a net
+reduction of one), a finite-interval computation making $y_d/y_s$ a
+prediction rather than boundary data, or a new structure deciding
+two or more of the six for at most one discrete selection.
 
 **The A$\times$C connection.** The three resolutions and their costs are: form 1
 (A priority, Majorana seesaw retained) is numerically compatible — a boundary value
@@ -3334,8 +3453,14 @@ inputs, gauge group and generation number not derived); condition (3) has predic
 stated and one retained prediction matched ($m_H$), with the discriminating tests all in the future and premise-dependent:
 $0\nu\beta\beta$ absence is a prediction of the adopted main form 2 only
 (forms 1 and 3, retained as alternatives, allow observation), the desert prediction of route C alone is abandoned in the A×C
-join, and the meV axion plus massless ALP and short-distance gravity at
-$\lambda = R$ are common to the joined model; condition (4) is unresolved, with vacuum
+join in favour of the weakened desert stated in §12.3, and the meV
+axion is common to routes A and B only as an overlap window
+($f_a\sim10^9$–$2.8\times10^9$ GeV), not as an identified field: the
+massless companion ALP is route A's alone, its presence or absence
+being the A/B discriminator (§12.5), and short-distance gravity at
+$\lambda=R$ is route B's prediction, whose accounting is included in
+no form and whose radion debts are unresolved (§9.3) — neither is a
+prediction of the joined model as adopted; condition (4) is unresolved, with vacuum
 selection and measure open and ED-03 confirmed as a debt. The distance to completion
 has not materially shortened. What the work supplies is narrower and, we argue, still
 worth recording: specific explanation candidates excluded under stated criteria, the
@@ -3629,6 +3754,14 @@ Groot Nibbelink, arXiv:1502.03604. Source reports and scripts:
 - [EGH25] Eichhorn–Gyftopoulos–Held, arXiv:2507.18304.
 - [Zhou14] Zhou, arXiv:1409.8600 ($\mu$–$\tau$ reflection).
 - [KH24] Kume–Hindmarsh, arXiv:2404.02705 (cosmic-string PTA bound and loop-model dependence).
+- [KZ24] KamLAND-Zen, arXiv:2406.11438 ($T_{1/2}^{0\nu}>3.8\times10^{26}$ yr).
+- [CAST24] CAST extended run, arXiv:2406.16840 ($g_{a\gamma}<5.8\times10^{-11}$ GeV$^{-1}$).
+- [IAXO12] IAXO, arXiv:1201.3849 (target sensitivity a few $\times10^{-12}$ GeV$^{-1}$).
+- [NuFIT6] NuFIT-6.0, arXiv:2410.05380 (September 2024 global fit).
+- The DESI+CMB $\sum m_\nu$ limit in §10.2 is as reported in search
+  summaries (2026-12-24); the original was not read and no arXiv
+  identifier is claimed for it. [KZ24], [CAST24], [IAXO12], [NuFIT6]
+  are cited from the D32 falsification audit's search-backed values.
 - Further arXiv identifiers cited in §§9.3 and 12.3 (screening mechanisms, modular flavour, stellar/CAST/misalignment bounds) are given in the text at the point of use; of these, [EGH25], [Zhou14], and [KH24] were checked against the originals in the D27 verification, the rest are as reported in the source reports and not independently re-verified here.
 - [MPW15] Meibohm–Pawlowski–Reichert, arXiv:1510.07018.
 - [2406.00185], [2005.12356], [1811.11706], [1408.0276] are cited by arXiv identifier in the text.
