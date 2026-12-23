@@ -134,7 +134,12 @@ bounds simultaneously only with a condition on the string sector (§12.3).
 These six results were independently verified (script re-execution and
 hand recomputation, zero numerical discrepancies; adversarial review found
 no overturning counterargument, only the four scope caveats recorded where
-they apply).
+they apply). A subsequent inventory audit of silent choices (D29,
+2026-12-24) found no double counting, but two discrete choices
+($\tau=i$ and the fixed-point branch) missing from the structural-input
+ledger and two continuous parameters absorbed without explicit note;
+the ledger, absorption assumptions, and domain limitation are now stated
+in §12.5, with the main totals unchanged under those stated assumptions.
 
 ### 0.2 Corrections and self-reported errors
 
@@ -280,7 +285,8 @@ convention stated each time. In Part II this becomes the explicit tables: route 
 is 9 predictions and 10 inputs among the 19 SM parameters, and 12 predictions, 10
 inputs, 4 unresolved (the PMNS parameters) among 26 including the neutrino sector; the
 three A$\times$C resolutions move these counts to 9/12/4 (form 1), 12/11/4 with the
-three neutrino masses conditional (form 2), and 9/12/4 plus the $M_N$ flavour structure
+three neutrino masses conditional (form 2; 11 under the absorption
+assumptions of §12.5, strictly 13–14), and 9/12/4 plus the $M_N$ flavour structure
 (form 3). In all three forms the axion removes $\theta_{\rm QCD}$ from the input list
 and $f_a$ enters in its place: the count is unchanged, but an unmeasurable small number
 is exchanged for a measurable scale, which is an improvement in falsifiability rather
@@ -1659,7 +1665,11 @@ realized. This is a definitional choice of the model and, as §8.5 states,
 its largest weakness.
 
 Compactification is on $M_4\times(T^2/\mathbb{Z}_2)$ with equal radii $R$
-and no flux. The orbifold projection leaves exactly one 4D chiral zero mode
+— i.e. the complex-structure modulus is fixed to $\tau=i$, a discrete
+structural choice counted in the ledger of §12.5, not a consequence of
+the topology $T^2/\mathbb{Z}_2$ — and no flux. The model's definition is
+claimed on this orbifold background only; no definition on arbitrary
+spin 7-manifolds or arbitrary gauge bundles is claimed (§12.5). The orbifold projection leaves exactly one 4D chiral zero mode
 per 6D Weyl field, so $N_{\rm gen}^{\rm 4D}=N_{\rm gen}^{\rm 6D}$ [DP01].
 Flux is excluded by definition: with flux, the generation number is set
 freely by flux quanta and the mechanism below is disconnected. The
@@ -1675,6 +1685,15 @@ terms are not included. Including them would remove the axion lower bound
 below and permit $1/R\sim$ TeV, at the cost of the strong-CP solution and
 the neutrino-mass predictivity [FPT01, §VII]. This "minimal branch" choice
 is the source of the model's predictions, and we flag it as a choice.
+Spelled out, the bundle is: minimal field content (one bulk Higgs
+doublet, two GS tensors, no extra charged 6D fermions), no flux, no
+fixed-point-localized pseudoscalar mass terms, no fixed-point-localized
+kinetic or Yukawa terms, no fixed-point-localized matter, no discrete
+torsion, and the standard orbifold parity assignment (§8.5). Removing
+any one element breaks at least one of $3\mid N_{\rm gen}$, the axion
+window, or the massless ALP; the bundle is counted as one structural
+input (§12.5), with its contents listed here rather than hidden by the
+bundling.
 
 ### 8.2 Where $3\mid N_{\rm gen}$ comes from, and what it does not do
 
@@ -1952,7 +1971,9 @@ codimension-1 brane and have no KK excitations. The bulk contains 5D
 gravity (non-supersymmetric), a bulk $U(1)_{B-L}$ gauge field, three bulk
 right-handed neutrinos (that anomaly cancellation requires three is a claim
 of [MVV25], cited), and the radion. The QCD axion is brane-localized, the
-natural case of [GV24]. Dark matter is produced gravitationally as the
+natural case of [GV24]; this is a choice against bulk localization,
+recorded as part of route B's own ledger (not in the main accounting,
+§12.5). Dark matter is produced gravitationally as the
 brane cools from $T\sim4$ GeV: bulk KK gravitons are thermally produced and
 cascade-decay from heavy to light modes, leaving a present-day mean mass in
 the keV range [GMOV22]. Radion stabilization is not part of the definition;
@@ -2631,10 +2652,11 @@ Accounting: $\theta_{\rm QCD}$ out ($-1$), $f_a$ in ($+1$), $M_f$ in ($+1$),
 $\mathbb{Z}_4^{3(B-L)}$ a structural input; neutrino masses predictions but
 conditional. SM19 plus axion sector: 9 predictions, 11 inputs. With
 neutrinos: **12 predictions (3 conditional), 11 inputs, 4 unresolved**
-(PMNS), plus structural inputs ($\mathbb{Z}_4$ choice, geometry, identical
-chirality and minimality from A, and the (global form, $B$-lattice) pair
-of §8.5, which may correlate with the $\mathbb{Z}_4$ choice so the net
-addition is at most one discrete selection). Surviving A structure: $3\mid N_{\rm gen}$,
+(PMNS), plus the discrete structural inputs itemized in the ledger of §12.5
+(seven items, effectively six to seven after correlations, plus the
+$\mu$–$\tau$ conditional layer), which are not in the 11. The 11 itself
+rests on the absorption assumptions stated in §12.5; counted strictly
+it is 13, or 14 if $v_\Phi$ is also decoupled from $M_f$. Surviving A structure: $3\mid N_{\rm gen}$,
 right-handed neutrinos, strong-CP solution, companion ALP. Lost: seesaw
 explanation of the mass scale, the narrow window, $y_\nu\sim O(1)$.
 Predictions: $0\nu\beta\beta$ not observed (discovery kills form 2); meV
@@ -2786,7 +2808,8 @@ prediction is $45^\circ$ itself, and a significant measured deviation
 would force a correction input and erode the net reduction. Modular
 flavour symmetry, the one candidate with a possible internal connection
 (the $T^2$ modulus $\tau$), does not connect at present (D24): the
-model's equal radii are an uncounted silent choice $\tau=i$; shape-
+model's equal radii fix $\tau=i$, now counted explicitly in the
+structural-input ledger of §12.5 (D29 inventory); shape-
 potential extrema sit at $\tau=i$ and $\tau=e^{2\pi i/3}$ by symmetry,
 but volume stabilization and localized terms are unspecified, and
 decisively, generations are identical bulk copies with uniform zero-mode
@@ -2797,10 +2820,11 @@ four simultaneous conditions (input-free moduli stabilization,
 geometry-derived representations/weights, derived non-supersymmetric
 $\tau$ dependence with net coefficient reduction, preservation of the
 minimal branch's other consequences), of which none is currently met and
-two require redefining the model. The uncounted $\tau=i$ choice is
-recorded here because it may not be the only silent geometric choice
-outside the accounting; an inventory of structural inputs is owed
-(§13.3).
+two require redefining the model. The $\tau=i$ fixing prompted a full inventory of silent choices
+(D29): no double counting was found, the ledger of §12.5 now carries
+$\tau=i$ and the fixed-point branch selection, and the remaining
+absorptions are stated there as assumptions with their strict-count
+prices.
 
 **Cosmology and astrophysics, simultaneously (D26).** Form 2's signature
 package — meV axion, massless ALP, and the $\Phi$-breaking cosmic
@@ -2926,16 +2950,68 @@ and treated as fixed by the window or by $M_N=cM_f$ in forms 1 and 3, which
 is why the input counts differ by construction rather than by physics;
 counting $\Delta_L$ and $\Delta_c$ separately would add one input to every
 form, but $\Delta$ and $f_a$ must not be counted simultaneously, and no
-mechanism reducing the $\Delta$ input exists (§8.4); the (global form,
-$B$-lattice) pair is one discrete structural input common to route A in
-all forms (§8.5) and is not in the counts above; the structural inputs (common chirality, minimal field content,
-geometry) are common to all three forms and are not in the counts above;
-route B's accounting is not included in any form; the $\mu$–$\tau$
-reflection conditional layer (§12.3) sits on top of form 2's totals —
-one discrete structural input, $\theta_{23}$ and $\delta$ conditional
-predictions, unresolved $4\to2$ within the layer — and is not folded
-into the table; and form 2's 11 inputs absorb $v_\Phi\sim M_f$, becoming
-12 if the cosmic-string tension forces $v_\Phi$ to decouple (§12.3). Whether A's and B's meV
+mechanism reducing the $\Delta$ input exists (§8.4); route B's accounting
+is not included in any form.
+
+Discrete structural inputs, not in the counts above (inventory audit
+D29, 2026-12-24; bundles counted as one, contents spelled out):
+(i) identical 6D chirality assignment for all generations;
+(ii) the minimal branch as one bundle — minimal field content, no flux,
+no fixed-point-localized mass, kinetic, or Yukawa terms, no localized
+matter, no discrete torsion, standard orbifold parity assignment
+(§8.1, §8.5); (iii) the geometry $T^2/\mathbb{Z}_2$; (iv) the
+shape-modulus fixing $\tau=i$ (equal radii), independent of (iii) since
+the topology does not fix $\tau$ and $\tau\neq i$ changes the KK spectrum
+and axion-window numbers; (v) in form 2, the $\mathbb{Z}_4^{3(B-L)}$
+choice, replaceable by its origin candidate ($U(1)_X$ gauging plus the
+charge-4 scalar $\Phi$) but not counted in addition to it — in forms 1
+and 3 the corresponding entry is the assumed absence of a symmetry
+forbidding $M_N$; (vi) the (global form, $B$-lattice) pair as one input
+(§8.5), which may correlate with (v) so the net addition of (v)+(vi) is
+at most one beyond either alone; (vii) the fixed-point branch selection
+(top-heaviest, down-type-nonzero branch), which observation selects and
+the theory does not. That is seven items, effectively six to seven
+after the (v)–(vi) correlation. On top of form 2 sits the $\mu$–$\tau$
+reflection conditional layer (§12.3) — one further discrete structural
+input, $\theta_{23}$ and $\delta$ conditional predictions, unresolved
+$4\to2$ within the layer — not folded into the table. Likewise
+$N_{\rm gen}=3$ rather than 6 is a selection by observation; only
+$3\mid N_{\rm gen}$ is an output. No double counting was found in the
+audit: $\mathbb{Z}_4$ versus $U(1)_X$+$\Phi$ is a replacement, $\Delta$
+versus $f_a$ is exclusive, $R$ is dependent via $M_{\rm Pl}=RM_f^2$, and
+route A's standalone inputs are replaced, not supplemented, by the
+joined accounting.
+
+Form 2's 11 continuous inputs are the count under three stated
+absorption assumptions: only one combination of $\Delta_L,\Delta_c$
+(the $f_a$ combination) is counted and their ratio, which fixes the ALP
+coupling ratio, is not (strictly $+1$); $v_\Phi\sim M_f$, so the breaking
+scale is not counted separately (decoupling it, as the cosmic-string
+tension may force, §12.3, is $+1$, taking 11 to 12 on that item alone);
+and $g_X=O(1)$, so the $U(1)_X$ gauge coupling is not counted — note
+$v_\Phi\sim M_f$ fixes a scale, not the dimensionless $g_X$, on which
+$m_X\sim g_Xv_\Phi$ and the string core depend (strictly $+1$). Counted
+with no absorptions, form 2 has 14 continuous inputs (13 if the
+$v_\Phi$ absorption alone is retained); that spread, 11–14, is the
+precision of the headline "11 inputs", and the table above uses the
+absorbed count throughout. The three neutrino masses are conditional
+predictions whose condition is a $\sim10^5$ e-fold scaling regime;
+making them unconditional is a trade against an added input (§12.3),
+not a free upgrade. The value predictions among route C's nine
+($y_t$, $y_b$, $g_Y$) are likewise conditional on $f_g,f_y$ being
+determined independently by the gravity sector (§11, §13.3).
+
+Domain limitation (decision, 2026-12-24, delegated authority,
+reversible): the joined model is claimed to be defined on the
+$T^2/\mathbb{Z}_2$ orbifold background and its defect sector only. No
+definition on arbitrary spin 7-manifolds or arbitrary gauge bundles is
+claimed, so the mandatory scope of global-anomaly checking is the
+orbifold background; the mixed-torsion and related evaluations of
+§12.3 are additional consistency checks outside the claimed domain,
+not obligations of the claim. Claiming the strongest form instead
+would reinstate the full Dai–Freed determination, including the
+unformulated B2 differential-cohomology definition, as a mandatory
+debt. Whether A's and B's meV
 axions are the same field has been checked at coupling level: at equal
 $f_a$, A's mixing contribution alone is $\sim1.9$ times B's
 ($|C_{a\gamma}|\sim1$) photon coupling, with direct terms of either sign,
@@ -3128,10 +3204,10 @@ quantization, so $\Delta\sim1/R$ is a confirmed mandatory input (§8.4),
 and the (global form, $B$-lattice) pair is one further discrete
 structural input, the unit lattice being excluded (§8.5); the $\Delta_{L,c} \sim M_f$ branch is dead (CAST bound exceeded by 6–8
 orders of magnitude). Fourth: compactification geometry $T^2/\mathbb{Z}_2$ and radius
-stabilization are unspecified — including that equal radii silently fix
-the complex-structure modulus $\tau=i$, an uncounted discrete choice
-whose stabilization would justify rather than reduce the accounting, and
-which flags an owed inventory of silent geometric choices (§12.3); the Higgs hierarchy problem against
+stabilization are unspecified — including the equal-radii fixing
+$\tau=i$, now counted in the structural-input ledger (§12.5) after the
+D29 inventory of silent choices, whose stabilization would justify
+rather than reduce the accounting; the Higgs hierarchy problem against
 $M_f \sim 10^{14}$ GeV needs fine-tuning with no protection mechanism; gauge coupling
 values and unification are not predicted ($g_6$ ratios are free inputs); bulk Yukawas
 produce no hierarchy, so MH-1 to MH-7 are untouched, and fixed-point-localized terms
@@ -3218,8 +3294,11 @@ unresolved in the main accounting ($\mu$–$\tau$ reflection adopted as a
 priced conditional layer only), a cosmic-string/PTA condition requiring
 pre-inflationary breaking, a decoupled $v_\Phi$ (inputs $11\to12$), or a
 small long-lived loop fraction, and the compactification scale
-tensioning the desert prediction; accounting 12/11/4 plus the (global form, $B$-lattice) structural
-input, with the three neutrino masses conditional on a $\sim10^5$ e-fold scaling regime. A's
+tensioning the desert prediction; accounting 12/11/4 under the absorption assumptions of §12.5 (strictly
+12/13/4, or 12/14/4 with $v_\Phi$ decoupled) plus the seven-item
+structural-input ledger and the $\mu$–$\tau$ conditional layer there,
+with the three neutrino masses conditional on a $\sim10^5$ e-fold scaling regime, and the claim
+limited to the orbifold background (§12.5). A's
 matter content $(8,24,12)$ passes existing fixed-point matter bounds in the
 benchmark scheme, so multiplicity is not currently an obstruction to any
 form. Form 3 ($M_N$ counted as an input) is debt
