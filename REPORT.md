@@ -38,7 +38,7 @@ outputs of a fixed field content; route B, the Dark Dimension scenario, in which
 single micron-scale radius $R$ correlates short-distance gravity deviations, a decaying
 Kaluza–Klein graviton tower, and a meV axion; and route C, asymptotic safety plus the SM,
 in which the fixed-point structure sorts the 19 SM parameters into 9 predictions and 10
-inputs. The three routes are then connected, and the connection is found to contain a
+inputs (the cited accounting, retained with the CKM-identity qualification of §10.2). The three routes are then connected, and the connection is found to contain a
 genuine premise conflict in the neutrino sector (Majorana seesaw with top-like
 $y_\nu \sim O(1)$ in route A versus Dirac neutrinos with dynamically suppressed
 $y_\nu$ and no neutrinoless double beta decay, $0\nu\beta\beta$, in route C). Three
@@ -126,7 +126,8 @@ count for route C (of the 12 diagonal Yukawa directions, 5 relevant and 7 irrele
 the hierarchy is "half prediction, half input"), the axion coupling derivation for
 route A (which kills the $\Delta_{L,c} \sim M_f$ branch by 6–8 orders of magnitude
 against the CAST bound and leaves $\Delta_L\sim(1.7$–$5.5)/R$, $\Delta_c\sim(6.9$–$295)/R$ at $M_f=10^{14}$ GeV,
-$f_a \sim 10^8$–$10^9$ GeV, $m_a$ of a few meV), and the three costed resolutions of
+$f_a$ up to $\sim2.8\times10^9$ GeV in the §8.4 table, $m_a$ of a few meV in the
+signature region), and the three costed resolutions of
 the A$\times$C neutrino conflict, including the finite-interval trajectory integral
 showing that the fixed-point suppression of $y_\nu$ between the Planck scale and
 $M_f$ is a factor $0.997$ — too weak either to forbid a top-like boundary value
@@ -177,14 +178,15 @@ Three errors in earlier versions of this project's reports are corrected in the 
 text and flagged where they occur. First, an earlier estimate of the route-A axion mass
 was wrong because the coupling matrix had not been derived exactly; the corrected
 derivation (Part II (§§8–12)) reverses the conclusion about which branch of the model survives.
-A third error, found by adversarial review on 2026-12-24 (D40), is corrected
+Second, the route-A bound $m_D \le v/\sqrt{2} \simeq 123$ GeV was an arithmetic error:
+$v/\sqrt{2} = 174$ GeV, and with $y_\nu \le 1$ the upper end of the fundamental-scale
+window widens from $3\times10^{14}$ GeV to about $6\times10^{14}$ GeV.
+Third, an error found by adversarial review on 2026-12-24 (D40) is corrected
 throughout: §3 (and §6) counted the Higgs doublets as Weyl fermions in the chiral
 anomaly coefficients without stating that this is the supersymmetric case
 (Higgsinos). The non-supersymmetric enumeration reverses the §3 headline
-(2 of 1,507, §3.4), and the title, §0.1, §3, §6, and §13.2 now carry the premise
-explicitly. Second, the route-A bound $m_D \le v/\sqrt{2} \simeq 123$ GeV was an arithmetic error:
-$v/\sqrt{2} = 174$ GeV, and with $y_\nu \le 1$ the upper end of the fundamental-scale
-window widens from $3\times10^{14}$ GeV to about $6\times10^{14}$ GeV. We list these
+(2 of 1,507, §3.4), and the title, §0, §0.1, §1.1, §3, §6, §13.2, and the README
+now carry the premise explicitly. We list these
 because a report that asks to be checked claim by claim should model the behaviour it
 requests: if a number here disagrees with your reproduction, that is exactly the kind
 of error we want reported, via GitHub Issues.
@@ -364,7 +366,11 @@ output in a JSON file of the corresponding name: `stage_a_braun_watari.py` (§2)
 `route_a_axion_couplings.py`, `route_b_radion_calc.py`,
 `route_c_stability_matrix.py`, and `ac_form1_trajectory.py` (Part II), together with
 premise-check scripts (`ed03_premises_calc.py`, `verify1_calc.py`,
-`verify2_moduli_volume.py`, `direction_b_sensitivity.py`). The Lean formalization of §7
+`verify2_moduli_volume.py`, `direction_b_sensitivity.py`) and the D-series
+decisive-calculation scripts (`critical_surface_trajectory.py`,
+`mh_threshold_axion.py`, `z4_anomaly_check.py`, `mixed_torsion_ahss.py`,
+`gamma3_eta.py`, `equivariant_eta.py`, `mutau_geometry_check.py`,
+`radion_coupling_suppression.py`). The Lean formalization of §7
 is in `lean/NoGoCore.lean` (Lean 4.36.0 with Mathlib; compiles without warnings, no
 `sorry`, standard axioms only). Recompiling from a bare checkout requires fetching
 the Mathlib cache first (`lake exe cache get`, network required); without it,
@@ -382,8 +388,10 @@ premise conflicts, double counting of inputs and predictions, incompatible assum
 between sections, and transcription errors in shared quantities. The A$\times$C
 neutrino conflict is itself a product of that audit: routes A and C are each internally
 consistent, and only the integration step forced the observation that their neutrino
-predictions cannot both be counted in a combined model. The two corrections in §0.2
-were likewise caught by re-derivation during integration, not by external review; we
+predictions cannot both be counted in a combined model. The first two corrections in §0.2
+were likewise caught by re-derivation during integration, not by external review; the
+third (the unstated Higgsino premise) was caught only by the later adversarial review
+(D40), which is itself evidence that the integration audit was incomplete. We
 do not claim the audit is complete, only that it was performed and that its findings
 are reported rather than smoothed over.
 
@@ -2820,7 +2828,8 @@ $y_\nu\sim O(1)$ prediction disappears — now $m_D=m_\nu$ and
 $y_\nu\simeq2.9\times10^{-13}$ for $m_\nu\simeq0.05$ eV,
 $\ln(1/y_\nu)\simeq28.9$ of exponential suppression required. The axion
 sector becomes easier (larger $M_f$ raises $1/R$ and $f_a$ in the surviving
-region $\Delta_{L,c}\sim(1$–$30)/R$), but the meV signature then requires
+region $\xi_L\equiv\Delta_LR\in[1.7,5.5]$,
+$\xi_c\equiv\Delta_cR\in[6.9,295]$), but the meV signature then requires
 $M_f$ within a factor of a few of the lower edge — the simultaneous
 cosmology substitution below puts the signature region at
 $M_f\in[2,3]\times10^{14}$ GeV, i.e. two to three times the bound,
@@ -3544,7 +3553,7 @@ Second: the selection $3 \mid N_{\rm gen}$ is purchased by the inputs "same chir
 for all generations" and "minimal field content"; without them $N_{\rm gen} = 2,4,5$
 are consistent, so route A relocates ED-03 into a field-content choice rather than
 discharging it. Third: the surviving axion branch requires
-$\Delta_{L,c} \sim (1\text{–}30)/R$; nine origin mechanisms were tested
+$\xi_L\equiv\Delta_LR\in[1.7,5.5]$ and $\xi_c\equiv\Delta_cR\in[6.9,295]$; nine origin mechanisms were tested
 against a fixed input-reduction criterion and all fail, including flux
 quantization, so $\Delta\sim1/R$ is a confirmed mandatory input (§8.4),
 and the (global form, $B$-lattice) pair is one further discrete
