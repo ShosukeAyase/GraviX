@@ -4094,6 +4094,56 @@ eliminating it. The distance assessment of §14.4 stands: condition 4
 advances slightly, conditions 1–3 are unchanged, and no core debt has a
 completed construction.
 
+### 14.7 Addendum: source normalisation check (C19) and audit D66
+
+The original source hep-ph/0108039v2 was retrieved and eqs. (1), (4)–(8)
+and (14) read directly, with all conversions carried out in full; the
+audit independently retrieved the source, checked the transcription of
+eq. (4) in full, and re-ran the formal conversions in rational
+arithmetic. The outcome is not a removal of conditions but a precise
+statement that the scheme identification is unfinished.
+
+Only the $B^c$ sector is strictly proportional to the present $X_4$.
+The $B^L$ polynomial is not proportional to $Y_4$: the ratio is
+channel-dependent, so no single $\kappa_L$ exists and the defect
+coefficient $3/4$ of §14.2 receives no support from the source, while
+the derivation internal to the present scheme is unchanged. Absolute
+coefficients from this conversion must not be quoted as they stand: the
+audit found a uniform dropped factor of $1/\pi$ in the $B$ sector
+(e.g. $P_c=-\frac{2}{3\pi}g_s^2R^2X_4$, channel ratios
+$-8/(9\pi)$, $-64/(3\pi)$, $-16/(27\pi)$ in units of $g^2R^2$);
+absorbing $1/\pi$ into a redefinition of $b$ would require stating the
+rescaling of the period $m$. The channel dependence itself is unchanged
+and the conclusion is strengthened. In the $\sigma$ sector $\pi^3$
+cancels and the coefficients and ratios of §14.6 are confirmed; the
+source has $h=\phi e^{i\sigma}$ with $\delta\sigma=\frac12 g'R\alpha$
+and the $\sigma$ term added independently, but contains no
+$\Phi/\theta$ term, so it supports neither side of the conditional
+price $0$ to $+1$, which stands. For the convention constant,
+$c_c=9\pi^2/(4g_s^4)$ with the $\pi^2$ convention stated — one step
+weaker than "restored" — and $c_L$ is channel-dependent
+($81\pi^2/(64g^4)$, $729\pi^2/(256g^4)$, $9\pi^2/(4096g^4)$ by
+channel, correcting an internal inconsistency in C19) and cannot be
+numericalised without specifying the coupling evaluation scale. The
+gravitational coefficient of eq. (8) is not explicit in the source.
+
+Basis mixing alone provably cannot close the identification: $Y_4$ is
+not in the span of $P_L$ and $X_4$, and local counterterms are not a
+freedom because they break the cancellation. The identification must
+include the $\sigma$ sector and a redistribution of transformation
+laws, and identity with the source model must not be claimed until it
+closes. The next-cycle procedure is fixed: fix the correspondence of
+transformation laws, channel-check all variations including $\sigma$,
+check reference [4] for eq. (8), and numericalise only after specifying
+the coupling scale.
+
+Accounting and the distance assessment are unchanged. This closes the
+autonomous cycle reported in §14: the accounting is precise, the B2
+defect and period arithmetic are determined within the present scheme,
+several candidate classes are eliminated, and no core debt — $\Delta$
+origin, B2 formulation, UV completion, radion stabilisation, or forcing
+three generations — has a completed construction.
+
 ## References
 
 Premises cited above; the computations, enumerations, formalization, and model
