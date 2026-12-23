@@ -1807,7 +1807,30 @@ as parameter-dependent, not as a prediction.
 The largest debt is UV completion: controllable 6D quantum gravity
 (F-theory, heterotic) is supersymmetric and cannot house this model;
 non-supersymmetric chiral 6D string vacua exist [2406.00185] but none with
-the Dobrescu–Poppitz spectrum is known. Second, $\Delta_{L,c}\sim1/R$ is
+the Dobrescu–Poppitz spectrum is known. We checked the existing
+classifications explicitly (2026-12-24): the one known non-supersymmetric
+tachyon-free 6D string vacuum has gauge group $SU(5)^4\times U(1)^4$
+(rank 20), 460 charged fermions paired with 460 complex scalars, and a
+single Green–Schwarz tensor with $I_8=\frac{1}{12}X_4Y_4$; the
+non-supersymmetric heterotic models are 10-dimensional compactifications
+with large gauge groups and hidden sectors; and the 6D supergravity
+classification (19,847 theories at $T=0$) covers only
+$\mathcal N=(1,0)$ multiplets, which this model excludes by definition.
+The mismatch is structural, in four parts: classification scope (no
+complete classification of non-supersymmetric 6D vacua exists), rank and
+spectrum size (Narain-lattice rank $\sim20$ and hundreds of charged fields
+versus rank 4 and minimal content; breaking down to the SM would leave
+thresholds and a hidden sector that break the minimality input), tensor
+number (heterotic Green–Schwarz cancellation uses one universal $B$ field,
+whereas this model needs two tensors with independent mass parameters
+$\Delta_L,\Delta_c$; no known string vacuum has that structure), and
+stability (known non-supersymmetric vacua carry a positive one-loop
+cosmological constant and a dilaton potential, not the static
+Minkowski$_6\times T^2/\mathbb Z_2$ background assumed here). This is not a
+non-existence proof: an unknown vacuum, or a non-string ultraviolet
+completion such as route C, is not excluded. The debt is thereby located
+precisely — not a blank in the classification, but a structural
+incompatibility with every known vacuum. Second, $\Delta_{L,c}\sim1/R$ is
 now a required input whose origin — why the GS tensor mass parameters are
 set by the compactification scale — is unconstructed. Third, radius
 stabilization and the Higgs fine-tuning are unaddressed. The minimal
@@ -2038,7 +2061,11 @@ $\sum m_\nu\lesssim O(1)$ eV, hence neutrinoless double beta decay
 ($0\nu\beta\beta$) is not observed; discovery by LEGEND-1000, nEXO or
 successors rejects this sector. ($\sum m_\nu=1$ eV corresponds to
 $y_\nu\sim5.7\times10^{-12}$; the claim is generation of smallness, not a
-precision value.) (2) No new particles or scales below the Planck scale:
+precision value. That generation claim is quantitatively conditional, as
+§12.3 now states precisely: over the finite Planck-to-electroweak interval
+the suppression is a factor $0.991$, against the required
+$\ln(1/y_\nu)\simeq28.9$; generation needs a scaling regime of
+$\sim1.2\times10^5$ e-folds, or an already-small boundary value.) (2) No new particles or scales below the Planck scale:
 discovery of superpartners, extra dimensions, or a TeV $Z'$ breaks the
 premise of the $m_H$ prediction and demotes its success to coincidence. The
 asymmetry — null results accumulate credit, one discovery collapses it —
@@ -2049,8 +2076,13 @@ so future precision measurements test the mechanism. (4) Near-criticality
 of the Higgs vacuum, $\lambda(M_{\rm Pl})\approx0$, testable through
 precision $m_t$ measurements fixing the sign-change scale of $\lambda$.
 
-Route C does not explain the generation number: whether matter bounds
-exist is unsettled, and no bound is known to select $N_f=3$. It does not
+Route C does not explain the generation number: matter bounds exist in
+some truncations and not others, and no bound is known to select $N_f=3$.
+For the A$\times$C join the relevant check has been done against the
+existing bounds (§12.1): A's 4D matter content
+$(N_S,N_D,N_V)=(8,24,12)$ lies inside the benchmark allowed region, so
+matter multiplicity alone does not destroy the fixed point at current
+approximation level. It does not
 predict the cosmological constant, which is a relevant direction whose
 $10^{-122}$ smallness remains unexplained (the $\Lambda=0$ variant
 [1408.0276] rests on quantizing only conformal fluctuations and is not
@@ -2212,12 +2244,32 @@ apply to all: if A's axion solves strong CP, $\theta_{\rm QCD}$ leaves the
 input list ($-1$) and $f_a$ — the combination of $\Delta_{L,c}$ that sets
 the axion scale, whose origin is unconstructed — enters ($+1$); and A's 4D
 effective theory contains four pseudoscalars, which, scalars being
-disfavored at the fixed point, are the first thing to check when the fixed
-point is recomputed with A's matter content. Also common to all forms:
-joining A at all abandons C's desert prediction, since A places a KK tower
-at $1/R\gtrsim8\times10^8$ GeV and a fundamental scale $M_f\sim10^{14}$ GeV;
-the threshold correction to the $m_H$ prediction from the scale $M_f$ is
-uncomputed and is a quantitative debt of any A×C join.
+disfavored at the fixed point, were the first thing to check. That check
+is now done by substitution into the existing matter bounds
+(Donà–Eichhorn–Percacci, arXiv:1311.2898): counting Higgs 4 + pseudoscalars
+4 real scalars, 48 Weyl fermions $=24$ Dirac, and 12 vectors gives
+$(N_S,N_D,N_V)=(8,24,12)$. The benchmark (type II) perturbative boundary
+$N_D<\frac{31}{2}+2N_V-\frac12N_S=35.5$ is satisfied with margin 11.5, and
+the $\tilde G_*>0$ boundary (43) with margin 19; the nearest tabulated model,
+SM + $3\nu_R$ + axion + dark matter at $(6,24,12)$, has
+$\tilde G_*=2.50$, $\theta_{1,2}\approx3.96,1.63$. The margin is
+scheme-dependent, however: with a type Ia cutoff the boundary constant
+$31/2\to7/2$ gives $N_D<23.5$, and $(8,24,12)$ lies 0.5 outside. A dynamical
+truncation (arXiv:1510.07018) finds no matter bound within its validity
+range $N_S\lesssim20$. So at current approximation level matter
+multiplicity is not an obstruction to the join, but fixed-point existence
+remains truncation evidence, not proof; the check is 4-dimensional and says
+nothing about the KK tower or 6D gravity above $M_f$, and the values of
+$f_g,f_y$ (hence quantitative predictions such as $y_{t*}$) would shift at
+$N_S=8$ even though the sign pattern of §11 does not. Also common to all
+forms: joining A at all abandons C's desert prediction, since A places a KK
+tower at $1/R\gtrsim8\times10^8$ GeV and a fundamental scale
+$M_f\sim10^{14}$ GeV. The threshold correction to the $m_H$ prediction has
+been estimated at order-of-magnitude level (§12.2): the logarithmic
+interval shortening alone shifts $|\delta m_H|\sim1$–$3$ GeV, but in forms
+1 and 3 an $O(1)$ $y_\nu$ active above $M_N$ contributes
+$|\delta m_H|\gtrsim10$ GeV, downgrading $m_H$ to a conditional prediction
+there.
 
 ### 12.2 Form 1 (A priority): numerically compatible, at the price of the neutrino predictions
 
@@ -2274,8 +2326,27 @@ testability); PMNS 4 unresolved. Total: **9 predictions, 12 inputs,
 4 unresolved**. Remaining predictions: $0\nu\beta\beta$ may be observed
 (C's non-observation prediction is retracted; exclusion of the inverted
 hierarchy region by next-generation experiments would pressure form 1); the
-$M_f$ window and $y_\nu\sim O(1)$; the meV axion plus massless ALP; C's nine
-predictions. Lost: $0\nu\beta\beta$ non-observation and the desert.
+$M_f$ window and $y_\nu\sim O(1)$; the meV axion plus massless ALP; and C's
+predictions, with one downgrade. Moving the $\lambda\approx0$ boundary
+from $M_{\rm Pl}$ to $M_f$ removes $\ln(M_{\rm Pl}/M_f)=9.9$–$11.7$ e-folds
+of $\beta_\lambda$ running; at benchmark
+($\beta_\lambda\simeq-1.9\times10^{-4}$/e-fold from the near-cancellation
+of $-6y_t^4$ against gauge terms) that is $|\delta m_H|\approx1$ GeV,
+$2$–$9$ GeV across $y_t=0.3$–$0.5$ — the prediction survives at
+order-of-magnitude level. But form 1 has $y_\nu\sim O(1)$ active above
+$M_N\sim M_f$, contributing $-O(1)\sum y_\nu^4/(16\pi^2)$ to
+$\beta_\lambda$: $|\delta m_H|\sim12$–$14$ GeV at $y_\nu=0.5$ and
+$44$–$52$ GeV at $y_\nu=0.7$ in the coefficient-2 estimate, beyond the
+prediction's nominal uncertainty even allowing $O(1)$ coefficient error.
+Pseudoscalar portal couplings are subdominant for perturbative $\kappa$
+($\lesssim3$ GeV at $\kappa=1$); KK-tower modification of the beta
+functions above $M_f$ is unestimated and is the estimate's largest limit.
+By the criterion fixed before the estimate ($\gtrsim10$ GeV = prediction
+effectively lost in the join), $m_H$ in form 1 is a conditional prediction:
+it is retained only if the $y_\nu$ trajectory is small above $M_f$, which
+form 1's own $O(1)$ boundary value contradicts. The accounting total is
+unchanged (9 predictions) but one of the nine is now conditional. Lost:
+$0\nu\beta\beta$ non-observation and the desert.
 
 ### 12.3 Form 2 (C priority): Dirac neutrinos via a discrete gauge symmetry
 
@@ -2295,19 +2366,39 @@ operator is generated at any order while the symmetry is exact and
 $0\nu\beta\beta$ non-observation is an all-orders prediction. $\mathbb{Z}_2$
 would allow $NN$ and is useless; $\mathbb{Z}_4$ is the minimal discrete
 choice allowing Dirac Yukawas while forbidding both Majorana mass and
-Weinberg operator. Continuous $U(1)_{B-L}$ is not used: gauging it in the 6D
-bulk adds terms to the anomaly polynomial and it is uncomputed whether GS
-factorization with two tensors and the $3\mid N_{\rm gen}$ derivation
-survive; unbroken continuous $B-L$ gives a long-range fifth force; breaking
-it introduces a scale and field as new inputs and can regenerate suppressed
-Majorana masses; and as a global symmetry it conflicts with the
-no-global-symmetries premise shared with route C. Hence discrete *gauge*
-symmetry. Its origin is not constructed — compactification geometry or GS
-quantization might leave such a symmetry, but no derivation exists — and
-whether its 6D Dai–Freed-type anomaly cancels for A's field content is
-uncomputed. That check is form 2's existence condition: if it fails, form 2
-is not a model. The $\mathbb{Z}_4$ choice itself is reverse-engineered from
-wanting Dirac neutrinos and counts as one structural input.
+Weinberg operator. The existence condition — whether the 6D anomaly cancels for A's field
+content — has now been checked by direct substitution into the anomaly
+polynomial (exact rational arithmetic; script `z4_anomaly_check.py`).
+Gauging $U(1)_X$, $X=3(B-L)$, in the bulk, the $X$-dependent terms are only
+four: $t_2f_X^2$, $t_2f_Yf_X$, $f_Y^3f_X$, $f_Y^2f_X^2$ with coefficients
+$3,1,-1/2,-3/2$ per generation, while $f_X^4$, $f_Yf_X^3$, $p_1f_X^2$,
+$p_1f_Yf_X$, $t_3f_X^2$, $t_3f_Yf_X$, $u_3f_X$ all vanish identically per
+generation. The full polynomial factorizes exactly,
+$I_8=X_4\wedge Y_4$ with $X_4=t_2-\frac12f_Y^2$ unchanged and
+$Y_4=N_{\rm gen}[t_3/4+t_2/12+f_Y^2/8-p_1/12+f_Yf_X+3f_X^2]$, i.e. the
+$X$-dependent part is $N_{\rm gen}f_X(f_Y+3f_X)X_4$, absorbed by the
+existing two-tensor Green–Schwarz structure. The $SU(2)$ coefficients that
+force $3\mid N_{\rm gen}$ are untouched, and in terms of
+$f_{B-L}=3f_X$ the added terms carry coefficient $N_{\rm gen}/3$, integral
+exactly when $3\mid N_{\rm gen}$: the divisibility condition doubles as
+the quantization condition. This also supplies an origin candidate:
+gauge $U(1)_{3(B-L)}$ in the bulk and break it to
+$\mathbb{Z}_4^{3(B-L)}$ by the vacuum expectation value of a singlet
+scalar $\Phi$ of charge $q=4$; $NN$ and $(Lh)^2$ (charge 2) remain
+forbidden to all orders including $\Phi$ insertions, and a breaking scale
+at $M_f$ makes the $X$ boson heavy, so no fifth force. The price is
+explicit: $U(1)_X$ gauge field plus $\Phi$ are additions to the minimal
+field content, replacing the structural input "$\mathbb{Z}_4$ choice" by
+"$U(1)_X$ gauging + $\Phi$"; the breaking scale is absorbed into the
+already-counted $M_f$ input only under the assumption $v_\Phi\sim M_f$,
+and counts $+1$ if independent. $\Phi$ dynamics (potential, origin of the
+vev, interference with radius stabilization) is unconstructed. The check
+is at anomaly-polynomial (local) level: the Dai–Freed global anomaly —
+7D bordism phase, discrete Green–Schwarz quadratic refinement, bundle
+correlations from the SM gauge-group quotient — is uncomputed, as it is
+for route A itself; form 2 inherits that debt rather than adding a new
+one. The $\mathbb{Z}_4$ choice remains reverse-engineered from wanting
+Dirac neutrinos.
 
 With the seesaw gone, the $M_f$ window loses its upper edge:
 $M_f>10^{14}$ GeV, $1/R>8\times10^8$ GeV, from the axion bound alone. The
@@ -2321,26 +2412,39 @@ a derivation; $M_f$ itself becomes a continuous input ($+1$), effectively
 bounded by $10^{14}\,{\rm GeV}<M_f\ll M_{\rm Pl}$ since $M_f\to M_{\rm Pl}$
 erases the extra dimension and A's structure with it.
 
-The suppression arithmetic is the mirror image of form 1. The same
-eigenvalue, $2.4\times10^{-4}$ per e-fold, over Planck-to-electroweak
-($\approx39$ e-folds) gives a factor $e^{-0.0093}\simeq0.99$: one percent,
-against a required rate of $28.9/39\simeq0.74$ per e-fold — three orders of
-magnitude short at benchmark parameters. Structurally $y_\nu$ is on the
-predicted side (irrelevant, fixed-point value zero); quantitatively its
-smallness is not generated over the finite interval unless (a) gravitational
-parameters are $\sim10^3$ times benchmark, (b) the scaling regime is far
-longer than Planck-to-electroweak, or (c) the Planck-scale boundary value
-is itself small, which is a return to input. We therefore keep the three
-neutrino masses in the prediction column but downgrade them to conditional
-predictions. The weak suppression that makes form 1 compatible is exactly
-what makes form 2's generation insufficient; which form the numbers favor
-depends on the actual size of the gravitational parameters, presently
-undetermined. A second tension is scale structure: C's desert versus A's KK
+The suppression arithmetic is the mirror image of form 1, and is now
+quantified by trajectory integration on the critical surface (script
+`critical_surface_trajectory.py`). Exactly on the critical surface
+$y_\nu\equiv0$ at every scale, since $\beta_{Y_\nu}$ is multiplicative;
+the observed $2.9\times10^{-13}$ is a deviation from that surface, and the
+question is its decay rate. The physical eigenvalue is
+$\lambda=f_g/41\simeq2.37\times10^{-4}$ per e-fold at benchmark, giving
+$\ln$ suppression $0.0028$ (Planck to $M_f=10^{14}$ GeV, factor $0.997$) and
+$0.0091$ (Planck to electroweak, 38.4 e-folds, factor $0.991$), against the
+required $28.9$ — short by a factor $3178$ in the logarithm. Starting from
+$y_\nu(M_{\rm Pl})=1$ leaves $y_\nu\simeq0.67$ at the electroweak scale.
+Sensitivity does not flip the verdict: $f_g$ ten times benchmark gives
+$\ln$ suppression $0.094$, $f_g=1$ gives $0.94$; reaching $28.9$ by the
+electroweak scale would need $f_g\simeq30.8$, i.e. $G=g_{Y*}^2\simeq712$,
+where the perturbative truncation itself breaks down, so the
+"$f_g$ three orders larger" rescue is not self-consistent inside this
+framework. Branch, $r\in[-0.5,2]$, and gravitational decoupling variants
+give $\ln$ suppression $0.007$–$0.029$. At benchmark decay rate the required
+interval is $\sim122{,}000$ e-folds ($\sim53{,}000$ decades of scale).
+Structurally $y_\nu$ is on the predicted side (irrelevant, fixed-point
+value zero); quantitatively its smallness is generated only if (a) the
+scaling regime extends $\sim10^5$ e-folds into the trans-Planckian, the
+implicit premise of the literature claim, or (b) the boundary value is
+itself small, a return to input. We keep the three neutrino masses in the
+prediction column as conditional predictions, with the condition now
+quantified as (a). The weak suppression that makes form 1 compatible is
+exactly what makes form 2's generation insufficient, and this is no longer
+a matter of undetermined gravitational parameters within the truncation's
+validity. A second tension is scale structure: C's desert versus A's KK
 tower. We provisionally read C's fixed-point analysis as a property of the
-effective theory below $1/R$ (electroweak to $1/R\sim10^9$ GeV is still
-$\approx16$ e-folds for $\lambda$'s irrelevance to act; quantification
-pending), and record recomputing the fixed point with A's full matter
-content, four pseudoscalars included, as a debt common to all forms.
+effective theory below $1/R$; the matter-content check of §12.1 shows A's
+4D content does not by itself destroy the fixed point, but the KK tower
+above $M_f$ remains outside that check.
 
 Accounting: $\theta_{\rm QCD}$ out ($-1$), $f_a$ in ($+1$), $M_f$ in ($+1$),
 $\mathbb{Z}_4^{3(B-L)}$ a structural input; neutrino masses predictions but
@@ -2354,11 +2458,13 @@ Predictions: $0\nu\beta\beta$ not observed (discovery kills form 2); meV
 axion plus massless ALP conditional on $M_f$ near its lower edge,
 $g_{a\gamma},g_{a'\gamma}\sim10^{-12}$–$10^{-11}$ GeV$^{-1}$;
 $\sum m_\nu\lesssim O(1)$ eV; C's package with the desert weakened as above.
-Falsification also by proof that the $\mathbb{Z}_4$ 6D anomaly does not
-cancel, or by extra dimensions found below the $M_f$ bound. Form 2 is the
-most falsifiable of the three and preserves C's value maximally, at the
-price of two unconstructed pieces: the symmetry's origin and anomaly
-compatibility, and the quantitative suppression deficit.
+Falsification also by a Dai–Freed global-anomaly obstruction, or by extra
+dimensions found below the $M_f$ bound. Form 2 is the most falsifiable of
+the three and preserves C's value maximally. Its local-anomaly existence
+condition is now satisfied and an origin candidate exists (bulk
+$U(1)_{3(B-L)}$ Higgsed to $\mathbb{Z}_4$); the remaining unconstructed
+pieces are $\Phi$ dynamics, the global anomaly, and the quantified
+suppression deficit.
 
 ### 12.4 Form 3 ($M_N$ as input): honest accounting of the same physics as form 1
 
@@ -2380,10 +2486,11 @@ The model: C's fixed point as skeleton, A's 4D effective theory (SM, three
 right-handed neutrinos, four pseudoscalars) as matter content, A's discrete
 outputs ($3\mid N_{\rm gen}$, $\nu_R$, GS axion, ALP) with the surviving
 region $\Delta_{L,c}\sim(1$–$30)/R$, $f_a\sim10^8$–$10^9$ GeV, meV axion.
-$y_\nu$ remains irrelevant at the fixed point, but over Planck-to-$M_f$ the
-suppression factor is $\approx0.997$, so $y_\nu(M_f)$ is a finite-interval
-value on the critical surface whose size is uncomputed — the same quantity
-form 1's trajectory integration evaluates for assumed boundary values. The
+$y_\nu$ remains irrelevant at the fixed point; exactly on the critical
+surface $y_\nu\equiv0$, and a deviation decays by only a factor $0.997$
+from Planck to $M_f$ (§12.3), so $y_\nu(M_f)$ is effectively the boundary
+deviation itself — an input in all but name, which is precisely form 3's
+bookkeeping stance. The
 seesaw condition $m_\nu\sim m_D^2/M_N\simeq0.05$ eV then relates the input
 $M_N$ to the computed $y_\nu(M_f)$. The $M_f$ window's upper edge, which came
 from "$M_N\sim M_f$ and $y_\nu\le1$", becomes a relation between $M_N$ and
@@ -2409,7 +2516,9 @@ computed $y_\nu(M_f)$.
 
 Remaining predictions: $3\mid N_{\rm gen}$ and right-handed neutrinos; meV
 axion plus massless ALP at $g_{a\gamma}\sim10^{-12}$–$10^{-11}$ GeV$^{-1}$;
-C's nine predictions; Majorana neutrinos, so $0\nu\beta\beta$ is possible in
+C's predictions with $m_H$ conditional as in form 1 (the same
+$|\delta m_H|\gtrsim10$ GeV threshold estimate applies when $y_\nu\sim O(1)$
+is active above $M_N$); Majorana neutrinos, so $0\nu\beta\beta$ is possible in
 principle — but $m_{\beta\beta}$ depends on $M_N$ structure and PMNS, and
 non-discovery does not falsify form 3. This asymmetry is real: form 2 dies
 by discovery, form 3 does not die by non-discovery, and is correspondingly
@@ -2417,8 +2526,8 @@ weaker as a prediction. The narrow window and $y_\nu\sim O(1)$ survive only
 under the $M_N=cM_f$ identification. Falsification: axion/ALP couplings
 measured or excluded incompatibly with the surviving region; a trajectory
 computation showing $y_\nu(M_f)\ll O(1)$ so strongly that $M_N$ cannot sit
-in an experimentally allowed range; or non-existence of the fixed point
-with A's matter content.
+in an experimentally allowed range; or a fixed-point obstruction from A's matter content beyond the
+truncation-level check of §12.1 (which currently passes).
 
 Form 3 is a transfer of debt — from "why is $y_\nu$ small" to "why does
 $M_N$ have this value ($10^{-5}M_{\rm Pl}$ scale) and structure" — but the
@@ -2436,11 +2545,11 @@ which the surviving predictions can be judged.
 |---|---|---|---|
 | neutrino type | Majorana + seesaw | Dirac | Majorana |
 | $M_N$ status | $\sim M_f$ by naturalness | forbidden by $\mathbb{Z}_4^{3(B-L)}$ | relevant input, explicit |
-| $y_\nu$ | $O(1)$ boundary value (input) | $\sim10^{-13}$, conditional prediction | finite-interval value, uncomputed |
+| $y_\nu$ | $O(1)$ boundary value (input) | $\sim10^{-13}$, conditional prediction | boundary deviation, decay factor 0.997 to $M_f$ |
 | $0\nu\beta\beta$ | may be observed | **non-observation predicted** | may be observed; non-discovery does not kill |
 | $M_f$ window | $[10^{14},6\times10^{14}]$ GeV | lower bound only | only under $M_N=cM_f$ |
 | accounting ($\nu$ incl.) | 9 pred., 12 in., 4 unres. | 12 pred. (3 cond.), 11 in., 4 unres. | 9 pred., 12 in., 4 unres. + $M_N$ structure |
-| main debt | neutrino predictions paid away; desert lost | symmetry origin/anomaly; suppression $10^3$ short | $M_N$ value and flavor structure |
+| main debt | neutrino predictions paid away; desert lost; $m_H$ conditional | $\Phi$ dynamics, global anomaly; suppression short by $\times3178$ in $\ln$ | $M_N$ value and flavor structure; $m_H$ conditional |
 
 Accounting conventions for the comparison, stated once for all three forms:
 $M_f$ is counted as an input in form 2 (where only a lower bound survives)
@@ -2449,12 +2558,23 @@ is why the input counts differ by construction rather than by physics;
 counting $\Delta_L$ and $\Delta_c$ separately would add one input to every
 form; the structural inputs (common chirality, minimal field content,
 geometry) are common to all three forms and are not in the counts above;
-route B's accounting is not included in any form, and whether A's and B's
-meV axions are the same field (their $f_a$ ranges overlap only partially)
-is undecided, so attaching B as an orthogonal module does not yet fix the
-axion-sector input count; and form 1's retention of route C's nine
-predictions is conditional on the uncomputed $M_f$ threshold correction to
-the $m_H$ prediction.
+route B's accounting is not included in any form. Whether A's and B's meV
+axions are the same field has been checked at coupling level: at equal
+$f_a$, A's mixing contribution alone is $\sim1.9$ times B's
+($|C_{a\gamma}|\sim1$) photon coupling, with direct terms of either sign,
+so the coupling ratio is $O(1)$-compatible, and both obey the QCD relation
+$m_a\simeq5.7\,{\rm meV}\,(10^9\,{\rm GeV}/f_a)$, so the overlap window
+$f_a\sim10^9$–$2.8\times10^9$ GeV, $m_a\sim2$–$6$ meV is a genuine common
+experimental window (MADMAX/IAXO class). But identification requires
+unifying A's 6D compactification ($1/R_A\sim10^9$–$3\times10^{10}$ GeV)
+with B's 5D radius ($R_B\sim5\,\mu$m), which is unconstructed, and A's
+massless companion ALP has no B counterpart — its presence or absence is
+the discriminator. Identification would save one $f_a$ input but add a
+geometry-unification debt, so by the criterion fixed before the check it
+is recorded as a coincidence window, not an accounting change; attaching B
+as an orthogonal module still does not fix the axion-sector input count.
+And $m_H$ is a conditional prediction in forms 1 and 3 (§12.2), retained
+unconditionally only in form 2 and route C alone.
 
 The single number organizing the choice is the suppression factor $0.997$
 over the finite interval: weak enough that form 1 is numerically
@@ -2464,15 +2584,22 @@ boundary value and $M_N$ scale are counted honestly; form 1's compatibility
 is the numerical underpinning of form 3's input-counting. Recommendation:
 if the join is pursued, adopt form 3's accounting and do not count form 1's
 naturalness as prediction; if predictive sharpness is the priority, adopt
-form 2 and make the $\mathbb{Z}_4^{3(B-L)}$ 6D anomaly check the next
-construction task. Either way, two calculations are decisive and common:
-the finite-interval trajectory value $y_\nu(M_f)$ on the critical surface
-(rather than for assumed boundary values), and existence of the fixed point
-with A's matter content including the four pseudoscalars, together with the
-$M_f$ threshold correction to the $m_H$ prediction. Until those exist, the
-integrated model is C's skeleton with A's discrete structure attached at a
-stated price, B attached as an orthogonal module, and the generation
-number, mass hierarchy, and cosmological constant still owed.
+form 2 — its anomaly existence condition is now met at polynomial level,
+and the next construction tasks are $\Phi$ dynamics and the Dai–Freed
+global check. The three calculations previously listed as decisive and
+common have been carried out (2026-12-24): the critical-surface trajectory
+gives $y_\nu\equiv0$ exactly and a deviation decay of $0.997$ to $M_f$
+($\ln$ suppression $0.0091$ to the electroweak scale against $28.9$
+required, short by $\times3178$, with the large-$f_g$ rescue
+self-inconsistent); A's matter content $(8,24,12)$ passes the existing
+fixed-point matter bounds in the benchmark scheme (margin scheme-dependent,
+$0.5$ outside in type Ia); and the $m_H$ threshold correction downgrades
+$m_H$ to conditional in forms 1 and 3. None of the three flipped a form's
+accounting total; together they convert three open quantitative debts into
+stated conditions. The integrated model remains C's skeleton with A's
+discrete structure attached at a stated price, B attached as an orthogonal
+module, and the generation number, mass hierarchy, and cosmological
+constant still owed.
 
 
 ## 13. Remaining debts, stated precisely
@@ -2589,6 +2716,11 @@ wrong.
 **Route A (6D SM + GS cancellation).** Largest debt: ultraviolet completion. A
 non-supersymmetric six-dimensional quantum-gravity vacuum with this field content is
 assumed, not constructed, and there is no supersymmetric version to protect it.
+Checked against existing classifications, no known vacuum contains this
+spectrum, for structural reasons (§8.5): classification scope, rank and
+spectrum size, two independent Green–Schwarz tensors versus the universal
+heterotic $B$ field, and stability of the static background. Not a
+non-existence proof.
 Second: the selection $3 \mid N_{\rm gen}$ is purchased by the inputs "same chirality
 for all generations" and "minimal field content"; without them $N_{\rm gen} = 2,4,5$
 are consistent, so route A relocates ED-03 into a field-content choice rather than
@@ -2636,9 +2768,11 @@ and on the gravity parameters $f_g, f_y$ being independently determined; the pre
 values of $y_t$, $y_b$, $g_Y$ depend on them. Fourth: several "predictions" are
 suppression predictions ($y_d$, $y_s$, neutrino masses have fixed-point value zero),
 so the finite length of the asymptotically safe interval remains as an effective
-parameter, and the trajectory integral quantifies how weak the suppression is over a
-finite interval (factor $0.997$ from the Planck scale to $M_f$; about three orders of
-magnitude short of generating $\ln(1/y_\nu) \simeq 28.9$ by the electroweak scale).
+parameter, and the critical-surface trajectory integral quantifies how weak the
+suppression is over a finite interval (factor $0.997$ from the Planck scale to
+$M_f$; $\ln$ suppression $0.0091$ against $28.9$ required by the electroweak
+scale, short by $\times3178$; generation would need $\sim1.2\times10^5$ e-folds
+of scaling regime, and the large-$f_g$ rescue breaks the truncation).
 Fifth: route C does not explain the generation number (matter bounds on the fixed
 point are approximation-dependent in the literature), the gauge group, or the
 cosmological constant, which is a relevant direction and remains an input with its
@@ -2653,14 +2787,21 @@ block of $Y_u$, and the Cabibbo angle.
 $y_\nu(M_{\rm Pl}) \in [0.42, 0.78]$ survives to $M_f$ essentially unsuppressed — but
 $y_\nu$ is then an input, not a prediction, since $\beta_{Y_\nu}$ is multiplicative
 with $Y_\nu^* = 0$ and an exact fixed-point start gives $y_\nu \equiv 0$; accounting
-9/12/4, desert prediction lost to the new scale $M_f$, threshold correction to the
-$m_H$ prediction uncomputed. Form 2 (C priority, Dirac retained) has the highest
-falsifiability ($0\nu\beta\beta$ absent to all orders, via an exact discrete gauge
-symmetry $\mathbb{Z}_4^{3(B-L)}$) but the $\mathbb{Z}_4$ origin is unconstructed, its
-six-dimensional Dai–Freed anomaly compatibility is uncomputed, the $y_\nu$ suppression
-is quantitatively insufficient by about three orders of magnitude, and the
-compactification scale tensions the desert prediction; accounting 12/11/4 with the
-three neutrino masses conditional. Form 3 ($M_N$ counted as an input) is debt
+9/12/4 with $m_H$ downgraded to conditional (threshold estimate
+$|\delta m_H|\gtrsim10$ GeV when $y_\nu\sim O(1)$ is active above $M_N$),
+desert prediction lost to the new scale $M_f$. Form 2 (C priority, Dirac
+retained) has the highest falsifiability ($0\nu\beta\beta$ absent to all
+orders, via an exact discrete gauge symmetry $\mathbb{Z}_4^{3(B-L)}$); its
+6D anomaly polynomial factorizes exactly with the existing two tensors and
+an origin candidate exists (bulk $U(1)_{3(B-L)}$ Higgsed by a charge-4
+singlet), leaving $\Phi$ dynamics and the Dai–Freed global anomaly
+uncomputed, the $y_\nu$ suppression quantitatively insufficient
+($\ln$ suppression $0.0091$ against $28.9$), and the compactification scale
+tensioning the desert prediction; accounting 12/11/4 with the three
+neutrino masses conditional on a $\sim10^5$ e-fold scaling regime. A's
+matter content $(8,24,12)$ passes existing fixed-point matter bounds in the
+benchmark scheme, so multiplicity is not currently an obstruction to any
+form. Form 3 ($M_N$ counted as an input) is debt
 transfer, but honest transfer: $\mu_N = M_N/k$ has stability eigenvalue
 $\lambda_\mu \approx -1$, three orders more relevant than the Yukawa directions, so
 counting it as an input is a scaling consequence unified with the Higgs mass and
@@ -2670,9 +2811,14 @@ $3\times3$ symmetric matrix), and it is the weakest of the three as a prediction
 because non-observation of $0\nu\beta\beta$ does not kill it. Forms 1 and 3 converge
 to the same accounting; form 1's numerical compatibility is the quantitative backing
 for form 3's bookkeeping. The decision between honest accounting (form 3) and maximal
-falsifiability (form 2, with the $\mathbb{Z}_4$ anomaly check as the next decisive
-computation) is left open in this report, deliberately: it is a choice about what the
-combined model is for, not a computation.
+falsifiability (form 2) is left open in this report, deliberately: it is a
+choice about what the combined model is for, not a computation. The
+decisive computations that did not depend on that choice — critical-surface
+trajectory, matter-content bounds, $m_H$ threshold estimate,
+$\mathbb{Z}_4$ anomaly factorization, ultraviolet-completion matching —
+have been carried out and are integrated above; none changed an accounting
+total, and each converted an open debt into a stated condition or a located
+structural mismatch.
 
 ### 13.4 Distance to a theory of everything
 
@@ -2947,6 +3093,16 @@ successfully, consistent with the current date; their content was not independen
 read for this reference check, only their existence, authors, and titles. Journal
 publication data (volume, pages, DOI) were not verified for any entry and are omitted
 rather than guessed.
+
+Additional references for the 2026-12-24 decisive calculations:
+Donà–Eichhorn–Percacci, arXiv:1311.2898 and arXiv:1410.4411;
+Meibohm–Pawlowski–Reichert, arXiv:1510.07018;
+Baykara–Tarazi–Vafa, arXiv:2406.00185;
+Basile–Leone, arXiv:2310.20480; Hamada–Loges, arXiv:2311.00868;
+Groot Nibbelink, arXiv:1502.03604. Source reports and scripts:
+`CRITICAL_SURFACE_TRAJECTORY.md`, `FIXED_POINT_MATTER_CONTENT.md`,
+`MH_THRESHOLD_AND_AXION_COUPLING.md`, `Z4_ANOMALY_CHECK.md`,
+`UV_COMPLETION_MATCHING.md` in the repository reports.
 
 ### Part II citation keys
 
