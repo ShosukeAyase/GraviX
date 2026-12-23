@@ -3978,6 +3978,61 @@ hierarchy, and whether the joined model has a UV completion — are
 still open.
 
 
+### 14.5 Addendum: zero modes on the string (C15), tensor heat kernel in the d=6 FRG (C16), audit D64
+
+Two further construction chunks and their audit were completed after the
+integration above was first pushed; this addendum records them with the
+audit's qualifications, which are part of the claims.
+
+**Zero modes (C15, audit D64).** Under the standard assignment, the
+$\Phi$ string carries no $L^2$ fermion zero modes: every fermion has odd
+$X$ charge, so the transverse flux is fractional, $\alpha=q/4$ with
+$\alpha\bmod 1\in\{1/4,3/4\}$, and regularity at the origin is
+incompatible with the $L^2$ condition at infinity in every angular
+channel. The conclusion is independent of the core profile, $v_\Phi$ and
+$g_X$, and of the self-adjoint extension at the core. Winding mass terms
+are absent to all orders in perturbation theory, because gauge-singlet
+bilinears carry charges $0,\pm6$ only, never a nonzero multiple of 4;
+there is no superconductivity. Hence no defect counterterm is needed as
+a new input and the accounting price is zero, closing the residual
+premise of §14.2. Two qualifications from the audit bound this claim:
+it is proved for the unit-winding string only (a double-winding string
+does carry zero modes, e.g. the $q=3$ species at $\alpha=3/2$), and
+"price zero" holds within the standard assignment; under the alternative
+fixed-point-localised matter assignment the zero-mode price is
+undetermined. The only remaining B2 debt is the localisation of the
+$U(1)_Y$/$U(1)_X$ Wess–Zumino terms.
+
+**Tensor heat kernel (C16, audit D64).** The normalisation-invariant
+ratio $\Theta_i:=a_i/b_i^2$ (kinetic coefficient over GS coefficient
+squared) was defined and connected across C2/C10/C12/C13; in particular
+the dimensionless $\Delta_i$ of the C11 ansatz scales as $\xi_i^2$ and
+must not be identified with the mass-dimension $\Delta_i$ of C10, which
+removes the double-counting risk flagged in D62. Only the proportionality
+relations are quoted here: the audit found a factor-of-two inconsistency
+in the constants of the correspondence table ($\Theta_i=1/\Delta_{\mathrm{C11}}^2$,
+with $c$ and $1/c$ mixed), which must be resolved before the convention
+constant $c$ is fixed. The two-form heat-kernel coefficient, ghost tower
+included, is $B_{\mathrm m}=+72$ for a non-chiral two-form — opposite in
+sign to the scalar-equivalent estimate $-72$ — so tensors help the fixed
+point (the formal fixed point moves from $(111,-14.7)$ to $(65,-7.8)$
+with two non-chiral tensors) but do not create one: at $\eta=0$ there is
+still no fixed point with $\tilde G>0$, now over the enlarged scan range
+$\tilde\Lambda\in[-100,100]$. The eliminated class is therefore
+"Einstein–Hilbert plus minimal matter plus tensor heat kernel
+($\eta=0$, DEP truncation)", quoted with that qualification. The
+self-dual coefficient $+36$ is an assumption, not a derivation, and the
+quantitative statements above are the non-chiral numbers. Remaining
+debt: the $\eta$-inclusive dynamical truncation (including
+$\eta_{B_i}$, definable only on the non-chiral side), fixing $c$ after
+resolving the table constants, and determining from the model side
+whether $B^{L,c}$ are self-dual or non-chiral; the no-fixed-point
+conclusion is unchanged either way.
+
+Neither chunk changes the accounting of §14.1 or the distance assessment
+of §14.4: condition 4 advances slightly, conditions 1–3 are unchanged,
+and there is still no completed construction of any core debt.
+
 ## References
 
 Premises cited above; the computations, enumerations, formalization, and model
