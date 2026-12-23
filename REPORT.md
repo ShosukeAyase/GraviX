@@ -40,7 +40,11 @@ inputs. The three routes are then connected, and the connection is found to cont
 genuine premise conflict in the neutrino sector (Majorana seesaw with top-like
 $y_\nu \sim O(1)$ in route A versus Dirac neutrinos with dynamically suppressed
 $y_\nu$ and no neutrinoless double beta decay, $0\nu\beta\beta$, in route C). Three
-resolutions of that conflict are formulated and costed. None of the three routes, and no
+resolutions of that conflict are formulated and costed. As of 2026-12-24,
+form 2 (C priority, Dirac neutrinos) is adopted as the main form of the
+joined model, under decision authority delegated by the project owner and
+reversible by them (§12.5); forms 1 and 3 remain costed alternatives.
+None of the three routes, and no
 combination of them, is a theory of everything; each carries named debts (§13.3), and the
 accounting in Part II is designed so that a reader can see exactly which quantities are
 inputs, which are outputs, and which are merely assumed.
@@ -2500,8 +2504,11 @@ and counts $+1$ if independent. $\Phi$ dynamics (potential, origin of the
 vev, interference with radius stabilization) is unconstructed. The check
 is at anomaly-polynomial (local) level; the Dai–Freed global anomaly is
 treated component by component below (§12.3, global-anomaly status):
-every decidable component passes, and the undecided remainder is
-inherited from route A itself rather than added by form 2. The $\mathbb{Z}_4$ choice remains reverse-engineered from wanting
+every decidable component passes (including the D15–D18 evaluations of
+components (8), (10), (11)), and the undecided remainder — phase-level
+local cancellation depending on the unformulated B2 definition, and
+$\Phi$ dynamics — is inherited from route A itself rather than added by
+form 2. The $\mathbb{Z}_4$ choice remains reverse-engineered from wanting
 Dirac neutrinos.
 
 With the seesaw gone, the $M_f$ window loses its upper edge:
@@ -2564,16 +2571,17 @@ Predictions: $0\nu\beta\beta$ not observed (discovery kills form 2); meV
 axion plus massless ALP conditional on $M_f$ near its lower edge,
 $g_{a\gamma},g_{a'\gamma}\sim10^{-12}$–$10^{-11}$ GeV$^{-1}$;
 $\sum m_\nu\lesssim O(1)$ eV; C's package with the desert weakened as above.
-Falsification also by a Dai–Freed global-anomaly obstruction, or by extra
+Falsification also by a Dai–Freed global-anomaly obstruction in the
+remaining B2-dependent local phase cancellation, or by extra
 dimensions found below the $M_f$ bound. Form 2 is the most falsifiable of
 the three and preserves C's value maximally. Its local-anomaly existence
 condition is now satisfied and an origin candidate exists (bulk
 $U(1)_{3(B-L)}$ Higgsed to $\mathbb{Z}_4$).
 
-**Global anomaly: what is decided and what is not (D7, D10, D12).** The
-Dai–Freed anomaly decomposes into eleven components; those decidable by
-substitution into existing classifications were executed. Passing:
-(1) local factorization $I_8=X_4\wedge Y_4$ exactly, with
+**Global anomaly: what is decided and what is not (D7, D10, D12, D15–D18).**
+The Dai–Freed anomaly decomposes into eleven components; those decidable by
+substitution into existing classifications and formulas were executed.
+Passing: (1) local factorization $I_8=X_4\wedge Y_4$ exactly, with
 $X$-dependent part $N_{\rm gen}f_X(f_Y+3f_X)X_4$; (2) pure-gravity
 torsion, absent since $\Omega_7^{\rm Spin}({\rm pt})=0$; (3) pure
 $SU(2)$/$SU(3)$ global gauge anomalies, absent since
@@ -2591,20 +2599,67 @@ anomaly-free $U(1)$" needs the global form fixed, §8.5);
 $N_{\rm gen}=3,6$. Component (7), GS coefficient denominators, is
 resolved at period level in §8.5: admissible
 $(\Gamma_n,\Lambda^{(m)})$ pairs exist, at the price of one discrete
-structural input and no unit-charge strings. Undecided, for missing
-model inputs rather than missing computation: (8) mixed torsion in
-$\Omega_7^{\rm Spin}(BG)$ for the full gauge group including its
-quotient structure (no existing table covers this $G$); (10) orbifold
-fixed-point inflow, which bulk cancellation does not imply;
-(11) anomaly consistency on $\Phi$-breaking defects, pending $\Phi$
-localization and potential. Form 2's status is therefore: local anomaly
-passed, every decidable global component passed, complete Dai–Freed
-verdict pending on (8), (10), (11) — not counted as a pass. The next
-step is not a new anomaly computation but fixing the remaining inputs
-(global form and lattice pair, §8.5), after which (8) becomes an
-executable bordism/eta-invariant calculation. The remaining
-unconstructed pieces are $\Phi$ dynamics, components (8)/(10)/(11), and
-the quantified suppression deficit.
+structural input and no unit-charge strings. The three components left
+undecided at that stage have since been decomposed and evaluated in every
+part decidable by substitution (2026-12-24). (8) Mixed torsion: for
+$\Gamma_1,\Gamma_2$, $\Omega_7^{\rm Spin}(BG)=0$ and the component
+passes outright. For $\Gamma_3,\Gamma_6$, the 3-primary part was
+evaluated explicitly: $\int_W I_8$ has vanishing fractional part by index
+integrality, so no mismatch with GS quantization units exists, and on
+representatives of both AHSS types ($L^3(3;w)\times K3$ and
+$L^7(3;w)$, all weights and $U(1)_X$ holonomies, exact rational
+arithmetic) the fermion $\eta$ invariant is integral, so the Dai–Freed
+phase is trivial and there is nothing for GS inflow to cancel. Notably
+the $L^7$ representatives carry $\eta=\pm2/3$ per generation, integralized
+exactly by $3\mid N_{\rm gen}$: the divisibility condition does work for
+the global phase as well as for the local anomaly and GS integrality.
+The grading is conditional pass, the condition being that the
+representatives generate the 3-primary part of
+$\Omega_7^{\rm Spin}(BG)$ (AHSS $d_5$ differentials and the 3-torsion
+rank of $H_7(BG)$ not computed; that is mathematical completeness, not a
+model input, and no phase excluding $\Gamma_3,\Gamma_6$ exists at
+present). (10) Orbifold fixed-point inflow: under the standard parity
+assignment (fixed essentially uniquely by form-2 requirements), the local
+anomaly at each of the four $T^2/\mathbb{Z}_2$ fixed points is
+$\kappa I_6^{\rm zero}$ with $I_6^{\rm zero}=0$ monomial by monomial,
+including all $X$-dependent terms, so perturbative local anomalies
+vanish at every fixed point with no localized matter and no discrete GS
+counterterms; the minimal branch survives. The equivariant $\eta$
+evaluation gives a fractional phase $-1$ per fixed point in the $SU(2)$
+mod-2 sector ($\eta^{\rm fp}\equiv1/2\bmod1$ at $N_{\rm gen}=3$), whose
+product over the four fixed points is $+1$: the global phase on the
+closed orbifold background is trivial, and the per-fixed-point $-1$ is a
+local quantity whose cancellation depends on the phase-level distribution
+of the GS term, i.e. on the differential-cohomology definition of the
+non-chiral 2-form (B2), which is unformulated in the existing literature
+and is recorded as a debt not closable within this project alone.
+(11) $\Phi$-breaking defects: the vacuum manifold is $S^1$ with
+$\pi_1=\mathbb{Z}$, so cosmic strings exist and domain walls do not (the
+four phases are gauge-equivalent; the residual $\mathbb{Z}_4$ is a
+discrete gauge symmetry, not a broken global one). Aharonov–Bohm phases
+around a unit string are $e^{2\pi i q/4}$ ($+i$ for $Q,L$; $-i$ for
+$U,D,E,N$; $1$ for Higgs and $\Phi$). The $\mathbb{Z}_4$ forbiddance is
+not broken through defects: $NN$ and the Weinberg operator (charge
+$\equiv2$) remain forbidden including $\Phi$ insertions, and symmetry
+restoration in the string core only strengthens the forbiddance, so the
+$0\nu\beta\beta$ absence prediction survives the defect sector.
+Renormalizable $\Phi$–fermion Yukawa couplings are absent by charge
+counting (no bilinear carries charge $\mp4$), so no Jackiw–Rossi zero
+modes arise. The bulk GS inflow coefficient onto the string worldvolume
+is $N_{\rm gen}/4=3/4$, fractional consistently with the AB phases; its
+cancellation requires string-localized degrees of freedom or a coupling
+of the GS tensors to the string, which belongs to the same unformulated
+B2 quantization. String tension at $v_\Phi\sim M_f$ gives
+$G\mu\sim2\times10^{-10}$–$8\times10^{-9}$, within CMB bounds at order
+of magnitude; precise cosmological verdicts need $v_\Phi$, $g_X$, the
+$\Phi$ potential, and the cosmological history, none specified.
+Form 2's status is therefore: local anomaly passed; every decidable
+global component passed, with (8) conditional on representative
+generation; the undecided remainder is the phase-level local cancellation
+at fixed points and on strings, both depending on the B2 formulation,
+plus $\Phi$ dynamics — no new debt specific to form 2 was found, and the
+falsification condition by global anomaly has not fired. Undecided is
+not counted as a pass.
 
 ### 12.4 Form 3 ($M_N$ as input): honest accounting of the same physics as form 1
 
@@ -2724,13 +2779,28 @@ over the finite interval: weak enough that form 1 is numerically
 comfortable, far too weak for form 2's generation claim at benchmark
 parameters. Forms 1 and 3 converge to the same accounting once form 1's
 boundary value and $M_N$ scale are counted honestly; form 1's compatibility
-is the numerical underpinning of form 3's input-counting. Recommendation:
-if the join is pursued, adopt form 3's accounting and do not count form 1's
-naturalness as prediction; if predictive sharpness is the priority, adopt
-form 2 — its anomaly existence condition is now met at polynomial level,
-and the next construction tasks are $\Phi$ dynamics and the remaining
-Dai–Freed components (8), (10), (11) of §12.3, every decidable
-component having passed. The three calculations previously listed as decisive and
+is the numerical underpinning of form 3's input-counting. Decision (2026-12-24, under
+decision authority delegated by the project owner, reversible by them, to
+be revisited if premises collapse): **form 2 is adopted as the main form**
+of the joined model. Grounds: its $\mathbb{Z}_4$ existence condition is
+met at anomaly-polynomial level and every decidable Dai–Freed component
+has passed, including components (8), (10), (11) as evaluated in
+§12.3 (D15–D18); it carries the falsifiable all-orders prediction of
+$0\nu\beta\beta$ absence, which survives the defect sector; and the
+alternative's advantage narrowed when the $m_H$ threshold estimate
+downgraded $m_H$ to conditional in forms 1 and 3, leaving their nine
+predictions effectively eight plus one conditional. Form 2's weakness is
+unchanged and quantified: the $y_\nu$ suppression falls short by a factor
+$3178$ in the logarithm over the finite interval, so the three neutrino
+masses remain conditional predictions whose condition is a
+$\sim10^5$ e-fold scaling regime. The rejected alternative was form 3's
+accounting for the join — honest, but weaker in predictive content.
+Forms 1 and 3 remain in this report as costed alternatives; adopting
+form 2 does not change any accounting total above. The next construction
+tasks under the main form are $\Phi$ dynamics (origin of $v_\Phi$, the
+potential) and the B2-dependent local phase cancellation at fixed points
+and on strings, the latter recorded as depending on external mathematical
+formulation. The three calculations previously listed as decisive and
 common have been carried out (2026-12-24): the critical-surface trajectory
 gives $y_\nu\equiv0$ exactly and a deviation decay of $0.997$ to $M_f$
 ($\ln$ suppression $0.0091$ to the electroweak scale against $28.9$
@@ -2940,9 +3010,18 @@ retained) has the highest falsifiability ($0\nu\beta\beta$ absent to all
 orders, via an exact discrete gauge symmetry $\mathbb{Z}_4^{3(B-L)}$); its
 6D anomaly polynomial factorizes exactly with the existing two tensors and
 an origin candidate exists (bulk $U(1)_{3(B-L)}$ Higgsed by a charge-4
-singlet), leaving $\Phi$ dynamics and Dai–Freed components (8) mixed torsion,
-(10) fixed-point inflow, (11) defect consistency undecided, every
-decidable global component having passed (§12.3), the $y_\nu$ suppression quantitatively insufficient
+singlet); Dai–Freed components (8) mixed torsion, (10) fixed-point
+inflow, and (11) defect consistency were decomposed and evaluated in
+every decidable part (D15–D18, §12.3): $\Gamma_1,\Gamma_2$ pass
+outright, $\Gamma_3,\Gamma_6$ are conditional passes with
+$3\mid N_{\rm gen}$ integralizing the $L^7$ $\eta=\pm2/3$ per
+generation, fixed-point perturbative inflow vanishes at all four fixed
+points with global phase trivial (per-fixed-point $-1$ in the $SU(2)$
+mod-2 sector, product $+1$), and the defect sector passes in every
+decidable part (no domain walls, $\mathbb{Z}_4$ forbiddance unbroken
+through strings, no $\Phi$ Yukawa, inflow coefficient $3/4$), leaving
+$\Phi$ dynamics and the B2-formulation-dependent local phase
+cancellation undecided, the $y_\nu$ suppression quantitatively insufficient
 ($\ln$ suppression $0.0091$ against $28.9$), and the compactification scale
 tensioning the desert prediction; accounting 12/11/4 plus the (global form, $B$-lattice) structural
 input, with the three neutrino masses conditional on a $\sim10^5$ e-fold scaling regime. A's
@@ -2958,8 +3037,11 @@ $3\times3$ symmetric matrix), and it is the weakest of the three as a prediction
 because non-observation of $0\nu\beta\beta$ does not kill it. Forms 1 and 3 converge
 to the same accounting; form 1's numerical compatibility is the quantitative backing
 for form 3's bookkeeping. The decision between honest accounting (form 3) and maximal
-falsifiability (form 2) is left open in this report, deliberately: it is a
-choice about what the combined model is for, not a computation. The
+falsifiability (form 2) was taken on 2026-12-24 under delegated authority:
+form 2 is the main form (§12.5), reversible by the project owner and to be
+revisited if premises collapse. It remains a choice about what the
+combined model is for, not a computation, and the accounting of all three
+forms above is unchanged by it. The
 decisive computations that did not depend on that choice — critical-surface
 trajectory, matter-content bounds, $m_H$ threshold estimate,
 $\mathbb{Z}_4$ anomaly factorization, ultraviolet-completion matching —
@@ -2976,8 +3058,8 @@ count far below observable count, (3) experimental confirmation of a new predict
 has a candidate in route C, unproven; condition (2) is partial (9 predictions, 10
 inputs, gauge group and generation number not derived); condition (3) has predictions
 stated and one retained prediction matched ($m_H$), with the discriminating tests all in the future and premise-dependent:
-$0\nu\beta\beta$ absence is a prediction of form 2 only (forms 1 and 3 allow
-observation), the desert prediction of route C alone is abandoned in the A×C
+$0\nu\beta\beta$ absence is a prediction of the adopted main form 2 only
+(forms 1 and 3, retained as alternatives, allow observation), the desert prediction of route C alone is abandoned in the A×C
 join, and the meV axion plus massless ALP and short-distance gravity at
 $\lambda = R$ are common to the joined model; condition (4) is unresolved, with vacuum
 selection and measure open and ED-03 confirmed as a debt. The distance to completion
