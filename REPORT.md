@@ -44,6 +44,10 @@ resolutions of that conflict are formulated and costed. As of 2026-12-24,
 form 2 (C priority, Dirac neutrinos) is adopted as the main form of the
 joined model, under decision authority delegated by the project owner and
 reversible by them (§12.5); forms 1 and 3 remain costed alternatives.
+On top of the main accounting, $\mu$–$\tau$ reflection symmetry is adopted
+as a conditional layer (one discrete structural input buying the
+conditional predictions $\theta_{23}=45^\circ$, $\delta=\pm90^\circ$;
+§12.3), likewise reversible; the main totals are unchanged by it.
 None of the three routes, and no
 combination of them, is a theory of everything; each carries named debts (§13.3), and the
 accounting in Part II is designed so that a reader can see exactly which quantities are
@@ -118,6 +122,19 @@ the A$\times$C neutrino conflict, including the finite-interval trajectory integ
 showing that the fixed-point suppression of $y_\nu$ between the Planck scale and
 $M_f$ is a factor $0.997$ — too weak either to forbid a top-like boundary value
 (form 1) or to generate the observed smallness from nothing (form 2).
+Subsequent preregistered tests (2026-12-24, D21–D26) close the obvious
+escape routes: ten rescue mechanisms for the $y_\nu$ suppression shortfall
+all fail (§12.3); twelve existing candidates for fixing the four PMNS
+parameters leave the accounting unchanged, with $\mu$–$\tau$ reflection
+shown not to follow from route A's geometry and priced at one discrete
+structural input (§12.3); no coupling-suppression or screening mechanism
+meets the radion criterion C2(b) within route B as formulated (§9.3); and
+form 2's axion + ALP + cosmic-string package passes existing cosmological
+bounds simultaneously only with a condition on the string sector (§12.3).
+These six results were independently verified (script re-execution and
+hand recomputation, zero numerical discrepancies; adversarial review found
+no overturning counterargument, only the four scope caveats recorded where
+they apply).
 
 ### 0.2 Corrections and self-reported errors
 
@@ -2091,9 +2108,35 @@ and fail as stated. Within the three-term model C1 and C2(a) are
 provably incompatible: C1 requires $t\le200$, hence
 $m_\phi\lesssim45H_0\sim7\times10^{-32}$ eV, about 61 orders below
 C2(a), which conversely requires $t\ge1.3\times10^{60}$ and $D\gtrsim60$.
-The heavy-radion escape is therefore closed within this potential; only
-C2(b), quantified coupling suppression/screening, or structure beyond
-the three-term model remains. Verdict: the potential's shape is
+The heavy-radion escape is therefore closed within this potential. The
+remaining C2(b) route was then tested directly (D25): the radion coupling
+is geometrically fixed, $A(x)=x^{-1/2}$,
+$\alpha=d\ln A/d(\phi/M_{\rm Pl})=-1/(2\sqrt6)\simeq-0.20$, so C2(b)
+needs a suppression factor $\simeq2\times10^4$ in amplitude. Every known
+mechanism fails within the model as formulated, for structural reasons:
+chameleon screening has no equilibrium point in matter density, because
+matter drives decompactification ($A$ decreases with $R$) and the
+three-term potential has no wall at large $x$ — adding one sharp enough
+for thin-shell suppression requires a feature width
+$\Delta\ln R\lesssim10^{-27}$ under C1; symmetron and minimum-coupling
+(Damour–Polyakov) mechanisms presuppose a point with $\alpha=0$, which the
+monotone $A(x)$ does not have (symmetron parameters can be fitted only by
+replacing the coupling function and potential, at three inputs including
+$\lambda\sim10^{-122}$; a minimum-coupling attractor needs its extremum
+to coincide with the potential minimum to $10^{-5}M_{\rm Pl}$, against
+C3); Vainshtein/K-mouflage screening needs a strong-coupling scale
+$\Lambda\lesssim10^{-5}$ eV, below $1/R\simeq40$ meV, i.e. breakdown of
+the dimensional-reduction EFT (operator enhancement $\sim10^{68}$);
+brane-localized kinetic terms with $Z\gtrsim4\times10^8$ would dilute
+the correlated KK Yukawa prediction $\alpha_{\rm KK}\simeq2$ to
+$\sim10^{-8}$, deleting the model's testable core; warped geometry is a
+model replacement requiring C3 to be rebuilt. Reading
+$\alpha_\phi\lesssim10^{-5}$ as a force ratio (suppression $\sim90$)
+does not change any verdict. C2(b) is therefore closed within the
+present model, not merely unquantified; reopening requires a potential
+with a density equilibrium point that does not break the monotonicity of
+$A(x)$, or a structure producing $Z$ while preserving
+$\alpha_{\rm KK}$, stated quantitatively. Verdict: the potential's shape is
 constructed and the Casimir–$\rho_\Lambda$ proximity is a genuine
 positive element, but no existing mechanism passes C1–C3, and the
 remaining debts are precisely (i) a mechanism cancelling tension and
@@ -2551,7 +2594,34 @@ prediction column as conditional predictions, with the condition now
 quantified as (a). The weak suppression that makes form 1 compatible is
 exactly what makes form 2's generation insufficient, and this is no longer
 a matter of undetermined gravitational parameters within the truncation's
-validity. A second tension is scale structure: C's desert versus A's KK
+validity. Rescue mechanisms for the shortfall were tested against criteria fixed
+beforehand (finite-interval $\ln$ suppression $\ge28.9$, i.e. mean rate
+$\ge0.752$/e-fold; perturbativity retained; no new continuous input;
+suppression rate derived quantitatively from existing parameters), and
+all ten fail (D21): large $f_g$ ($f_g\simeq30.8$, $G\simeq712$,
+non-perturbative); branch/$r$/decoupling variants ($\ln$ suppression
+$0.007$–$0.029$); extra Yukawa trace terms, which would need coefficient
+sum $S\gtrsim119$, i.e. tens to a hundred $O(1)$-Yukawa species,
+destroying the matter bounds and accounting (the top trace alone gives
+$\ln$ suppression $\approx0.12$); nonlinear focusing, which saturates at
+$y_{\rm IR}\lesssim1.2$ regardless of initial value; gauge enhancement,
+which has the wrong sign in the IR; threshold/wave-function jumps,
+needing a $Z$ product $\sim10^{25}$ (a sustained anomalous dimension
+$\gamma\sim0.75$ returns to the same wall; a six-dimensional KK-tower
+threshold computation is unconstructed and is a reopening condition, not
+a mechanism); non-perturbative fixed points, which abandon the framework
+whose predictions are being rescued; trans-Planckian scaling, which is
+condition (a) itself, not a rescue; localization/clockwork/FN overlap
+suppression and small boundary values or seesaw admixture, which move
+the neutrino masses from prediction to input. The scope of "no rescue"
+must be stated exactly: it is *no rescue without adding inputs*. As an
+accounting trade, one added input (e.g. a localization separation) that
+made three conditional predictions unconditional could still be a net
+reduction; that trade belongs to form-3-style accounting and is not
+counted here. Within form 2's accounting, generation of $y_\nu$
+smallness over the finite interval is closed, with reopening only on a
+constructed 6D threshold calculation or non-perturbative fixed point.
+A second tension is scale structure: C's desert versus A's KK
 tower. We provisionally read C's fixed-point analysis as a property of the
 effective theory below $1/R$; the matter-content check of §12.1 shows A's
 4D content does not by itself destroy the fixed point, but the KK tower
@@ -2661,6 +2731,110 @@ plus $\Phi$ dynamics — no new debt specific to form 2 was found, and the
 falsification condition by global anomaly has not fired. Undecided is
 not counted as a pass.
 
+**PMNS: the unresolved four, and a conditional layer (D22–D24).** The
+four PMNS parameters are unresolved for a structural reason, not for lack
+of candidates: $Y_\nu$ is entirely irrelevant (fixed-point value 0, so
+$U_\nu$ is undefined there) and $Y_e$ entirely relevant, so neither
+factor of $U_{\rm PMNS}=U_e^\dagger U_\nu$ is fixed at the fixed point;
+the cited literature result [EGH25] is a permissive condition (large
+mixing allowed, tied to $\sum m_\nu\lesssim O(1)$ eV), not values, and
+A's discrete structure is flavour-blind. Twelve existing candidates were
+priced under the rule that accounting changes only on a net reduction
+after subtracting added inputs, typicality not counting as prediction:
+the fixed point itself and anarchy leave the count unchanged; discrete
+flavour symmetries with breaking corrections (exact TBM already excluded
+by $\theta_{13}$), FN charges (already tested), quark–lepton
+complementarity (a relation to the input Cabibbo angle), charged-lepton
+corrections (rearrangement of the relevant sector), and texture zeros
+are transfers; stochastic hierarchy is rejected by our Monte Carlo and
+RG enhancement presupposes quasi-degenerate masses with MSSM running,
+incompatible with this non-supersymmetric model. Two candidates could
+reduce the count conditionally: constrained sequential dominance
+CSD($n$) (one continuous input plus one discrete choice correlating all
+four parameters, but Majorana-only, hence forms 1/3) and $\mu$–$\tau$
+reflection symmetry (generalized CP), one discrete selection giving
+$\theta_{23}=45^\circ$ and $\delta=\pm90^\circ$ with
+$\theta_{12},\theta_{13}$ free [Zhou14], applicable to all forms.
+Whether the reflection follows from route A was checked by symmetry-group
+matching (D23): every piece of A's defining data — gauge charges,
+$\mathbb{Z}_4$ phases, orbifold parities, GS coefficients and
+quantization conditions, $T^2/\mathbb{Z}_2$ isometries — acts on
+generation space as a scalar times the identity, so no element exchanges
+generations 2 and 3 with an antilinear part; explicitly, generic $Y_\nu$
+satisfies every defining condition while violating the reflection
+(violation norm $6.71$ in the accompanying check), since the conditions
+are invariant under generation rotations $U(3)$ whose generic element
+breaks it. Loopholes close: assigning generations to fixed points
+abandons the minimal branch and the $3\mid N_{\rm gen}$ premise and
+yields exchange, not reflection; modular residual symmetries need
+weight/representation assignments that are added structure; antiholomorphic
+involutions act identically on all generations; GS quantization is a
+scalar condition. The reflection is therefore priced, not derived: one
+discrete structural input (including alignment of its basis with the
+$Y_e$-diagonal basis), in exchange for two conditional predictions and
+unresolved $4\to2$ in the conditional layer. Decision (2026-12-24,
+delegated authority, reversible): the reflection is **adopted as a
+conditional layer** on form 2, on price–performance grounds — one
+discrete input for two falsifiable predictions is the best trade in the
+present accounting — while the main totals (12 predictions, 11 inputs,
+4 unresolved) are unchanged and the layer is reported separately. One
+caveat strengthens rather than weakens this: in non-supersymmetric Dirac
+form 2, SM radiative corrections to the reflection are
+$\sim y_\tau^2/(16\pi^2)\times\ln$, small, so unlike the MSSM setting
+of [Zhou14] there is essentially no deviation escape hatch — the
+prediction is $45^\circ$ itself, and a significant measured deviation
+would force a correction input and erode the net reduction. Modular
+flavour symmetry, the one candidate with a possible internal connection
+(the $T^2$ modulus $\tau$), does not connect at present (D24): the
+model's equal radii are an uncounted silent choice $\tau=i$; shape-
+potential extrema sit at $\tau=i$ and $\tau=e^{2\pi i/3}$ by symmetry,
+but volume stabilization and localized terms are unspecified, and
+decisively, generations are identical bulk copies with uniform zero-mode
+overlaps, so Yukawas carry no $\tau$ dependence and fixing $\tau$ would
+fix no mixing angle; without supersymmetry there is no holomorphy to
+identify Yukawas with modular forms. Accounting would change only under
+four simultaneous conditions (input-free moduli stabilization,
+geometry-derived representations/weights, derived non-supersymmetric
+$\tau$ dependence with net coefficient reduction, preservation of the
+minimal branch's other consequences), of which none is currently met and
+two require redefining the model. The uncounted $\tau=i$ choice is
+recorded here because it may not be the only silent geometric choice
+outside the accounting; an inventory of structural inputs is owed
+(§13.3).
+
+**Cosmology and astrophysics, simultaneously (D26).** Form 2's signature
+package — meV axion, massless ALP, and the $\Phi$-breaking cosmic
+strings of component (11) — was substituted into existing bounds
+simultaneously, not one at a time. Axion + ALP pass together: for
+$M_f\in[2,3]\times10^{14}$ GeV, $\xi=\Delta R\in[3,10]$,
+$f_a\simeq0.83$–$2.8\times10^9$ GeV, $m_a\simeq2$–$7$ meV, the
+quadrature-summed photon coupling satisfies stellar-cooling and CAST
+bounds at one-third of the limit or below, the SN1987A guideline
+$f_a\gtrsim10^9$ GeV (nucleon coupling uncomputed in this model, so the
+lower edge moves with that guideline's accuracy) is met, misalignment
+abundance is $10^{-3}$ of dark matter at most (no overclosure; the axion
+is not the dark matter and form 2 does not claim it), thermal production
+gives $\Delta N_{\rm eff}\approx0.027$, and isocurvature is suppressed
+by the small dark-matter fraction. The tension visible only in the
+simultaneous substitution is the string sector: the same $M_f$ range,
+under $v_\Phi\sim M_f$, gives $G\mu\simeq8\times10^{-10}$–$2\times10^{-9}$,
+within CMB bounds but $8$–$19$ times the pulsar-timing-array bound
+$G\mu\lesssim10^{-10}$ under Nambu–Goto loop modelling [KH24]; that bound
+relaxes to CMB level if the long-lived loop fraction is small, so this
+is not an unconditional exclusion. (The coefficient in
+$\mu\sim\pi v_\Phi^2$ carries $O(1)$ uncertainty from the scalar/gauge
+coupling ratio, moving the exceedance factor by a few but not removing
+it under $v_\Phi\sim M_f$.) Resolution requires one of: (i)
+$U(1)_X$ breaking before inflation, diluting the network (a
+cosmological-history choice, no new continuous input); (ii)
+$v_\Phi\lesssim7\times10^{13}$ GeV decoupled from $M_f$, which counts
+$v_\Phi$ as an independent input and takes form 2 to 12 inputs; or
+(iii) a loop distribution with small long-lived fraction, which is a
+property of field-theory simulations, not a model choice. Under (i) or
+(iii) the accounting is unchanged, and the prediction package acquires
+an explicit branch: either the strings are diluted, or form 2 predicts a
+$G\mu\sim10^{-9}$-class signal in PTA reach.
+
 ### 12.4 Form 3 ($M_N$ as input): honest accounting of the same physics as form 1
 
 Count the Majorana mass itself as a relevant direction, i.e. as an input.
@@ -2756,7 +2930,12 @@ mechanism reducing the $\Delta$ input exists (§8.4); the (global form,
 $B$-lattice) pair is one discrete structural input common to route A in
 all forms (§8.5) and is not in the counts above; the structural inputs (common chirality, minimal field content,
 geometry) are common to all three forms and are not in the counts above;
-route B's accounting is not included in any form. Whether A's and B's meV
+route B's accounting is not included in any form; the $\mu$–$\tau$
+reflection conditional layer (§12.3) sits on top of form 2's totals —
+one discrete structural input, $\theta_{23}$ and $\delta$ conditional
+predictions, unresolved $4\to2$ within the layer — and is not folded
+into the table; and form 2's 11 inputs absorb $v_\Phi\sim M_f$, becoming
+12 if the cosmic-string tension forces $v_\Phi$ to decouple (§12.3). Whether A's and B's meV
 axions are the same field has been checked at coupling level: at equal
 $f_a$, A's mixing contribution alone is $\sim1.9$ times B's
 ($|C_{a\gamma}|\sim1$) photon coupling, with direct terms of either sign,
@@ -2915,7 +3094,11 @@ reconfirmation of known results and explains the contrast at the 0.05% level, i.
 at all. Without the seesaw, FN-type and stochastic hierarchy pass, but the smallness of
 the absolute mass scale then returns as an unexplained input. No tested mechanism
 reproduces the mixing contrast and the mild hierarchy simultaneously, and MH-4/MH-5
-remain open. The local F-theory mixing-ratio no-go (§7) constrains one model class
+remain open; pricing twelve existing PMNS-fixing candidates against the
+joined model leaves the unresolved four unchanged in the main accounting,
+with $\mu$–$\tau$ reflection adopted only as a priced conditional layer
+and modular flavour symmetry shown not to connect through the $T^2$
+modulus in the present model (§12.3). The local F-theory mixing-ratio no-go (§7) constrains one model class
 from the other side: Gaussian or rotationally symmetric profiles cap
 $V_{us}/V_{cb}$ at $\sqrt{2}$ or $2$ respectively, against $\approx 5.5$ observed, so
 that class needs additional structure regardless of the mechanism comparison.
@@ -2945,7 +3128,10 @@ quantization, so $\Delta\sim1/R$ is a confirmed mandatory input (§8.4),
 and the (global form, $B$-lattice) pair is one further discrete
 structural input, the unit lattice being excluded (§8.5); the $\Delta_{L,c} \sim M_f$ branch is dead (CAST bound exceeded by 6–8
 orders of magnitude). Fourth: compactification geometry $T^2/\mathbb{Z}_2$ and radius
-stabilization are unspecified; the Higgs hierarchy problem against
+stabilization are unspecified — including that equal radii silently fix
+the complex-structure modulus $\tau=i$, an uncounted discrete choice
+whose stabilization would justify rather than reduce the accounting, and
+which flags an owed inventory of silent geometric choices (§12.3); the Higgs hierarchy problem against
 $M_f \sim 10^{14}$ GeV needs fine-tuning with no protection mechanism; gauge coupling
 values and unification are not predicted ($g_6$ ratios are free inputs); bulk Yukawas
 produce no hierarchy, so MH-1 to MH-7 are untouched, and fixed-point-localized terms
@@ -2966,8 +3152,12 @@ cancellation if the brane tension and bulk cosmological constant take natural
 ultraviolet values; the often-quoted 2–3 orders holds only under the assumption that
 a mechanism already suppresses them to the Casimir scale. Against the preregistered criteria C1–C3 of §9.3 no existing mechanism
 passes; the remaining debts are (i) cancellation to $D\le3$, (ii)
-quantified radion coupling suppression/screening — a heavy radion is
-incompatible with C1 within the three-term model by $\sim$61 orders —
+radion coupling suppression/screening — a heavy radion is
+incompatible with C1 within the three-term model by $\sim$61 orders, and
+every known screening mechanism is now shown to fail C2(b) within the
+model as formulated, for structural reasons (monotone coupling function,
+no density equilibrium point, EFT-breaking strong-coupling scale, or
+dilution of the KK prediction; §9.3) —
 and (iii) positive Casimir sign without added input. Route B does not touch ED-03, MH-1 to MH-3, MH-6,
 MH-7, the gauge group, coupling values, baryogenesis, or inflation; it is an
 orthogonal cosmology/dark-matter module, and its value is the correlated prediction
@@ -3022,7 +3212,12 @@ decidable part (no domain walls, $\mathbb{Z}_4$ forbiddance unbroken
 through strings, no $\Phi$ Yukawa, inflow coefficient $3/4$), leaving
 $\Phi$ dynamics and the B2-formulation-dependent local phase
 cancellation undecided, the $y_\nu$ suppression quantitatively insufficient
-($\ln$ suppression $0.0091$ against $28.9$), and the compactification scale
+($\ln$ suppression $0.0091$ against $28.9$, with all ten input-free
+rescue mechanisms failing preregistered criteria, §12.3), the PMNS four
+unresolved in the main accounting ($\mu$–$\tau$ reflection adopted as a
+priced conditional layer only), a cosmic-string/PTA condition requiring
+pre-inflationary breaking, a decoupled $v_\Phi$ (inputs $11\to12$), or a
+small long-lived loop fraction, and the compactification scale
 tensioning the desert prediction; accounting 12/11/4 plus the (global form, $B$-lattice) structural
 input, with the three neutrino masses conditional on a $\sim10^5$ e-fold scaling regime. A's
 matter content $(8,24,12)$ passes existing fixed-point matter bounds in the
@@ -3353,5 +3548,8 @@ Groot Nibbelink, arXiv:1502.03604. Source reports and scripts:
 - [EH18] Eichhorn–Held, arXiv:1803.04027.
 - [EH22] Eichhorn–Held, arXiv:2204.09008.
 - [EGH25] Eichhorn–Gyftopoulos–Held, arXiv:2507.18304.
+- [Zhou14] Zhou, arXiv:1409.8600 ($\mu$–$\tau$ reflection).
+- [KH24] Kume–Hindmarsh, arXiv:2404.02705 (cosmic-string PTA bound and loop-model dependence).
+- Further arXiv identifiers cited in §§9.3 and 12.3 (screening mechanisms, modular flavour, stellar/CAST/misalignment bounds) are given in the text at the point of use; of these, [EGH25], [Zhou14], and [KH24] were checked against the originals in the D27 verification, the rest are as reported in the source reports and not independently re-verified here.
 - [MPW15] Meibohm–Pawlowski–Reichert, arXiv:1510.07018.
 - [2406.00185], [2005.12356], [1811.11706], [1408.0276] are cited by arXiv identifier in the text.
