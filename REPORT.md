@@ -4033,6 +4033,67 @@ Neither chunk changes the accounting of §14.1 or the distance assessment
 of §14.4: condition 4 advances slightly, conditions 1–3 are unchanged,
 and there is still no completed construction of any core debt.
 
+### 14.6 Addendum: WZ localisation (C17), constants and non-chiral tensors (C18), audit D65
+
+**WZ localisation (C17, audit D65).** The $\sigma$ Wess–Zumino term
+localises on the string as
+$\int_{\Sigma_4}\hat\sigma\bigl(\frac38 f_Y^2+\frac94 f_Y f_X\bigr)$,
+a broken-phase effective term under the standard assignment (essentially
+because $\delta b^L$ has no $U(1)_Y$ component); it should not be
+presented as an unbroken-phase defect coupling. For the $\theta$ term
+the naive substitution coefficient is not a coupling, since $\hat\theta$
+is undefined at the core; the well-defined object is the localised
+variation $\delta_X\Gamma_{\mathrm{WZ}}^\theta|_{\mathrm{defect}}
+=-\frac94\int_{\Sigma_4}\alpha_X X_4$. At the level of variations all
+channels cancel: $SU(2)$ by the defect coupling of §14.2, $U(1)_Y$ by
+the $\sigma$ localisation, $U(1)_X$ by the $\theta$ variation, and
+$SU(3)$ and gravity have no inflow. A polynomial audit found an
+overcounting: adding the GS term, $\sigma$ and $\theta$ WZ terms as
+independent terms leaves a residual
+$R_8=3f_X(f_Y+3f_X)X_4+at_2X_4+bt_3X_4$ whose localisation is the inflow
+polynomial itself; the $\theta$ cancellation is a recounting of the same
+inflow on the descent side. The price is therefore not a dichotomy but,
+per the audit, a conditional $0$ to $+1$: zero if the $\theta$ WZ term
+is read as a replacement description in the broken phase (the adopted
+reading, consistent with the rejection of an independent scalar in C12),
+up to one structural input (a Stückelberg sector, not removable by
+coefficient tuning) if it is fixed as an independent additional term,
+with intermediate readings possibly absorbed in already-counted items.
+Independent verification of eq. (7) of the original source remains open
+and conditions not only the price but possibly a rescaling of the
+coefficients $3/8$ and $9/4$ themselves. The remaining B2 debt is the
+identification of $\theta$ in the tensor basis and broken-phase
+effective action, plus that source check.
+
+**Constants and tensor chirality (C18, audit D65).** The correspondence
+table of §14.5 is corrected uniquely:
+$\Theta_i=1/\Delta_{i,\mathrm{C11}}^2$,
+$\Delta_{i,\mathrm{C11}}=\xi_i^2/\sqrt c$, and
+$\Theta_i=c\,(K_i/90.25)^2$ exactly, conditional on the identification
+of GS coefficients, with the concrete GS vertex form (the mixing
+parameter $a$ in $Z_L'$ and the constant multiple in $Z_c'$) still to be
+stated as an ansatz. The constant $c$ itself cannot be fixed from the
+present documents — the kinetic term in the $\beta$ variable is absent
+from the model documents and FPT-suppressed factors enter $c$ — though
+it could be fixed by restoring the original source; declaring $c=1$ is
+price-free but is a declaration, not a derivation, and any input-reduction
+claim from comparing $\Theta_i^*$ with the survival domain is conditional
+on fixing $c$ from the source. Within the present model's definitions,
+$B^L$ and $B^c$ are non-chiral two-forms: self-duality is incompatible
+with $\Delta$, changes the gravitational anomaly balance, and contradicts
+the pseudoscalar count and coupling matrix under the standard assignment.
+The tensor heat-kernel contribution $B_{\mathrm m}=+72\times2=+144$ and
+the definability of $\eta_{B_i}$ are therefore legitimate, and the
+$\eta$-inclusive FRG truncation can now be attempted, with the GS vertex
+ansatz stated and the $c$ convention declared. The source verification
+common to C13/C17/C18 is a single remaining item best handled at once.
+
+The accounting of §14.1 is unchanged except that C17 narrows a possible
+structural input to the conditional range $0$ to $+1$ rather than
+eliminating it. The distance assessment of §14.4 stands: condition 4
+advances slightly, conditions 1–3 are unchanged, and no core debt has a
+completed construction.
+
 ## References
 
 Premises cited above; the computations, enumerations, formalization, and model
