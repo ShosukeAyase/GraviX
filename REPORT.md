@@ -1,5 +1,6 @@
 # 0 of 137: Full Anomaly Cancellation Cannot Reproduce $m_b/m_t$, and Other Preregistered Audits of the Three-Generation Problem
 
+
 ## 0. What this report is, and what it is not
 
 This report does **not** present a theory of everything, and it does not explain why
@@ -1802,6 +1803,43 @@ fixed number: for direct couplings alone it depends strongly on $\xi$;
 including mixing it is $O(0.1$–$10)$ in the surviving region. We record it
 as parameter-dependent, not as a prediction.
 
+**Origin of $\Delta_{L,c}\sim1/R$: no input-reducing mechanism (D8, D9).**
+We enumerated nine candidate mechanisms against a criterion fixed in
+advance: the mechanism must fix the ratio $\xi_L/\xi_c$ or the absolute
+values $\xi_{L,c}\equiv\Delta_{L,c}R$ from geometry, quantization, or a
+fixed point, actually reducing the input count by at least one; exchanging
+$\Delta$ for a new continuous parameter (modulus vev, warp factor,
+localization coefficient) counts as zero reduction. The surviving region
+at $M_f=10^{14}$ GeV is $\xi_L\in[1.7,5.5]$, $\xi_c\in[6.9,295]$. String
+canonical normalization fixes $\Delta\sim M_f$, outside the surviving
+region — already excluded above. Tensor-branch scalar vevs, localized
+kinetic terms, and warped geometry exchange $\Delta$ for a new input. An
+asymptotic-safety attractor for $\xi$ is speculative and faces the same
+finite-interval problem as $y_\nu$ suppression (§12.3): lowering $\Delta$
+by $10^5$ over $\ln(M_fR)\approx11.5$ e-folds needs anomalous dimension
+$\sim-1$ per e-fold, and a fixed point at $\delta^*=\Delta/k=O(1)$ gives
+$\Delta(M_f)\sim M_f$, not $1/R$. A composite $B$ field adds more debt than
+it removes. The one calculable candidate, flux quantization on
+$T^2/\mathbb Z_2$, was tested against preregistered criteria and rejected
+(D9): SM gauge flux makes zero-mode counts field-dependent
+($|nq_Y|$) and destroys the uniform three-generation structure (and
+non-abelian flux breaks the SM group); an added $U(1)_X$ flux redefines
+the model and gives the pseudoscalars $m\sim1/R$ masses, killing the
+massless ALP and the axion; $H=dB$ flux has no 3-cycle to wrap. Flux that
+couples destroys the spectrum or the masslessness; flux that does not
+couple cannot fix $\Delta$. Even the coefficient is unfixed: the closest
+Stückelberg estimate gives $\xi_L=2g\approx1.30$, below the surviving
+region, and no estimate puts $\xi_L$ and $\xi_c$ in their regions at the
+same flux quantum. Conclusion: $\Delta_{L,c}\sim1/R$ is confirmed as a
+mandatory input of unconstructed origin. Counting $f_a$ as the input in
+forms 1 and 3 (§12) is therefore legitimate bookkeeping, $\Delta$ and
+$f_a$ must not be counted simultaneously, and the meV axion signature
+remains conditional. Input reduction, if it comes, must come from the
+ultraviolet completion itself. Reopening condition: a concrete UV
+structure fixing $\Delta$ while preserving the spectrum and pseudoscalar
+masslessness.
+
+
 ### 8.5 Debts and falsification
 
 The largest debt is UV completion: controllable 6D quantum gravity
@@ -1841,6 +1879,45 @@ $1/R\ll10^8$ GeV. Route A is not a skeleton for a theory of everything; its
 value is that three discrete problems — generation divisibility, strong CP,
 right-handed neutrinos — are tied together in one model with a quantitative
 window, at the price of the inputs listed.
+
+**Global form, tensor quantization, and orbifold data (D7, D10, D12).**
+The model definition is now completed in three respects that were
+previously implicit. First, the tensors $B^L,B^c$ are non-chiral 2-forms
+carrying the mass parameters $\Delta_{L,c}$ (option B2). The chiral
+alternative (self-dual/anti-self-dual pair, B1) is excluded within this
+model: a chiral 2-form cannot carry $\Delta$, contributes to the
+gravitational anomaly and changes the field-content balance, and would
+invalidate the coupling matrix and surviving region of §8.4. A
+consequence is that the Monnier–Moore global-anomaly theorems, proved for
+6D $(1,0)$ supergravity with a unimodular string-charge lattice, do not
+apply to this non-supersymmetric model; the global definition of the GS
+term must instead be given as a Stückelberg-type term in differential
+cohomology, which is unformulated — an unfinished calculation, not a
+contradiction. Second, the orbifold parity assignment is the standard one
+($A_\mu$, Higgs, and $\Phi$ even; $A_{5,6}$ odd; one chiral zero mode per
+fermion; both tensor components retaining zero modes, giving four
+pseudoscalars). Alternatives are excluded by the zero-mode spectrum, the
+strong-CP solution, or form 2's requirements, or else abandon the minimal
+branch; the standard assignment is part of the already-counted geometry
+input and adds nothing. Third, the global form of the gauge group
+$\Gamma_n$ ($n=1,2,3,6$) and the $B$-period lattice $\Lambda^{(m)}$
+($B$ period $2\pi m\mathbb Z$) form a single discrete choice — two faces
+of one GS quantization condition — counted as one structural input.
+With $I_8=X_4\wedge Y_4$ as factorized in §12.3, the period condition
+$m\int X_4,\,m\int Y_4\in\mathbb Z$ was evaluated for all pairs (D12):
+the unit lattice $\Lambda^{(1)}$ fails for every $\Gamma_n$ (e.g.
+$\Gamma_1$ with one $SU(3)$ instanton gives $\int Y_4=-3/2$, a genuine
+half-integer, not a basis artifact), but admissible pairs exist —
+$(\Gamma_1,\Lambda^{(2)})$, $(\Gamma_3,\Lambda^{(2)})$,
+$(\Gamma_2,\Lambda^{(8)})$, $(\Gamma_6,\Lambda^{(8)})$ — so route A and
+form 2 do not die by GS period quantization. The pair is not uniquely
+determined, so the structural input does not convert to an output; the
+model selects a $B$ sector without unit-charge strings, and $m$ survives
+as a global-sector prediction difference (domain-wall number
+$N_{\rm DW}$, $\theta_{\rm QCD}$ periodicity) without changing
+low-energy predictions. The period condition is necessary, not
+sufficient: the remaining global-anomaly components are listed in §12.3.
+
 
 ## 9. Route B: the Dark Dimension as a correlated dark-sector module
 
@@ -1949,7 +2026,7 @@ of decades of cancellation required. The Casimir coefficient per degree of
 freedom is $|c|\sim5\times10^{-4}$ (sign depending on boundary conditions
 and statistics; for gravity plus three right-handed neutrinos the minimal
 model gives a negative potential [Cas26]). At $R=5\,\mu$m the Casimir term
-is $t\simeq43$, i.e. about $40\,\rho_\Lambda$; the largest term in the
+is $t=41$ (43 in round numbers), i.e. about $40\,\rho_\Lambda$; the largest term in the
 balance is $|b|\rho_\Lambda\simeq206\,\rho_\Lambda$ and $D\simeq2.3$. At
 $R=13\,\mu$m the Casimir term itself equals $\rho_\Lambda$. This proximity
 is the premise $R\sim\Lambda^{-1/4}$ at work, and it is the quantitative
@@ -1988,11 +2065,39 @@ about 61 decades of cancellation. The KK Yukawa prediction
 details, but a light radion would add a long-range scalar force on top of
 it. Fine-tuning and fifth-force avoidance trade against each other.
 
-Verdict: the potential's shape is constructed and the Casimir–$\rho_\Lambda$
-proximity is a genuine positive element, but the remaining debts are now
-precisely two: (i) a mechanism cancelling tension and bulk cosmological
-constant to the Casimir scale, and (ii) radion coupling suppression or a
-heavy radion. Until one is supplied, no naturalness claim can be made.
+**Preregistered pass criteria and verdict (D11).** To make "cancellation
+mechanism supplied" checkable, we fixed three criteria that any proposed
+mechanism must meet simultaneously; an unquantified mechanism counts as
+failing until quantified. C1 (fine-tuning): $D\le3$, the level the
+Casimir-only balance itself reaches ($D\simeq2.3$ at $t=41$); $3<D\le10$
+is partial improvement, not a pass. C2 (fifth-force avoidance): either
+(a) a heavy radion, $m_\phi\ge5\times10^{-3}$ eV (range
+$\le38\,\mu$m), or (b) numerically demonstrated coupling
+suppression/screening at solar-system scales
+($\alpha_\phi\lesssim10^{-5}$). C3 ($R$ window and sign): minimum at
+$R\in[1,30]\,\mu$m with $V_{\min}=\rho_\Lambda$ and the required sign
+($t>0.1$) following from the field content, with any extension counted as
+input. Substituting existing numbers: the Casimir balance passes C1 only
+under the assumption that other terms are already suppressed, fails C2
+($m_\phi\sim3\times10^{-32}$ eV at generic coupling), and fails C3 in
+the minimal content, whose Casimir sign is negative [Cas26]; natural UV
+values fail C1 at $D=81.7$–$100.9$; Goldberger–Wise, sequestering,
+supersymmetry, and chameleon screening are unquantified for this model
+and fail as stated. Within the three-term model C1 and C2(a) are
+provably incompatible: C1 requires $t\le200$, hence
+$m_\phi\lesssim45H_0\sim7\times10^{-32}$ eV, about 61 orders below
+C2(a), which conversely requires $t\ge1.3\times10^{60}$ and $D\gtrsim60$.
+The heavy-radion escape is therefore closed within this potential; only
+C2(b), quantified coupling suppression/screening, or structure beyond
+the three-term model remains. Verdict: the potential's shape is
+constructed and the Casimir–$\rho_\Lambda$ proximity is a genuine
+positive element, but no existing mechanism passes C1–C3, and the
+remaining debts are precisely (i) a mechanism cancelling tension and
+bulk cosmological constant to $D\le3$, (ii) quantified radion coupling
+suppression/screening, and (iii) positive Casimir sign without added
+input. Until all three are supplied together, no naturalness claim can
+be made, and re-examining mechanisms that do not meet the criteria is
+recorded as re-investigation, not progress.
 
 ## 10. Route C: asymptotic safety and the fixed-point cascade
 
@@ -2393,11 +2498,10 @@ field content, replacing the structural input "$\mathbb{Z}_4$ choice" by
 already-counted $M_f$ input only under the assumption $v_\Phi\sim M_f$,
 and counts $+1$ if independent. $\Phi$ dynamics (potential, origin of the
 vev, interference with radius stabilization) is unconstructed. The check
-is at anomaly-polynomial (local) level: the Dai–Freed global anomaly —
-7D bordism phase, discrete Green–Schwarz quadratic refinement, bundle
-correlations from the SM gauge-group quotient — is uncomputed, as it is
-for route A itself; form 2 inherits that debt rather than adding a new
-one. The $\mathbb{Z}_4$ choice remains reverse-engineered from wanting
+is at anomaly-polynomial (local) level; the Dai–Freed global anomaly is
+treated component by component below (§12.3, global-anomaly status):
+every decidable component passes, and the undecided remainder is
+inherited from route A itself rather than added by form 2. The $\mathbb{Z}_4$ choice remains reverse-engineered from wanting
 Dirac neutrinos.
 
 With the seesaw gone, the $M_f$ window loses its upper edge:
@@ -2451,7 +2555,9 @@ $\mathbb{Z}_4^{3(B-L)}$ a structural input; neutrino masses predictions but
 conditional. SM19 plus axion sector: 9 predictions, 11 inputs. With
 neutrinos: **12 predictions (3 conditional), 11 inputs, 4 unresolved**
 (PMNS), plus structural inputs ($\mathbb{Z}_4$ choice, geometry, identical
-chirality and minimality from A). Surviving A structure: $3\mid N_{\rm gen}$,
+chirality and minimality from A, and the (global form, $B$-lattice) pair
+of §8.5, which may correlate with the $\mathbb{Z}_4$ choice so the net
+addition is at most one discrete selection). Surviving A structure: $3\mid N_{\rm gen}$,
 right-handed neutrinos, strong-CP solution, companion ALP. Lost: seesaw
 explanation of the mass scale, the narrow window, $y_\nu\sim O(1)$.
 Predictions: $0\nu\beta\beta$ not observed (discovery kills form 2); meV
@@ -2462,9 +2568,43 @@ Falsification also by a Dai–Freed global-anomaly obstruction, or by extra
 dimensions found below the $M_f$ bound. Form 2 is the most falsifiable of
 the three and preserves C's value maximally. Its local-anomaly existence
 condition is now satisfied and an origin candidate exists (bulk
-$U(1)_{3(B-L)}$ Higgsed to $\mathbb{Z}_4$); the remaining unconstructed
-pieces are $\Phi$ dynamics, the global anomaly, and the quantified
-suppression deficit.
+$U(1)_{3(B-L)}$ Higgsed to $\mathbb{Z}_4$).
+
+**Global anomaly: what is decided and what is not (D7, D10, D12).** The
+Dai–Freed anomaly decomposes into eleven components; those decidable by
+substitution into existing classifications were executed. Passing:
+(1) local factorization $I_8=X_4\wedge Y_4$ exactly, with
+$X$-dependent part $N_{\rm gen}f_X(f_Y+3f_X)X_4$; (2) pure-gravity
+torsion, absent since $\Omega_7^{\rm Spin}({\rm pt})=0$; (3) pure
+$SU(2)$/$SU(3)$ global gauge anomalies, absent since
+$\Omega_7^{\rm Spin}(BSU(2))=\Omega_7^{\rm Spin}(BSU(3))=0$
+[DL20, LT20] for any fermion content; (4) the old $\pi_6(SU(2))$
+condition read as GS quantization, $4N_{\rm gen}\equiv0\pmod6$, i.e.
+equivalent to $3\mid N_{\rm gen}$ — the generation condition is thereby
+reclassified as a quantization condition, not a global anomaly;
+(5) 4D zero-mode $\mathbb{Z}_4^{3(B-L)}$ anomaly sums, all six vanishing
+exactly per generation (with the caveat that under a quotient global
+form the $\mathbb{Z}_4$ background can correlate with the
+$SU(3)\times SU(2)$ bundle and spin structure, so "subgroup of an
+anomaly-free $U(1)$" needs the global form fixed, §8.5);
+(6) baryon-triality $\mathbb{Z}_9$ Dai–Freed phase, trivial at
+$N_{\rm gen}=3,6$. Component (7), GS coefficient denominators, is
+resolved at period level in §8.5: admissible
+$(\Gamma_n,\Lambda^{(m)})$ pairs exist, at the price of one discrete
+structural input and no unit-charge strings. Undecided, for missing
+model inputs rather than missing computation: (8) mixed torsion in
+$\Omega_7^{\rm Spin}(BG)$ for the full gauge group including its
+quotient structure (no existing table covers this $G$); (10) orbifold
+fixed-point inflow, which bulk cancellation does not imply;
+(11) anomaly consistency on $\Phi$-breaking defects, pending $\Phi$
+localization and potential. Form 2's status is therefore: local anomaly
+passed, every decidable global component passed, complete Dai–Freed
+verdict pending on (8), (10), (11) — not counted as a pass. The next
+step is not a new anomaly computation but fixing the remaining inputs
+(global form and lattice pair, §8.5), after which (8) becomes an
+executable bordism/eta-invariant calculation. The remaining
+unconstructed pieces are $\Phi$ dynamics, components (8)/(10)/(11), and
+the quantified suppression deficit.
 
 ### 12.4 Form 3 ($M_N$ as input): honest accounting of the same physics as form 1
 
@@ -2556,7 +2696,10 @@ $M_f$ is counted as an input in form 2 (where only a lower bound survives)
 and treated as fixed by the window or by $M_N=cM_f$ in forms 1 and 3, which
 is why the input counts differ by construction rather than by physics;
 counting $\Delta_L$ and $\Delta_c$ separately would add one input to every
-form; the structural inputs (common chirality, minimal field content,
+form, but $\Delta$ and $f_a$ must not be counted simultaneously, and no
+mechanism reducing the $\Delta$ input exists (§8.4); the (global form,
+$B$-lattice) pair is one discrete structural input common to route A in
+all forms (§8.5) and is not in the counts above; the structural inputs (common chirality, minimal field content,
 geometry) are common to all three forms and are not in the counts above;
 route B's accounting is not included in any form. Whether A's and B's meV
 axions are the same field has been checked at coupling level: at equal
@@ -2585,8 +2728,9 @@ is the numerical underpinning of form 3's input-counting. Recommendation:
 if the join is pursued, adopt form 3's accounting and do not count form 1's
 naturalness as prediction; if predictive sharpness is the priority, adopt
 form 2 — its anomaly existence condition is now met at polynomial level,
-and the next construction tasks are $\Phi$ dynamics and the Dai–Freed
-global check. The three calculations previously listed as decisive and
+and the next construction tasks are $\Phi$ dynamics and the remaining
+Dai–Freed components (8), (10), (11) of §12.3, every decidable
+component having passed. The three calculations previously listed as decisive and
 common have been carried out (2026-12-24): the critical-surface trajectory
 gives $y_\nu\equiv0$ exactly and a deviation decay of $0.997$ to $M_f$
 ($\ln$ suppression $0.0091$ to the electroweak scale against $28.9$
@@ -2725,8 +2869,11 @@ Second: the selection $3 \mid N_{\rm gen}$ is purchased by the inputs "same chir
 for all generations" and "minimal field content"; without them $N_{\rm gen} = 2,4,5$
 are consistent, so route A relocates ED-03 into a field-content choice rather than
 discharging it. Third: the surviving axion branch requires
-$\Delta_{L,c} \sim (1\text{–}30)/R$, and the origin of $\Delta \sim 1/R$ is not
-constructed; the $\Delta_{L,c} \sim M_f$ branch is dead (CAST bound exceeded by 6–8
+$\Delta_{L,c} \sim (1\text{–}30)/R$; nine origin mechanisms were tested
+against a fixed input-reduction criterion and all fail, including flux
+quantization, so $\Delta\sim1/R$ is a confirmed mandatory input (§8.4),
+and the (global form, $B$-lattice) pair is one further discrete
+structural input, the unit lattice being excluded (§8.5); the $\Delta_{L,c} \sim M_f$ branch is dead (CAST bound exceeded by 6–8
 orders of magnitude). Fourth: compactification geometry $T^2/\mathbb{Z}_2$ and radius
 stabilization are unspecified; the Higgs hierarchy problem against
 $M_f \sim 10^{14}$ GeV needs fine-tuning with no protection mechanism; gauge coupling
@@ -2747,12 +2894,11 @@ scale's proximity to $\rho_\Lambda$ (a factor of about 40 at $R = 5\,\mu$m) is t
 route's positive core. But the fine-tuning is 82–101 orders of magnitude of
 cancellation if the brane tension and bulk cosmological constant take natural
 ultraviolet values; the often-quoted 2–3 orders holds only under the assumption that
-a mechanism already suppresses them to the Casimir scale. The remaining debts are
-therefore exactly two: (i) a cancellation mechanism for tension and bulk cosmological
-constant, and (ii) suppression of the radion coupling, or a heavy radion, since the
-natural balance leaves a cosmologically light radion in conflict with fifth-force
-bounds, and avoiding it costs either a coupling-suppression mechanism or a further
-$\sim$61 orders of cancellation. Route B does not touch ED-03, MH-1 to MH-3, MH-6,
+a mechanism already suppresses them to the Casimir scale. Against the preregistered criteria C1–C3 of §9.3 no existing mechanism
+passes; the remaining debts are (i) cancellation to $D\le3$, (ii)
+quantified radion coupling suppression/screening — a heavy radion is
+incompatible with C1 within the three-term model by $\sim$61 orders —
+and (iii) positive Casimir sign without added input. Route B does not touch ED-03, MH-1 to MH-3, MH-6,
 MH-7, the gauge group, coupling values, baryogenesis, or inflation; it is an
 orthogonal cosmology/dark-matter module, and its value is the correlated prediction
 (short-distance gravity with $\alpha \simeq 2$, $\lambda = R$; X-ray tower spectrum;
@@ -2794,11 +2940,12 @@ retained) has the highest falsifiability ($0\nu\beta\beta$ absent to all
 orders, via an exact discrete gauge symmetry $\mathbb{Z}_4^{3(B-L)}$); its
 6D anomaly polynomial factorizes exactly with the existing two tensors and
 an origin candidate exists (bulk $U(1)_{3(B-L)}$ Higgsed by a charge-4
-singlet), leaving $\Phi$ dynamics and the Dai–Freed global anomaly
-uncomputed, the $y_\nu$ suppression quantitatively insufficient
+singlet), leaving $\Phi$ dynamics and Dai–Freed components (8) mixed torsion,
+(10) fixed-point inflow, (11) defect consistency undecided, every
+decidable global component having passed (§12.3), the $y_\nu$ suppression quantitatively insufficient
 ($\ln$ suppression $0.0091$ against $28.9$), and the compactification scale
-tensioning the desert prediction; accounting 12/11/4 with the three
-neutrino masses conditional on a $\sim10^5$ e-fold scaling regime. A's
+tensioning the desert prediction; accounting 12/11/4 plus the (global form, $B$-lattice) structural
+input, with the three neutrino masses conditional on a $\sim10^5$ e-fold scaling regime. A's
 matter content $(8,24,12)$ passes existing fixed-point matter bounds in the
 benchmark scheme, so multiplicity is not currently an obstruction to any
 form. Form 3 ($M_N$ counted as an input) is debt
