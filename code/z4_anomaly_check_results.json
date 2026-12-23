@@ -1,0 +1,23 @@
+{
+  "per_generation_coefficients": {
+    "fY2fX2": "-3/2",
+    "fY3fX": "-1/2",
+    "fY4": "-1/16",
+    "p1_fY2": "1/24",
+    "p1_t2": "-1/12",
+    "t2^2": "1/12",
+    "t2_fX2": "3",
+    "t2_fY2": "1/12",
+    "t2_fYfX": "1",
+    "t3_fY2": "-1/8",
+    "t3t2": "1/4"
+  },
+  "factorization_exact_Ngen3": true,
+  "factorization_exact_Ngen6": true,
+  "4D_sums_per_generation": {
+    "grav_X": "0",
+    "X3": "0",
+    "Y2X": "0",
+    "YX2": "0"
+  }
+}

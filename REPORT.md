@@ -356,8 +356,14 @@ as explanations.
 
 ### 1.4 Reproducibility and integration audit
 
-Every quantitative claim in this report is reproduced by a script in `code/`, with its
-output in a JSON file of the corresponding name: `stage_a_braun_watari.py` (§2),
+Every quantitative claim in this report is reproduced by a script in `code/`. Most
+scripts write their output to a JSON file of the corresponding name in `code/`; seven
+(`ed03_premises_calc.py`, `verify1_calc.py`, `mixed_torsion_ahss.py`,
+`gamma3_eta.py`, `equivariant_eta.py`, `mutau_geometry_check.py`, and
+`radion_coupling_suppression.py`) print to standard output only and write no JSON.
+Scripts should be run from inside the `code/` directory (e.g. `cd code && python
+charge_enumeration.py`): several write their JSON relative to the working directory,
+and `ed03_premises_calc.py` imports a sibling module. The scripts are: `stage_a_braun_watari.py` (§2),
 `charge_enumeration.py` (§3), `stage_b_enumerate.py` (§4),
 `higgs_lifetime_ratio.py`, `six_gen_yukawa_mc.py`, `mass_hierarchy_mc.py`, and
 `neutrino_sector_mc.py` (§5 and the hierarchy assessment),

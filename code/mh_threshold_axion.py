@@ -1,4 +1,4 @@
-import math, json
+import math, json, os
 out={}
 # 1) lambda running difference Planck vs M_f boundary
 Mpl=1.22e19
@@ -28,4 +28,4 @@ for fa in [1e8,8.3e8,1e9,2.8e9,1e10]:
 for fa in [1e8,1e9,2.8e9,1e10]:
     out[f'ma_meV_fa{fa:.0e}']=5.7*(1e9/fa)  # fa=1e9 ->5.7 meV
 print(json.dumps(out,indent=1))
-json.dump(out,open('/home/hatch/workspace/gravix/mh_threshold_axion_results.json','w'),indent=1)
+json.dump(out,open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'mh_threshold_axion_results.json'),'w'),indent=1)
